@@ -1,0 +1,2490 @@
+{
+ "version": 1,
+ "city": "london",
+ "places": [
+  {
+   "id": "ldn-big-ben",
+   "city": "london",
+   "cat": "pontos",
+   "name": "Big Ben e Parliament Square",
+   "address": "Parliament Square, London SW1P 3BD",
+   "hours": "Vista externa 24h",
+   "price": "Grátis (por fora)",
+   "info": "Avenida com as famosas cabines telefônicas vermelhas e o Big Ben (oficialmente Elizabeth Tower), ao lado do Parlamento (Palácio de Westminster).\n• A foto clássica das cabines fica na Great George Street, esquina com a Parliament Street.\n• Atravesse a Westminster Bridge para ver o Parlamento inteiro do outro lado do rio, com a London Eye do lado.\n• A Abadia de Westminster (coroações reais) fica na mesma praça.",
+   "tags": [
+    "gratis"
+   ],
+   "lat": 51.5007,
+   "lng": -0.1245,
+   "photos": [
+    {
+     "src": "img/ldn-big-ben/pdf1",
+     "w": 528,
+     "h": 560,
+     "credit": "Foto do seu PDF"
+    },
+    {
+     "src": "img/ldn-big-ben/pdf2",
+     "w": 452,
+     "h": 680,
+     "credit": "Foto do seu PDF"
+    },
+    {
+     "src": "img/ldn-big-ben/pdf3",
+     "w": 343,
+     "h": 486,
+     "credit": "Foto do seu PDF"
+    }
+   ]
+  },
+  {
+   "id": "ldn-buckingham",
+   "city": "london",
+   "cat": "pontos",
+   "name": "Buckingham Palace",
+   "address": "Buckingham Palace, London SW1A 1AA",
+   "hours": "Troca da guarda ~10h45 (fora do verão costuma ser seg, qua, sex e dom)",
+   "price": "Grátis por fora (interior só no verão)",
+   "info": "Residência oficial do rei em Londres.\n• Troca da guarda: segunda, quarta ou sexta (e domingo) às 10h45, dura uns 45 min. Dá para confirmar se vai ter no dia pelo site (Household Division / Royal Family).\n• Chegue 30–40 min antes para pegar lugar no portão ou nos degraus do Victoria Memorial.\n• As State Rooms (interior) só abrem no verão (jul–set), então em novembro é só por fora.\n• Combine com St James's Park, St James's Palace e The Mall.",
+   "tags": [
+    "gratis"
+   ],
+   "lat": 51.500833,
+   "lng": -0.141944,
+   "photos": [
+    {
+     "src": "img/ldn-buckingham/pdf1",
+     "w": 611,
+     "h": 744,
+     "credit": "Foto do seu PDF"
+    },
+    {
+     "src": "img/ldn-buckingham/pdf2",
+     "w": 483,
+     "h": 646,
+     "credit": "Foto do seu PDF"
+    },
+    {
+     "src": "img/ldn-buckingham/pdf3",
+     "w": 414,
+     "h": 394,
+     "credit": "Foto do seu PDF"
+    }
+   ]
+  },
+  {
+   "id": "ldn-st-james-palace",
+   "city": "london",
+   "cat": "pontos",
+   "name": "St James's Palace",
+   "address": "Marlborough Rd, London SW1A 1BS",
+   "hours": "Não abre ao público — só vista externa",
+   "price": "Grátis (por fora)",
+   "info": "Palácio de tijolos vermelhos construído por Henrique VIII nos anos 1530 — um dos mais antigos de Londres e ainda a sede oficial da corte (\"Court of St James's\").\n• Tem guardas de casaco vermelho e chapéu de pele na portaria (Friary Court).\n• Parte da cerimônia da troca da guarda começa aqui: a banda e a guarda saem rumo ao Buckingham pouco antes das 11h.\n• Fica no fim da Pall Mall, ao lado da Clarence House, entre o St James's Park e Piccadilly.",
+   "tags": [
+    "gratis"
+   ],
+   "lat": 51.504722,
+   "lng": -0.137778,
+   "photos": []
+  },
+  {
+   "id": "ldn-st-james-park",
+   "city": "london",
+   "cat": "pontos",
+   "name": "St James's Park",
+   "address": "St James's Park, London SW1A 2BJ",
+   "hours": "5h–24h",
+   "price": "Grátis",
+   "info": "O parque real mais antigo de Londres, entre o Buckingham e o Big Ben.\n• Da Blue Bridge (ponte azul sobre o lago) você vê o Buckingham de um lado e a London Eye do outro.\n• Os pelicanos do parque são alimentados por volta das 14h30.\n• Esquilos bem acostumados com gente.",
+   "tags": [
+    "gratis"
+   ],
+   "lat": 51.5025,
+   "lng": -0.135,
+   "photos": []
+  },
+  {
+   "id": "ldn-tower-bridge",
+   "city": "london",
+   "cat": "pontos",
+   "name": "Tower Bridge",
+   "address": "Tower Bridge Rd, London SE1 2UP",
+   "hours": "Ponte 24h · exposição 9h30–18h",
+   "price": "Ponte grátis · exposição (passarela de vidro) ~£14",
+   "info": "O cartão-postal de Londres: ponte levadiça de 1894.\n• Atravessar a pé é grátis. A exposição paga leva às passarelas altas com chão de vidro.\n• A ponte abre para navios algumas vezes por semana: os horários (bridge lift times) saem no site — vale a pena ver.\n• Fotos boas: do Butler's Wharf, de St Katharine Docks e do Queen's Walk.",
+   "tags": [
+    "gratis"
+   ],
+   "lat": 51.5056,
+   "lng": -0.0753,
+   "photos": []
+  },
+  {
+   "id": "ldn-trafalgar",
+   "city": "london",
+   "cat": "pontos",
+   "name": "Trafalgar Square",
+   "address": "Trafalgar Square, London WC2N 5DS",
+   "hours": "24h",
+   "price": "Grátis",
+   "info": "Praça central com a Coluna de Nelson e os quatro leões de bronze.\n• A National Gallery (grátis) fica no alto da praça, com vista para o Big Ben pela Whitehall.\n• Árvore de Natal presente da Noruega, acesa no início de dezembro, e feira de Natal (ver Mercados).\n• O One Direction gravou cenas do clipe de \"One Thing\" em Londres — a praça é parada obrigatória para fã.",
+   "tags": [
+    "gratis",
+    "natal"
+   ],
+   "also": [
+    "onedirection"
+   ],
+   "lat": 51.508056,
+   "lng": -0.128056,
+   "photos": []
+  },
+  {
+   "id": "ldn-piccadilly",
+   "city": "london",
+   "cat": "pontos",
+   "name": "Piccadilly Circus",
+   "address": "Piccadilly Circus, London W1J 9HS",
+   "hours": "24h (lojas ~10h–22h)",
+   "price": "Grátis",
+   "info": "Cruzamento famoso pelos telões luminosos e pela estátua de Eros.\n• Porta de entrada para Soho, Chinatown, Regent Street e Leicester Square.\n• À noite os telões ficam mais bonitos.\n• Na rua Piccadilly ficam a Fortnum & Mason e a Burlington Arcade.",
+   "tags": [
+    "gratis"
+   ],
+   "lat": 51.51,
+   "lng": -0.134444,
+   "photos": []
+  },
+  {
+   "id": "ldn-chinatown",
+   "city": "london",
+   "cat": "pontos",
+   "name": "Chinatown",
+   "address": "Gerrard Street, London W1D 6JA",
+   "hours": "~11h–23h (média das lojas e restaurantes)",
+   "price": "£0,00 (entrada livre)",
+   "info": "Bairro chinês no meio do Soho, com portões chineses, lanternas vermelhas e até cabine telefônica em estilo oriental.\n• Cheio de padarias, casas de chá, bubble tea e restaurantes baratos.\n• Fica a 2 min de Leicester Square (feira de Natal) e de Piccadilly.\n• Estações: Leicester Square (Northern/Piccadilly) ou Piccadilly Circus (Bakerloo/Piccadilly).",
+   "tags": [
+    "gratis"
+   ],
+   "lat": 51.511111,
+   "lng": -0.131389,
+   "photos": [
+    {
+     "src": "img/ldn-chinatown/pdf1",
+     "w": 399,
+     "h": 401,
+     "credit": "Foto do seu PDF"
+    },
+    {
+     "src": "img/ldn-chinatown/pdf2",
+     "w": 384,
+     "h": 629,
+     "credit": "Foto do seu PDF"
+    },
+    {
+     "src": "img/ldn-chinatown/pdf3",
+     "w": 400,
+     "h": 589,
+     "credit": "Foto do seu PDF"
+    }
+   ]
+  },
+  {
+   "id": "ldn-carnaby",
+   "city": "london",
+   "cat": "pontos",
+   "name": "Carnaby Street",
+   "address": "Carnaby Street, Soho, London W1B 5PW",
+   "hours": "Lojas seg–sáb 10h–20h, dom 12h–18h (média)",
+   "price": "Grátis",
+   "info": "Rua para compras, conhecer restaurantes e ver as luzes de Natal (corrigi: o nome certo é Carnaby Street).\n• A decoração de Natal é temática e muda todo ano; costuma acender no começo de novembro.\n• Ícone dos anos 60 (Swinging London); só pedestres.\n• Kingly Court, do lado, é um pátio de 3 andares só de restaurantes.",
+   "tags": [
+    "gratis",
+    "natal"
+   ],
+   "lat": 51.513333,
+   "lng": -0.138889,
+   "photos": [
+    {
+     "src": "img/ldn-carnaby/pdf1",
+     "w": 519,
+     "h": 486,
+     "credit": "Foto do seu PDF"
+    },
+    {
+     "src": "img/ldn-carnaby/pdf2",
+     "w": 475,
+     "h": 435,
+     "credit": "Foto do seu PDF"
+    },
+    {
+     "src": "img/ldn-carnaby/pdf3",
+     "w": 521,
+     "h": 410,
+     "credit": "Foto do seu PDF"
+    },
+    {
+     "src": "img/ldn-carnaby/pdf4",
+     "w": 354,
+     "h": 474,
+     "credit": "Foto do seu PDF"
+    }
+   ]
+  },
+  {
+   "id": "ldn-covent-garden",
+   "city": "london",
+   "cat": "pontos",
+   "name": "Covent Garden",
+   "address": "41 The Piazza, London WC2E 8RF",
+   "hours": "Lojas 10h–20h, dom 11h–18h",
+   "price": "Grátis",
+   "info": "Bairro turístico com mercados, artistas de rua, luzes e lojas.\n• No Natal: árvore gigante na piazza, sinos dourados enormes no Market Building e neve artificial de hora em hora em dezembro (2026).\n• Ao redor: Neal's Yard, Seven Dials, The Yards e o Royal Opera House.\n• Estação Covent Garden (Piccadilly) — às vezes é mais rápido descer em Leicester Square e andar.",
+   "tags": [
+    "gratis",
+    "natal"
+   ],
+   "notes": "- Covent Garden Market (10h às 20h e dom 11h às 18h)\n- Apple Market (10h às 18h e dom 11h às 17h)\n- Neal's Yard\n- Seven Dials",
+   "lat": 51.5125,
+   "lng": -0.1225,
+   "photos": [
+    {
+     "src": "img/ldn-covent-garden/pdf1",
+     "w": 380,
+     "h": 589,
+     "credit": "Foto do seu PDF"
+    },
+    {
+     "src": "img/ldn-covent-garden/pdf2",
+     "w": 443,
+     "h": 552,
+     "credit": "Foto do seu PDF"
+    },
+    {
+     "src": "img/ldn-covent-garden/pdf3",
+     "w": 422,
+     "h": 353,
+     "credit": "Foto do seu PDF"
+    }
+   ]
+  },
+  {
+   "id": "ldn-seven-dials",
+   "city": "london",
+   "cat": "pontos",
+   "name": "Seven Dials",
+   "address": "Seven Dials, London WC2H 9HD",
+   "hours": "Lojas ~10h–19h (média)",
+   "price": "Grátis",
+   "info": "Cruzamento de sete ruas com uma coluna de relógios de sol no meio, cheio de lojas independentes.\n• Seven Dials Market: food hall coberto (Earlham St) com várias barracas.\n• Decoração de Natal nas ruas em volta.\n• Colado em Neal's Yard e Covent Garden.",
+   "tags": [
+    "gratis",
+    "natal"
+   ],
+   "lat": null,
+   "lng": null,
+   "photos": []
+  },
+  {
+   "id": "ldn-the-yards",
+   "city": "london",
+   "cat": "pontos",
+   "name": "The Yards",
+   "address": "St Martin's Courtyard, 17 Slingsby Pl, London WC2E 9AB",
+   "hours": "Lojas ~10h–19h; restaurantes até ~23h",
+   "price": "Grátis",
+   "info": "Conjunto de pátios e ruazinhas de Covent Garden com boutiques, lojas de marca e restaurantes.\n• Tem colmeias nos telhados e decoração própria no Natal.\n• Estação mais próxima: Leicester Square (~200 m).",
+   "tags": [
+    "gratis",
+    "natal"
+   ],
+   "lat": null,
+   "lng": null,
+   "photos": []
+  },
+  {
+   "id": "ldn-oxford-street",
+   "city": "london",
+   "cat": "pontos",
+   "name": "Oxford Street",
+   "address": "Oxford Street, London W1C 1DX",
+   "hours": "Lojas seg–sáb 10h–21h, dom 12h–18h",
+   "price": "Grátis",
+   "info": "A rua de compras mais famosa de Londres (Primark, Zara, Nike, lojas de departamento).\n• Luzes de Natal a rua inteira — acendem no começo de novembro.\n• Selfridges e John Lewis (com o 1864 Rooftop) ficam aqui.\n• Estações: Marble Arch, Bond Street, Oxford Circus e Tottenham Court Road.",
+   "tags": [
+    "gratis",
+    "natal"
+   ],
+   "lat": 51.515278,
+   "lng": -0.141944,
+   "photos": []
+  },
+  {
+   "id": "ldn-regent-street",
+   "city": "london",
+   "cat": "pontos",
+   "name": "Regent Street",
+   "address": "Regent Street, London W1B 4JN",
+   "hours": "Lojas ~10h–21h (média)",
+   "price": "Grátis",
+   "info": "Rua curva de prédios brancos entre Piccadilly e Oxford Circus.\n• As luzes de Natal com anjos (\"Spirits of Christmas\") são das mais famosas da cidade.\n• Hamleys (loja de brinquedos de 7 andares) e Liberty (prédio Tudor) ficam aqui.",
+   "tags": [
+    "gratis",
+    "natal"
+   ],
+   "lat": 51.5108,
+   "lng": -0.1387,
+   "photos": []
+  },
+  {
+   "id": "ldn-bond-street",
+   "city": "london",
+   "cat": "pontos",
+   "name": "Bond Street (Old & New)",
+   "address": "New Bond Street, London W1S 1RL",
+   "hours": "Lojas seg–sáb 10h–19h, dom 12h–18h",
+   "price": "Grátis",
+   "info": "Rua com marcas de luxo — Chanel, Dior, Polo, Cartier…\n• Cheia de luzes e decoração de Natal: as fachadas inteiras das grifes viram decoração (Dior, Cartier).\n• Old Bond Street (lado de Piccadilly) e New Bond Street (lado de Oxford St) são a mesma rua — juntei as duas.",
+   "tags": [
+    "gratis",
+    "natal"
+   ],
+   "lat": 51.5126,
+   "lng": -0.1448,
+   "photos": [
+    {
+     "src": "img/ldn-bond-street/pdf1",
+     "w": 436,
+     "h": 498,
+     "credit": "Foto do seu PDF"
+    },
+    {
+     "src": "img/ldn-bond-street/pdf2",
+     "w": 482,
+     "h": 433,
+     "credit": "Foto do seu PDF"
+    },
+    {
+     "src": "img/ldn-bond-street/pdf3",
+     "w": 435,
+     "h": 503,
+     "credit": "Foto do seu PDF"
+    },
+    {
+     "src": "img/ldn-bond-street/pdf4",
+     "w": 388,
+     "h": 499,
+     "credit": "Foto do seu PDF"
+    }
+   ]
+  },
+  {
+   "id": "ldn-burlington-arcade",
+   "city": "london",
+   "cat": "pontos",
+   "name": "Burlington Arcade",
+   "address": "51 Piccadilly, London W1J 0QJ",
+   "hours": "seg–sáb 10h–19h, dom 11h–17h",
+   "price": "Grátis",
+   "info": "Galeria de luxo e a mais antiga de Londres (1819).\n• Bem decorada para o Natal, com guirlandas gigantes.\n• Os \"Beadles\" de cartola cuidam da galeria desde o século XIX.",
+   "tags": [
+    "gratis",
+    "natal"
+   ],
+   "lat": 51.509,
+   "lng": -0.1403,
+   "photos": [
+    {
+     "src": "img/ldn-burlington-arcade/pdf1",
+     "w": 530,
+     "h": 769,
+     "credit": "Foto do seu PDF"
+    },
+    {
+     "src": "img/ldn-burlington-arcade/pdf2",
+     "w": 483,
+     "h": 866,
+     "credit": "Foto do seu PDF"
+    }
+   ]
+  },
+  {
+   "id": "ldn-harrods",
+   "city": "london",
+   "cat": "pontos",
+   "name": "Harrods",
+   "address": "87–135 Brompton Road, London SW1X 7XL",
+   "hours": "seg–sáb 10h–21h, dom 12h–18h",
+   "price": "Grátis",
+   "info": "Um conjunto de lojas de grife, restaurantes e decoração de Natal!\n• A fachada inteira acende à noite com milhares de luzes.\n• Food Halls (térreo) e a loja de Natal \"Christmas World\" valem a visita.\n• Estação Knightsbridge (Piccadilly).",
+   "tags": [
+    "gratis",
+    "natal"
+   ],
+   "lat": 51.499722,
+   "lng": -0.163611,
+   "photos": [
+    {
+     "src": "img/ldn-harrods/pdf1",
+     "w": 357,
+     "h": 627,
+     "credit": "Foto do seu PDF"
+    },
+    {
+     "src": "img/ldn-harrods/pdf2",
+     "w": 397,
+     "h": 769,
+     "credit": "Foto do seu PDF"
+    },
+    {
+     "src": "img/ldn-harrods/pdf3",
+     "w": 390,
+     "h": 697,
+     "credit": "Foto do seu PDF"
+    }
+   ]
+  },
+  {
+   "id": "ldn-leadenhall",
+   "city": "london",
+   "cat": "pontos",
+   "name": "Leadenhall Market",
+   "address": "Gracechurch Street, London EC3V 1LT",
+   "hours": "Lojas ~10h–17h (seg–sex); passagem aberta 24h",
+   "price": "Grátis",
+   "info": "Um dos mercados mais antigos de Londres (século XIV), com teto vitoriano colorido.\n• Decorado para o Natal, com árvore e bolas gigantes.\n• Foi cenário do Beco Diagonal em Harry Potter e a Pedra Filosofal.\n• Fim de semana fica vazio (bom para foto, mas as lojas fecham).",
+   "tags": [
+    "gratis",
+    "natal"
+   ],
+   "lat": 51.5128,
+   "lng": -0.0835,
+   "photos": [
+    {
+     "src": "img/ldn-leadenhall/pdf1",
+     "w": 484,
+     "h": 762,
+     "credit": "Foto do seu PDF"
+    },
+    {
+     "src": "img/ldn-leadenhall/pdf2",
+     "w": 411,
+     "h": 513,
+     "credit": "Foto do seu PDF"
+    },
+    {
+     "src": "img/ldn-leadenhall/pdf3",
+     "w": 411,
+     "h": 420,
+     "credit": "Foto do seu PDF"
+    },
+    {
+     "src": "img/ldn-leadenhall/pdf4",
+     "w": 412,
+     "h": 339,
+     "credit": "Foto do seu PDF"
+    }
+   ]
+  },
+  {
+   "id": "ldn-royal-exchange",
+   "city": "london",
+   "cat": "pontos",
+   "name": "Royal Exchange",
+   "address": "Royal Exchange, London EC3V 3DG",
+   "hours": "Pátio e lojas seg–sex ~8h–18h",
+   "price": "Grátis",
+   "info": "Antiga bolsa de valores (1844), hoje um pátio coberto com lojas de luxo e bar.\n• Na frente: o Bank of England e a estação Bank.\n• Pertinho de Leadenhall, Sky Garden, Horizon 22 e Garden at 120 — dá para fazer tudo a pé.",
+   "tags": [
+    "gratis"
+   ],
+   "lat": 51.513611,
+   "lng": -0.087222,
+   "photos": []
+  },
+  {
+   "id": "ldn-reflection-garden",
+   "city": "london",
+   "cat": "pontos",
+   "name": "Reflection Garden (25 Cannon St)",
+   "address": "25 Cannon Street, London EC4M 5TA",
+   "hours": "Aberto ao público em horário comercial (confirmar)",
+   "price": "Grátis",
+   "info": "Jardim escondido com um espelho d'água que reflete a cúpula da Catedral de St Paul.\n• Inaugurado em 2022, projeto do paisagista Tom Stuart-Smith.\n• Fica bem em frente à St Paul's — combine com a Millennium Bridge.",
+   "tags": [
+    "gratis"
+   ],
+   "lat": null,
+   "lng": null,
+   "photos": []
+  },
+  {
+   "id": "ldn-notting-hill",
+   "city": "london",
+   "cat": "pontos",
+   "name": "Notting Hill",
+   "address": "Portobello Road, London W11 2DY",
+   "hours": "Portobello Market: sáb 9h–18h (dia principal); lojas seg–sáb ~9h–18h",
+   "price": "Grátis",
+   "info": "Bairro das casas coloridas e da Portobello Road.\n• Sábado é o dia do mercado de antiguidades completo.\n• A loja de livros do filme \"Um Lugar Chamado Notting Hill\" inspirou-se na The Notting Hill Bookshop (13 Blenheim Crescent).\n• As casas coloridas ficam na própria Portobello Rd, em Lancaster Rd e em St Luke's Mews.\n• O pub Churchill Arms (decorado no Natal) fica perto, em Kensington.",
+   "tags": [
+    "gratis"
+   ],
+   "lat": 51.5096,
+   "lng": -0.2043,
+   "photos": []
+  },
+  {
+   "id": "ldn-little-venice",
+   "city": "london",
+   "cat": "pontos",
+   "name": "Little Venice",
+   "address": "Little Venice, Blomfield Road, London W9 2PF",
+   "hours": "Livre",
+   "price": "Grátis",
+   "info": "Encontro de canais com barquinhos coloridos (narrowboats) e casas brancas — clima bem tranquilo.\n• Waterside Café fica dentro de um barco.\n• Dá para seguir pelo canal até Camden a pé (~50 min) ou de barco (London Waterbus — confirmar se opera em novembro).",
+   "tags": [
+    "gratis"
+   ],
+   "lat": 51.52,
+   "lng": -0.18,
+   "photos": [
+    {
+     "src": "img/ldn-little-venice/pdf1",
+     "w": 354,
+     "h": 615,
+     "credit": "Foto do seu PDF"
+    },
+    {
+     "src": "img/ldn-little-venice/pdf2",
+     "w": 320,
+     "h": 765,
+     "credit": "Foto do seu PDF"
+    },
+    {
+     "src": "img/ldn-little-venice/pdf3",
+     "w": 401,
+     "h": 808,
+     "credit": "Foto do seu PDF"
+    }
+   ]
+  },
+  {
+   "id": "ldn-primrose-hill",
+   "city": "london",
+   "cat": "pontos",
+   "name": "Primrose Hill",
+   "address": "Primrose Hill, London NW1 4NR",
+   "hours": "Aberto 24h",
+   "price": "Grátis",
+   "info": "Colina no norte do Regent's Park com uma das melhores vistas do skyline de Londres (dá para ver o The Shard e o BT Tower).\n• Melhor no fim de tarde / pôr do sol.\n• Do lado: a rua Regent's Park Road, com casinhas coloridas e cafés, e Camden a 15 min a pé.",
+   "tags": [
+    "gratis"
+   ],
+   "lat": null,
+   "lng": null,
+   "photos": []
+  },
+  {
+   "id": "ldn-richmond",
+   "city": "london",
+   "cat": "pontos",
+   "name": "Richmond (Ted Lasso)",
+   "address": "Richmond Green, Richmond TW9 1LX",
+   "hours": "Livre",
+   "price": "Grátis",
+   "info": "Bairro às margens do Tâmisa onde gravaram a série Ted Lasso.\n• O pub \"Crown & Anchor\" da série é o The Prince's Head, no Richmond Green.\n• Richmond Hill tem uma vista do rio protegida por lei.\n• Richmond Park tem cervos soltos.\n• Fica perto de Kew (Christmas at Kew) — dá para juntar no mesmo dia. Chegue pela District line ou Overground.",
+   "tags": [
+    "gratis"
+   ],
+   "lat": 51.456,
+   "lng": -0.301,
+   "photos": []
+  },
+  {
+   "id": "ldn-chiswick",
+   "city": "london",
+   "cat": "pontos",
+   "name": "Chiswick",
+   "address": "Chiswick High Road, London W4",
+   "hours": "Lojas ~9h–18h (média)",
+   "price": "Grátis",
+   "info": "Bairro elegante, com cafeterias, lojas e casas chiques.\n• Mais vazio, sem muitos turistas.\n• Pubs à margem do rio Tâmisa (Strand-on-the-Green).",
+   "tags": [
+    "gratis"
+   ],
+   "lat": 51.49,
+   "lng": -0.26,
+   "photos": [
+    {
+     "src": "img/ldn-chiswick/pdf1",
+     "w": 735,
+     "h": 385,
+     "credit": "Foto do seu PDF"
+    },
+    {
+     "src": "img/ldn-chiswick/pdf2",
+     "w": 489,
+     "h": 575,
+     "credit": "Foto do seu PDF"
+    },
+    {
+     "src": "img/ldn-chiswick/pdf3",
+     "w": 455,
+     "h": 471,
+     "credit": "Foto do seu PDF"
+    }
+   ]
+  },
+  {
+   "id": "ldn-canary-wharf",
+   "city": "london",
+   "cat": "pontos",
+   "name": "Canary Wharf",
+   "address": "Canary Wharf Underground Station, London E14 5AH",
+   "hours": "Lojas seg–sáb 10h–20h, dom 12h–18h",
+   "price": "Grátis",
+   "info": "Parte rica, a \"Manhattan inglesa\" — distrito financeiro de arranha-céus.\n• Local ótimo para pegar o Uber Boat (passa pela Tower Bridge).\n• Crossrail Place Roof Garden fica aqui (jardim suspenso grátis).\n• Elizabeth line e Jubilee line chegam aqui rápido.",
+   "tags": [
+    "gratis"
+   ],
+   "lat": 51.505,
+   "lng": -0.0225,
+   "photos": [
+    {
+     "src": "img/ldn-canary-wharf/pdf1",
+     "w": 342,
+     "h": 490,
+     "credit": "Foto do seu PDF"
+    },
+    {
+     "src": "img/ldn-canary-wharf/pdf2",
+     "w": 339,
+     "h": 574,
+     "credit": "Foto do seu PDF"
+    },
+    {
+     "src": "img/ldn-canary-wharf/pdf3",
+     "w": 352,
+     "h": 632,
+     "credit": "Foto do seu PDF"
+    },
+    {
+     "src": "img/ldn-canary-wharf/pdf4",
+     "w": 381,
+     "h": 509,
+     "credit": "Foto do seu PDF"
+    },
+    {
+     "src": "img/ldn-canary-wharf/pdf5",
+     "w": 343,
+     "h": 475,
+     "credit": "Foto do seu PDF"
+    },
+    {
+     "src": "img/ldn-canary-wharf/pdf6",
+     "w": 336,
+     "h": 341,
+     "credit": "Foto do seu PDF"
+    }
+   ]
+  },
+  {
+   "id": "ldn-butlers-wharf",
+   "city": "london",
+   "cat": "pontos",
+   "name": "Butler's Wharf",
+   "address": "Butler's Wharf, Shad Thames, London SE1 2YE",
+   "hours": "Livre (restaurantes ~12h–23h)",
+   "price": "Grátis",
+   "info": "Um local mais tranquilo e com uma vista linda para a ponte.\n• Restaurantes e cafeterias mais intimistas.\n• A rua Shad Thames, atrás, tem passarelas de ferro entre antigos armazéns.",
+   "tags": [
+    "gratis"
+   ],
+   "lat": 51.5038,
+   "lng": -0.0741,
+   "photos": [
+    {
+     "src": "img/ldn-butlers-wharf/pdf1",
+     "w": 489,
+     "h": 624,
+     "credit": "Foto do seu PDF"
+    },
+    {
+     "src": "img/ldn-butlers-wharf/pdf2",
+     "w": 501,
+     "h": 339,
+     "credit": "Foto do seu PDF"
+    }
+   ]
+  },
+  {
+   "id": "ldn-hays-galleria",
+   "city": "london",
+   "cat": "pontos",
+   "name": "Hay's Galleria",
+   "address": "1 Battle Bridge Lane, London SE1 2HD",
+   "hours": "Lojas e bares ~10h–22h (média)",
+   "price": "Grátis",
+   "info": "Galeria histórica, com lojas — um antigo cais coberto com teto de vidro.\n• Perto da Tower Bridge.\n• No Natal faz parte do Winter by the River: vinho quente e cantos de Natal.\n• A escultura \"The Navigators\" (barco-robô) fica no meio.",
+   "tags": [
+    "gratis",
+    "natal"
+   ],
+   "lat": 51.5058,
+   "lng": -0.0837,
+   "photos": [
+    {
+     "src": "img/ldn-hays-galleria/pdf1",
+     "w": 474,
+     "h": 586,
+     "credit": "Foto do seu PDF"
+    },
+    {
+     "src": "img/ldn-hays-galleria/pdf2",
+     "w": 360,
+     "h": 667,
+     "credit": "Foto do seu PDF"
+    },
+    {
+     "src": "img/ldn-hays-galleria/pdf3",
+     "w": 291,
+     "h": 649,
+     "credit": "Foto do seu PDF"
+    }
+   ]
+  },
+  {
+   "id": "ldn-st-katharine-docks",
+   "city": "london",
+   "cat": "pontos",
+   "name": "St Katharine Docks",
+   "address": "50 St Katharine's Way, London E1W 1LA",
+   "hours": "Livre",
+   "price": "Grátis",
+   "info": "Marina escondida ao lado da Torre de Londres, com iates e restaurantes.\n• Dickens Inn: pub de madeira com flores na fachada.\n• Recebe o Victorian Christmas Market no Natal.",
+   "tags": [
+    "gratis",
+    "natal"
+   ],
+   "lat": 51.507006,
+   "lng": -0.071476,
+   "photos": []
+  },
+  {
+   "id": "ldn-millennium-bridge",
+   "city": "london",
+   "cat": "pontos",
+   "name": "Millennium Bridge",
+   "address": "Thames Embankment, London SE1 9JE",
+   "hours": "24h",
+   "price": "Grátis",
+   "info": "Ponte de pedestres entre a Catedral de St Paul e a Tate Modern.\n• Aparece destruída em Harry Potter e o Enigma do Príncipe.\n• Vista da St Paul's de um lado e do The Shard/Tower Bridge do outro.",
+   "tags": [
+    "gratis"
+   ],
+   "lat": 51.510173,
+   "lng": -0.098438,
+   "photos": []
+  },
+  {
+   "id": "ldn-queens-walk",
+   "city": "london",
+   "cat": "pontos",
+   "name": "The Queen's Walk (South Bank)",
+   "address": "Queen's Walk, London SE1 7PB",
+   "hours": "Livre",
+   "price": "Grátis",
+   "info": "Calçadão à beira do Tâmisa que vai da London Eye até a Tower Bridge (corrigi o nome: Queen's Walk).\n• Artistas de rua, feira de livros usados sob a Waterloo Bridge e skate park.\n• No Natal: Southbank Centre Winter Market.",
+   "tags": [
+    "gratis",
+    "natal"
+   ],
+   "lat": null,
+   "lng": null,
+   "photos": []
+  },
+  {
+   "id": "ldn-greenwich",
+   "city": "london",
+   "cat": "pontos",
+   "name": "Greenwich (Thames Path)",
+   "address": "Cutty Sark Gardens, Greenwich, London SE10",
+   "hours": "Livre (Greenwich Market 10h–17h30)",
+   "price": "Grátis",
+   "info": "Bairro mais histórico, na margem do rio Tâmisa.\n• Linha do meridiano (Royal Observatory).\n• Navio Cutty Sark, Greenwich Market (feira coberta com comida) e Greenwich Park com vista do skyline.\n• Chegue pelo Uber Boat (passeio bonito) ou DLR.",
+   "tags": [
+    "gratis"
+   ],
+   "notes": "- Trafalgar Tavern, um dos pubs mais famosos e antigos",
+   "lat": null,
+   "lng": null,
+   "photos": [
+    {
+     "src": "img/ldn-greenwich/pdf1",
+     "w": 456,
+     "h": 679,
+     "credit": "Foto do seu PDF"
+    },
+    {
+     "src": "img/ldn-greenwich/pdf2",
+     "w": 480,
+     "h": 341,
+     "credit": "Foto do seu PDF"
+    },
+    {
+     "src": "img/ldn-greenwich/pdf3",
+     "w": 332,
+     "h": 682,
+     "credit": "Foto do seu PDF"
+    }
+   ]
+  },
+  {
+   "id": "ldn-somerset-house",
+   "city": "london",
+   "cat": "pontos",
+   "name": "Somerset House",
+   "address": "Strand, London WC2R 1LA",
+   "hours": "Pátio 8h–23h; galerias 10h–18h",
+   "price": "Grátis · patinação £11–28,50",
+   "info": "Palácio neoclássico à beira do rio com um pátio enorme.\n• No inverno o pátio vira rinque de patinação ao lado de uma árvore de Natal gigante (2026: 11/nov a 10/jan).\n• Courtauld Gallery (Van Gogh, Manet) no mesmo prédio.",
+   "tags": [
+    "natal"
+   ],
+   "season": {
+    "from": "11-11",
+    "to": "01-10",
+    "label": "Patinação: 11/nov – 10/jan (2026)"
+   },
+   "lat": 51.5111,
+   "lng": -0.1178,
+   "photos": []
+  },
+  {
+   "id": "ldn-nhm",
+   "city": "london",
+   "cat": "pontos",
+   "name": "Natural History Museum",
+   "address": "Cromwell Road, London SW7 5BD",
+   "hours": "10h–17h50 todos os dias",
+   "price": "Grátis (rinque de patinação no inverno é pago)",
+   "info": "Museu de história natural num prédio que parece uma catedral.\n• Hintze Hall com o esqueleto da baleia-azul \"Hope\", galeria dos dinossauros e o terremoto simulado.\n• No inverno tem rinque de patinação no jardim (2026: de ~19/nov a 3/jan).\n• Do lado: Victoria & Albert Museum e Science Museum (também grátis). Estação South Kensington.",
+   "tags": [
+    "gratis",
+    "natal"
+   ],
+   "lat": 51.496111,
+   "lng": -0.176389,
+   "photos": []
+  },
+  {
+   "id": "ldn-outernet",
+   "city": "london",
+   "cat": "pontos",
+   "name": "Outernet",
+   "address": "Now Building, Denmark Street, London WC2H 8LH",
+   "hours": "~8h–24h",
+   "price": "Grátis",
+   "info": "Espaço com telões imersivos do chão ao teto (The Now Building) que exibem obras e vídeos que mudam o tempo todo.\n• Fica na saída da estação Tottenham Court Road (Elizabeth/Central/Northern).\n• Denmark Street, ao lado, é a \"Tin Pan Alley\" — rua das lojas de guitarra.",
+   "tags": [
+    "gratis"
+   ],
+   "lat": 51.5159,
+   "lng": -0.13,
+   "photos": []
+  },
+  {
+   "id": "ldn-camden-market",
+   "city": "london",
+   "cat": "pontos",
+   "name": "Camden Market",
+   "address": "Camden Market, 54–56 Camden Lock Place, London NW1 8AF",
+   "hours": "10h–18h (comidas até mais tarde)",
+   "price": "Grátis",
+   "info": "Bairro alternativo e bem lotado, turístico (Camden Town).\n• Centenas de barracas de comida de rua do mundo todo, lojas de roupa vintage e o canal.\n• Placa do Camden Lock na ponte — foto clássica.\n• Estação Camden Town (Northern) — no domingo à tarde ela pode ficar só de saída.",
+   "tags": [
+    "gratis"
+   ],
+   "lat": 51.541389,
+   "lng": -0.146389,
+   "photos": [
+    {
+     "src": "img/ldn-camden-market/pdf1",
+     "w": 347,
+     "h": 533,
+     "credit": "Foto do seu PDF"
+    },
+    {
+     "src": "img/ldn-camden-market/pdf2",
+     "w": 426,
+     "h": 378,
+     "credit": "Foto do seu PDF"
+    },
+    {
+     "src": "img/ldn-camden-market/pdf3",
+     "w": 174,
+     "h": 494,
+     "credit": "Foto do seu PDF"
+    }
+   ]
+  },
+  {
+   "id": "ldn-borough-market",
+   "city": "london",
+   "cat": "pontos",
+   "name": "Borough Market",
+   "address": "8 Southwark Street, London SE1 1TL",
+   "hours": "seg–sex 10h–17h, sáb 9h–17h, dom 10h–16h",
+   "price": "Grátis",
+   "info": "Mercadão mais antigo e famoso de Londres (mais de mil anos!).\n• Comidas típicas e famosas, obrigatório experimentar.\n• Lojinhas de lembrancinha (ímã, bolsas…).\n• Vá com fome e cedo — perto do meio-dia lota. Estação London Bridge.",
+   "tags": [
+    "gratis"
+   ],
+   "lat": 51.505556,
+   "lng": -0.090833,
+   "photos": [
+    {
+     "src": "img/food-black-pig/pdf1",
+     "w": 375,
+     "h": 393,
+     "credit": "Foto do seu PDF"
+    }
+   ]
+  },
+  {
+   "id": "ldn-london-eye",
+   "city": "london",
+   "cat": "passeios",
+   "name": "London Eye",
+   "address": "Riverside Building, County Hall, London SE1 7PB",
+   "hours": "seg–sex 11h–18h; sáb–dom 10h–20h30 (varia)",
+   "price": "~£29–35 online (Fast Track ~£45)",
+   "info": "Roda-gigante de 135 m à beira do Tâmisa; uma volta leva uns 30 min.\n• Compre online com horário marcado (mais barato que na hora).\n• O pôr do sol (~16h em novembro) é o horário mais disputado.\n• Em frente ao Big Ben — do outro lado da Westminster Bridge.",
+   "tags": [
+    "reserva"
+   ],
+   "lat": 51.5033,
+   "lng": -0.1194,
+   "photos": []
+  },
+  {
+   "id": "ldn-horizon-22",
+   "city": "london",
+   "cat": "passeios",
+   "name": "Horizon 22",
+   "address": "22 Bishopsgate, London EC2N 4BQ",
+   "hours": "seg–sex 10h–18h, sáb 10h–17h, dom 10h–16h",
+   "price": "Grátis (reserva obrigatória)",
+   "info": "Mirante mais alto da Europa (254 m, 58º andar) e de graça.\n• Tem que fazer reserva, mas é gratuito: os ingressos saem com até ~60 dias de antecedência (às 10h).\n• Leve documento com foto (o nome tem que bater com a reserva) — tem segurança tipo aeroporto.\n• Do lado: Sky Garden, Garden at 120 e Leadenhall.",
+   "tags": [
+    "gratis",
+    "reserva"
+   ],
+   "lat": 51.5145,
+   "lng": -0.0829,
+   "photos": [
+    {
+     "src": "img/ldn-horizon-22/pdf1",
+     "w": 474,
+     "h": 633,
+     "credit": "Foto do seu PDF"
+    },
+    {
+     "src": "img/ldn-horizon-22/pdf2",
+     "w": 307,
+     "h": 597,
+     "credit": "Foto do seu PDF"
+    },
+    {
+     "src": "img/ldn-horizon-22/pdf3",
+     "w": 321,
+     "h": 701,
+     "credit": "Foto do seu PDF"
+    }
+   ]
+  },
+  {
+   "id": "ldn-sky-garden",
+   "city": "london",
+   "cat": "passeios",
+   "name": "Sky Garden",
+   "address": "1 Sky Garden Walk, London EC3M 8AF",
+   "hours": "seg–sex 10h–18h; sáb–dom 11h–21h",
+   "price": "Grátis (reserva com até 3 semanas)",
+   "info": "Jardim tropical no topo do prédio \"Walkie-Talkie\" (35º andar), com bares e restaurantes.\n• Grátis, mas precisa reservar: os horários saem semanalmente, com até 3 semanas de antecedência.\n• Quem reserva restaurante lá em cima não precisa de ingresso.\n• Fecha para manutenção em alguns dias — veja a página de \"closure dates\".",
+   "tags": [
+    "gratis",
+    "reserva"
+   ],
+   "lat": 51.51128,
+   "lng": -0.08353,
+   "photos": []
+  },
+  {
+   "id": "ldn-garden-120",
+   "city": "london",
+   "cat": "passeios",
+   "name": "The Garden at 120",
+   "address": "120 Fenchurch Street, London EC3M 5BA",
+   "hours": "Inverno: seg–sex 10h–18h30, sáb–dom 10h–17h (fecha feriados)",
+   "price": "Grátis, sem reserva",
+   "info": "O maior jardim suspenso público de Londres (15º andar), ao ar livre, com vista para o Gherkin.\n• Não precisa reservar — ótimo plano B se o Sky Garden estiver esgotado.\n• Perto: St Dunstan in the East, ruínas de uma igreja bombardeada que viraram jardim.",
+   "tags": [
+    "gratis"
+   ],
+   "lat": null,
+   "lng": null,
+   "photos": []
+  },
+  {
+   "id": "ldn-cable-car",
+   "city": "london",
+   "cat": "passeios",
+   "name": "Teleférico (IFS Cloud Cable Car)",
+   "address": "Greenwich Peninsula Terminal, Edmund Halley Way, London SE10 0FR",
+   "hours": "~7h–21h (fins de semana a partir das 9h; varia)",
+   "price": "£6 adulto (só ida) · £12 ida e volta",
+   "info": "Teleférico sobre o Tâmisa entre Greenwich Peninsula (ao lado da O2) e Royal Docks — 10 min de viagem.\n• Paga com contactless/Oyster na catraca.\n• Combine com a The O2 (shows da 1D) e com o Uber Boat até North Greenwich.",
+   "lat": 51.503611,
+   "lng": 0.013056,
+   "photos": []
+  },
+  {
+   "id": "ldn-uber-boat",
+   "city": "london",
+   "cat": "passeios",
+   "name": "Uber Boat (barco no Tâmisa)",
+   "address": "Westminster Pier, London SW1A 2JH",
+   "hours": "~6h30–22h (frequência de 20 min)",
+   "price": "~£9–12 por trecho (contactless)",
+   "info": "Barco do transporte público (Thames Clippers). É o jeito mais bonito de ir de Westminster até Greenwich, passando por baixo da Tower Bridge.\n• Rota RB1: Westminster → London Eye → Bankside → London Bridge → Tower → Canary Wharf → Greenwich.\n• Sugestão minha: ir de barco e voltar de DLR.",
+   "lat": null,
+   "lng": null,
+   "photos": []
+  },
+  {
+   "id": "ldn-winter-wonderland",
+   "city": "london",
+   "cat": "natal",
+   "name": "Winter Wonderland",
+   "address": "Hyde Park, London W2 2UH",
+   "hours": "~10h–22h (dias úteis a partir das 11h; última entrada 21h30)",
+   "price": "Entrada £1 (seg–qui em nov., off-peak) a ~£8,50 (pico) · brinquedos £6–10",
+   "info": "O maior evento de Natal de Londres, no Hyde Park.\n• Muitas comidas típicas e deliciosas, muitas luzes e tudo decorado, com clima natalino.\n• 7 a 10 £ de entrada (compre antes, com horário marcado) e 6 a 10 £ cada brinquedo.\n• Em 2026: de 19/nov a 3/jan, fechado no dia 25/dez. Ir num dia de semana de novembro sai mais barato.",
+   "tags": [
+    "natal",
+    "reserva"
+   ],
+   "season": {
+    "from": "11-19",
+    "to": "01-03",
+    "label": "19/nov – 3/jan (2026)"
+   },
+   "lat": 51.507819,
+   "lng": -0.1578,
+   "photos": [
+    {
+     "src": "img/ldn-winter-wonderland/pdf1",
+     "w": 565,
+     "h": 1200,
+     "credit": "Foto do seu PDF"
+    },
+    {
+     "src": "img/ldn-winter-wonderland/pdf2",
+     "w": 688,
+     "h": 1200,
+     "credit": "Foto do seu PDF"
+    },
+    {
+     "src": "img/ldn-winter-wonderland/pdf3",
+     "w": 708,
+     "h": 1000,
+     "credit": "Foto do seu PDF"
+    }
+   ]
+  },
+  {
+   "id": "ldn-leicester-xmas",
+   "city": "london",
+   "cat": "natal",
+   "name": "Christmas Market – Leicester Square",
+   "address": "Leicester Square, London WC2H 7LU",
+   "hours": "10h–22h · patinação 10h15–21h15",
+   "price": "Entrada gratuita · comida £5–20 · patinação ~£15–16",
+   "info": "Leicester Square, no Soho.\n• Entrada gratuita. A alimentação custa 5 a 20 £ (valor alto, porém perto tem muitos restaurantes com valores bons).\n• 16 £ a patinação no gelo (rinque ao redor da estátua de Shakespeare, sessões de 45 min).\n• Tudo decorado e clima natalino; bem rústico, feirinha de rua.\n• Em 2026: de 31/out a 3/jan (fechado no dia 25/dez).",
+   "tags": [
+    "natal",
+    "gratis"
+   ],
+   "season": {
+    "from": "10-31",
+    "to": "01-03",
+    "label": "31/out – 3/jan (2026)"
+   },
+   "lat": 51.5104,
+   "lng": -0.1301,
+   "photos": [
+    {
+     "src": "img/ldn-leicester-xmas/pdf1",
+     "w": 796,
+     "h": 1200,
+     "credit": "Foto do seu PDF"
+    },
+    {
+     "src": "img/ldn-leicester-xmas/pdf2",
+     "w": 1200,
+     "h": 1002,
+     "credit": "Foto do seu PDF"
+    },
+    {
+     "src": "img/ldn-leicester-xmas/pdf3",
+     "w": 1007,
+     "h": 964,
+     "credit": "Foto do seu PDF"
+    },
+    {
+     "src": "img/ldn-leicester-xmas/pdf4",
+     "w": 849,
+     "h": 1076,
+     "credit": "Foto do seu PDF"
+    }
+   ]
+  },
+  {
+   "id": "ldn-victorian-market",
+   "city": "london",
+   "cat": "natal",
+   "name": "The Victorian Christmas Market",
+   "address": "Marble Quay, St Katharine Docks, London E1W 1AT",
+   "hours": "11h–20h",
+   "price": "Entrada gratuita",
+   "info": "Em St Katharine Docks, do lado da Tower Bridge.\n• Mais simples, apenas barraquinhas, em frente ao pub Dickens Inn.\n• Tudo decorado e clima natalino; bem rústico, feirinha de rua.\n• Em 2026: de 7/nov a 3/jan (fechado no dia 25/dez).",
+   "tags": [
+    "natal",
+    "gratis"
+   ],
+   "season": {
+    "from": "11-07",
+    "to": "01-03",
+    "label": "7/nov – 3/jan (2026)"
+   },
+   "lat": null,
+   "lng": null,
+   "photos": []
+  },
+  {
+   "id": "ldn-trafalgar-market",
+   "city": "london",
+   "cat": "natal",
+   "name": "Trafalgar Market",
+   "address": "Trafalgar Square, London WC2N 5DN",
+   "hours": "11h–21h (estimado)",
+   "price": "Entrada gratuita",
+   "info": "Na Trafalgar Square, a praça de \"One Thing\".\n• Mais voltado à gastronomia.\n• Tudo decorado e clima natalino; bem rústico, feirinha de rua.\n• A árvore da Noruega costuma ser acesa na primeira quinta de dezembro (2026: 3/dez).\n• As datas de 2026 não tinham saído oficialmente: a abertura foi estimada entre 6 e 15/nov.",
+   "tags": [
+    "natal",
+    "gratis"
+   ],
+   "season": {
+    "from": "11-14",
+    "to": "01-04",
+    "label": "meados de nov – início de jan (estimado)"
+   },
+   "lat": 51.50795,
+   "lng": -0.128,
+   "photos": []
+  },
+  {
+   "id": "ldn-winter-by-the-river",
+   "city": "london",
+   "cat": "natal",
+   "name": "Winter by the River",
+   "address": "London Bridge City, Riverside, London SE1 2DB",
+   "hours": "~11h–22h",
+   "price": "Entrada gratuita",
+   "info": "Na margem do rio, entre a London Bridge e a Tower Bridge.\n• Mais voltado à gastronomia.\n• Tudo decorado e clima natalino; bem chique, a \"Faria Lima\" de Londres.\n• Chalés de madeira, rooftop bar aquecido, curling no píer e cantos de Natal no Hay's Galleria.\n• Em 2026: de 10/nov a 3/jan (fechado no dia 25/dez).",
+   "tags": [
+    "natal",
+    "gratis"
+   ],
+   "season": {
+    "from": "11-10",
+    "to": "01-03",
+    "label": "10/nov – 3/jan (2026)"
+   },
+   "lat": 51.5049,
+   "lng": -0.0819,
+   "photos": []
+  },
+  {
+   "id": "ldn-battersea-xmas",
+   "city": "london",
+   "cat": "natal",
+   "name": "Battersea Power Station",
+   "address": "Battersea Power Station, Circus Rd W, London SW11 8DD",
+   "hours": "Glide (patinação): 11h–22h; fins de semana 10h–23h",
+   "price": "Entrada gratuita · patinação Glide desde ~£19–21",
+   "info": "A antiga usina, que hoje é shopping.\n• Entrada gratuita; a feira fica meio dentro do shopping, meio fora.\n• Mais voltado a brincadeiras.\n• Muitas luzes; tudo decorado e clima natalino.\n• Tem a patinação mais famosa (Glide, à beira do rio). Em 2026: 6/nov a 3/jan, sessões de 45 min.\n• Lift 109: elevador até o topo de uma das chaminés (pago).",
+   "tags": [
+    "natal",
+    "gratis"
+   ],
+   "season": {
+    "from": "11-05",
+    "to": "01-03",
+    "label": "5/nov – 3/jan (2026)"
+   },
+   "lat": 51.481667,
+   "lng": -0.144722,
+   "photos": []
+  },
+  {
+   "id": "ldn-kings-cross-xmas",
+   "city": "london",
+   "cat": "natal",
+   "name": "King's Cross – Granary Square",
+   "address": "Granary Square, London N1C 4AA",
+   "hours": "~11h–22h",
+   "price": "Entrada gratuita · patinação ~£13",
+   "info": "Granary Square, em King's Cross.\n• Um pouco mais simples, mais feira de rua, porém com muita decoração.\n• Comidas caseiras.\n• 13 £ a patinação \"balada\" (pista de patins com DJ).\n• Tudo decorado e clima natalino.\n• Em 2026: de 26/nov a 3/jan (fechado nos dias 25 e 26/dez e 1/jan).\n• A Plataforma 9¾ de Harry Potter fica na estação, do lado.",
+   "tags": [
+    "natal",
+    "gratis"
+   ],
+   "season": {
+    "from": "11-26",
+    "to": "01-03",
+    "label": "26/nov – 3/jan (2026)"
+   },
+   "lat": 51.535556,
+   "lng": -0.125,
+   "photos": []
+  },
+  {
+   "id": "ldn-spitalfields-xmas",
+   "city": "london",
+   "cat": "natal",
+   "name": "Christmas Old Spitalfields Market",
+   "address": "16 Horner Square, London E1 6EW",
+   "hours": "Bancas ~10h–18h; o mercado fica aberto até mais tarde",
+   "price": "Entrada gratuita",
+   "info": "O Old Spitalfields Market (mercadão).\n• É um mercadão da cidade, porém nessa época deixam mais voltado para feira natalina.\n• Comidas típicas.\n• Luzes acesas por volta de 11–12/nov.\n• Ao lado: Brick Lane (bagels 24h) e o Poppies (fish & chips).",
+   "tags": [
+    "natal",
+    "gratis"
+   ],
+   "season": {
+    "from": "11-11",
+    "to": "12-24",
+    "label": "~11/nov – 24/dez (2026)"
+   },
+   "lat": 51.519444,
+   "lng": -0.075278,
+   "photos": []
+  },
+  {
+   "id": "ldn-covent-garden-xmas",
+   "city": "london",
+   "cat": "natal",
+   "name": "Christmas Covent Garden",
+   "address": "Covent Garden Piazza, London WC2E 8RF",
+   "hours": "seg–sáb 10h–21h, dom 12h–17h",
+   "price": "Entrada gratuita",
+   "info": "Covent Garden.\n• Shopping que expande para o Natal: shows e atrações, tudo decorado e clima natalino.\n• Árvore gigante na West Piazza, sinos dourados e guirlandas no Market Building.\n• Em 2026 as luzes acenderam em 12/nov, e houve neve artificial de hora em hora de 4 a 31/dez.",
+   "tags": [
+    "natal",
+    "gratis"
+   ],
+   "season": {
+    "from": "11-12",
+    "to": "01-02",
+    "label": "12/nov – 2/jan (2026)"
+   },
+   "lat": 51.51199,
+   "lng": -0.12293,
+   "photos": []
+  },
+  {
+   "id": "ldn-southbank-winter",
+   "city": "london",
+   "cat": "natal",
+   "name": "Southbank Centre Winter Market",
+   "address": "Belvedere Rd, London SE1 8XX",
+   "hours": "~12h–22h (fins de semana a partir das 10h)",
+   "price": "Entrada gratuita",
+   "info": "Chalés de madeira ao longo do Tâmisa, ao lado da London Eye, com comida de rua, vinho quente e presentes.\n• Fica no caminho do Queen's Walk, então dá para juntar com a London Eye e o Big Ben.\n• Datas aproximadas: início de nov a início de jan.",
+   "tags": [
+    "natal",
+    "gratis"
+   ],
+   "season": {
+    "from": "11-06",
+    "to": "01-04",
+    "label": "início de nov – início de jan (estimado)"
+   },
+   "lat": 51.505711,
+   "lng": -0.116761,
+   "photos": []
+  },
+  {
+   "id": "ldn-ever-after",
+   "city": "london",
+   "cat": "natal",
+   "name": "Ever After Garden",
+   "address": "Duke of York Square, King's Road, London SW3 4LY",
+   "hours": "das 15h às 21h",
+   "price": "Entrada gratuita (doação opcional)",
+   "info": "Um campo de 30 mil rosas brancas iluminadas, com entrada gratuita.\n• Cada rosa pode ser dedicada a alguém que já se foi; a renda vai para o hospital The Royal Marsden.\n• O local muda de vez em quando (até 2024 foi em Grosvenor Square). Em 2026: 5/nov a 21/dez em Chelsea.\n• Estação Sloane Square.",
+   "tags": [
+    "natal",
+    "gratis"
+   ],
+   "season": {
+    "from": "11-05",
+    "to": "12-21",
+    "label": "5/nov – 21/dez (2026)"
+   },
+   "lat": null,
+   "lng": null,
+   "photos": [
+    {
+     "src": "img/ldn-ever-after/pdf1",
+     "w": 615,
+     "h": 817,
+     "credit": "Foto do seu PDF"
+    },
+    {
+     "src": "img/ldn-ever-after/pdf2",
+     "w": 399,
+     "h": 643,
+     "credit": "Foto do seu PDF"
+    }
+   ]
+  },
+  {
+   "id": "ldn-kew",
+   "city": "london",
+   "cat": "natal",
+   "name": "Christmas at Kew",
+   "address": "Royal Botanic Gardens, Kew, Richmond TW9 3AE",
+   "hours": "Entradas com horário marcado ~16h20–22h",
+   "price": "~£25–37 adulto (fora de pico / pico)",
+   "info": "Trilha de luzes de Natal dentro dos jardins botânicos de Kew — um dos passeios de Natal mais bonitos de Londres.\n• Compre antes: os horários mais disputados esgotam. O ingresso é separado da visita de dia aos jardins.\n• Em 2026: de 13/nov a 3/jan, fechado em alguns dias (16, 23 e 28/nov e 25/dez).\n• Dá para juntar com Richmond (Ted Lasso) no mesmo dia. Estação Kew Gardens (District/Overground).",
+   "tags": [
+    "natal",
+    "reserva"
+   ],
+   "season": {
+    "from": "11-13",
+    "to": "01-03",
+    "label": "13/nov – 3/jan (2026)"
+   },
+   "lat": 51.478889,
+   "lng": -0.293611,
+   "photos": []
+  },
+  {
+   "id": "ldn-bunsik",
+   "city": "london",
+   "cat": "restaurantes",
+   "name": "Bunsik",
+   "address": "Bunsik, Charing Cross Road, London WC2H",
+   "hours": "~11h–22h",
+   "price": "£",
+   "info": "Lanchonete coreana famosa pelo corn dog (o \"enroladinho de salsicha\" empanado com batata).\n• Escolha salsicha, mussarela ou meio a meio, com açúcar e molhos por cima.\n• Pertinho de Chinatown e Leicester Square.",
+   "lat": null,
+   "lng": null,
+   "photos": []
+  },
+  {
+   "id": "ldn-hard-rock",
+   "city": "london",
+   "cat": "restaurantes",
+   "name": "Hard Rock Cafe London",
+   "address": "150 Old Park Lane, London W1K 1QZ",
+   "hours": "~11h30–23h",
+   "price": "££",
+   "info": "O primeiro Hard Rock Cafe do mundo (1971), em frente ao Hyde Park Corner.\n• \"The Vault\": cofre com memorabilia do rock (guitarras dos Beatles, Hendrix).\n• Loja de camisetas do lado.\n• Perto do Winter Wonderland — dá para ir depois.",
+   "lat": null,
+   "lng": null,
+   "photos": []
+  },
+  {
+   "id": "ldn-1864",
+   "city": "london",
+   "cat": "restaurantes",
+   "name": "1864 Rooftop Bar & Kitchen",
+   "address": "John Lewis, 300 Oxford Street (6º andar), London W1C 1DX",
+   "hours": "seg–sáb 12h–22h, dom 12h–21h",
+   "price": "££",
+   "info": "Rooftop no topo da loja John Lewis (fundada em 1864), com estufas de vidro privativas, drinks e pratinhos.\n• Ótimo para uma pausa nas compras da Oxford Street.\n• Vale reservar uma estufa (greenhouse) — no inverno é o lugar mais disputado.",
+   "lat": null,
+   "lng": null,
+   "photos": []
+  },
+  {
+   "id": "ldn-dishoom",
+   "city": "london",
+   "cat": "restaurantes",
+   "name": "Dishoom Covent Garden",
+   "address": "12 Upper St Martin's Lane, London WC2H 9FB",
+   "hours": "seg–sex 8h–23h, sáb–dom 9h–23h",
+   "price": "££",
+   "info": "Restaurante indiano inspirado nos cafés iranianos de Bombaim — um dos mais amados de Londres.\n• Fila quase sempre: chegue cedo ou entre na lista de espera pelo celular.\n• O café da manhã é famoso (bacon naan roll).",
+   "lat": null,
+   "lng": null,
+   "photos": []
+  },
+  {
+   "id": "ldn-poppies",
+   "city": "london",
+   "cat": "restaurantes",
+   "name": "Poppies Fish & Chips",
+   "address": "6–8 Hanbury Street, London E1 6QR",
+   "hours": "~11h–22h",
+   "price": "££",
+   "info": "Fish & chips tradicional, com decoração de lanchonete anos 50 — servido no papel de jornal.\n• Ao lado de Spitalfields e da Brick Lane (também tem unidade em Camden).",
+   "lat": null,
+   "lng": null,
+   "photos": []
+  },
+  {
+   "id": "ldn-churchill-arms",
+   "city": "london",
+   "cat": "restaurantes",
+   "name": "The Churchill Arms",
+   "address": "119 Kensington Church Street, London W8 7LN",
+   "hours": "~11h–23h",
+   "price": "££",
+   "info": "Pub de 1750 coberto de flores — e, no Natal, de dezenas de árvores de Natal e luzes na fachada.\n• Curiosidade: serve comida tailandesa num salão cheio de plantas.\n• Entre Notting Hill e Kensington.",
+   "tags": [
+    "natal"
+   ],
+   "lat": null,
+   "lng": null,
+   "photos": [
+    {
+     "src": "img/ldn-churchill-arms/pdf1",
+     "w": 384,
+     "h": 377,
+     "credit": "Foto do seu PDF"
+    }
+   ]
+  },
+  {
+   "id": "ldn-padella",
+   "city": "london",
+   "cat": "restaurantes",
+   "name": "Padella (Borough)",
+   "address": "6 Southwark Street, London SE1 1TQ",
+   "hours": "seg–sáb 12h–22h, dom 12h–21h",
+   "price": "£",
+   "info": "Massa fresca feita na hora, barata e muito famosa, na entrada do Borough Market.\n• Não aceita reserva: entre na fila virtual pelo app/QR na porta e vá passear no mercado.",
+   "lat": null,
+   "lng": null,
+   "photos": []
+  },
+  {
+   "id": "ldn-flat-iron",
+   "city": "london",
+   "cat": "restaurantes",
+   "name": "Flat Iron (Covent Garden)",
+   "address": "17 Henrietta Street, London WC2E 8QH",
+   "hours": "~12h–23h",
+   "price": "£",
+   "info": "Steak barato e muito bom, com sorvete de graça na saída.\n• Rede com várias unidades no centro (Soho, Covent Garden, London Bridge).",
+   "lat": null,
+   "lng": null,
+   "photos": []
+  },
+  {
+   "id": "ldn-nandos",
+   "city": "london",
+   "cat": "restaurantes",
+   "name": "Nando's (Covent Garden)",
+   "address": "66–68 Chandos Place, London WC2N 4HG",
+   "hours": "~11h30–23h",
+   "price": "£",
+   "info": "Rede de frango peri-peri — famosa entre os fãs porque o Niall Horan sempre disse que é o restaurante favorito dele.\n• Tem unidades por toda Londres; esta fica entre Covent Garden e Trafalgar Square.",
+   "also": [
+    "onedirection"
+   ],
+   "lat": null,
+   "lng": null,
+   "photos": []
+  },
+  {
+   "id": "ldn-sketch",
+   "city": "london",
+   "cat": "restaurantes",
+   "name": "Sketch (afternoon tea rosa)",
+   "address": "9 Conduit Street, London W1S 2XG",
+   "hours": "Afternoon tea ~11h30–16h",
+   "price": "£££ (afternoon tea ~£90)",
+   "info": "O salão rosa (The Gallery) mais fotografado de Londres e os banheiros em forma de ovo.\n• Afternoon tea completo com sanduichinhos, scones e doces — reserve com bastante antecedência.",
+   "tags": [
+    "reserva"
+   ],
+   "lat": 51.5127,
+   "lng": -0.141556,
+   "photos": []
+  },
+  {
+   "id": "ldn-duck-waffle",
+   "city": "london",
+   "cat": "restaurantes",
+   "name": "Duck & Waffle",
+   "address": "110 Bishopsgate (40º andar), London EC2N 4AY",
+   "hours": "todos os dias até tarde",
+   "price": "£££",
+   "info": "Restaurante no 40º andar com vista da City — do lado do Horizon 22.\n• O prato que dá nome à casa: waffle com coxa de pato confitada, ovo frito e xarope de bordo.",
+   "tags": [
+    "reserva"
+   ],
+   "lat": 51.516111,
+   "lng": -0.080833,
+   "photos": []
+  },
+  {
+   "id": "ldn-bao",
+   "city": "london",
+   "cat": "restaurantes",
+   "name": "Bao Soho",
+   "address": "53 Lexington Street, London W1F 9AS",
+   "hours": "~12h–22h",
+   "price": "£",
+   "info": "Pãozinho taiwanês no vapor recheado — pequeno, rápido e barato.\n• Costuma ter fila; o balcão gira rápido.",
+   "lat": null,
+   "lng": null,
+   "photos": []
+  },
+  {
+   "id": "ldn-blacklock",
+   "city": "london",
+   "cat": "restaurantes",
+   "name": "Blacklock Soho (Sunday roast)",
+   "address": "24 Great Windmill Street, London W1D 7LG",
+   "hours": "~12h–23h; Sunday roast aos domingos",
+   "price": "££",
+   "info": "Lugar ótimo para provar o Sunday roast, o almoço de domingo britânico.\n• Reserve o domingo com antecedência.",
+   "tags": [
+    "reserva"
+   ],
+   "lat": null,
+   "lng": null,
+   "photos": []
+  },
+  {
+   "id": "1d-one-thing",
+   "city": "london",
+   "cat": "onedirection",
+   "name": "Clipe \"One Thing\" (Trafalgar → Westminster)",
+   "address": "Trafalgar Square, London WC2N 5DN",
+   "hours": "24h",
+   "price": "Grátis",
+   "info": "O clipe de \"One Thing\" foi dirigido por Declan Whitebloom e gravado em Londres em 28/11/2011. Nele a banda passeia pelos cartões-postais da cidade — Trafalgar Square, ônibus vermelho de dois andares, Big Ben e a região de Westminster.\n• Roteiro de fã: Trafalgar Square (fotos nos leões) → Whitehall → Big Ben/Westminster Bridge, de preferência de ônibus de dois andares (as linhas 11, 24 e 88 passam por ali).\n• Dá para fazer o trajeto na mesma época do ano em que o clipe foi gravado (fim de novembro)!",
+   "tags": [
+    "gratis"
+   ],
+   "lat": 51.50766,
+   "lng": -0.12786,
+   "photos": []
+  },
+  {
+   "id": "1d-leicester-sq",
+   "city": "london",
+   "cat": "onedirection",
+   "name": "Leicester Square — estreia de \"This Is Us\"",
+   "address": "Leicester Square, London WC2H 7LU",
+   "hours": "24h",
+   "price": "Grátis",
+   "info": "A estreia mundial do filme \"One Direction: This Is Us\" foi aqui em 20/08/2013, no cinema Empire, com milhares de fãs ocupando a praça.\n• Na mesma praça fica a sede da rádio Capital FM (Global, nº 30), onde a banda deu muitas entrevistas.\n• Em novembro a praça tem feira de Natal e patinação.",
+   "tags": [
+    "gratis"
+   ],
+   "lat": 51.5103,
+   "lng": -0.1302,
+   "photos": []
+  },
+  {
+   "id": "1d-wembley-stadium",
+   "city": "london",
+   "cat": "onedirection",
+   "name": "Wembley Stadium",
+   "address": "Wembley Stadium, London HA9 0WS",
+   "hours": "Tour do estádio ~10h–16h (dias sem evento)",
+   "price": "Tour ~£25",
+   "info": "O 1D lotou o Wembley Stadium em três noites seguidas na Where We Are Tour (junho de 2014).\n• O Harry Styles voltou em junho de 2023 com a Love On Tour, também com várias noites.\n• O tour do estádio passa pelos vestiários, pelo túnel e pela tribuna. Estação Wembley Park (Jubilee/Metropolitan).",
+   "lat": 51.5556,
+   "lng": -0.2794,
+   "photos": []
+  },
+  {
+   "id": "1d-o2",
+   "city": "london",
+   "cat": "onedirection",
+   "name": "The O2",
+   "address": "Peninsula Square, London SE10 0DX",
+   "hours": "Área de lojas/restaurantes ~10h–23h",
+   "price": "Grátis (shows pagos)",
+   "info": "Arena onde o 1D fez a sequência de shows da Take Me Home Tour em Londres (2013), que aparece no filme \"This Is Us\".\n• Também recebe o BRIT Awards: a banda ganhou \"British Single\" com \"What Makes You Beautiful\" em 2012 e \"Global Success\" em 2013 e 2014.\n• Dá para subir no teto da arena (Up at The O2, pago) e emendar no teleférico.",
+   "lat": 51.5029,
+   "lng": 0.0032,
+   "photos": []
+  },
+  {
+   "id": "1d-bbc",
+   "city": "london",
+   "cat": "onedirection",
+   "name": "BBC Broadcasting House (Radio 1)",
+   "address": "Portland Place, London W1A 1AA",
+   "hours": "Só por fora",
+   "price": "Grátis",
+   "info": "Sede da BBC e da Radio 1, onde o 1D participou muitas vezes de entrevistas e programas ao vivo; os fãs costumavam esperar a banda na porta.\n• Prédio art déco bonito; fica a 5 min de Oxford Circus.",
+   "tags": [
+    "gratis"
+   ],
+   "lat": 51.518556,
+   "lng": -0.143833,
+   "photos": []
+  }
+ ],
+ "foods": [
+  {
+   "id": "food-chinatown-bakery",
+   "placeId": "ldn-chinatown",
+   "name": "Peixinho recheado (Chinatown Bakery)",
+   "desc": "Bolinho em forma de peixe (tipo taiyaki/bungeoppang) recheado de creme, feito na hora. Fila rápida e muito barato.",
+   "price": "£1",
+   "where": "Chinatown Bakery, Gerrard Street",
+   "photos": [
+    {
+     "src": "img/food-chinatown-bakery/pdf1",
+     "w": 396,
+     "h": 246,
+     "credit": "Foto do seu PDF"
+    }
+   ]
+  },
+  {
+   "id": "food-bunsik",
+   "placeId": "ldn-chinatown",
+   "name": "Enroladinho de salsicha (corn dog coreano)",
+   "desc": "Salsicha (ou queijo) empanada com cubinhos de batata, frita e com açúcar e molhos por cima — street food coreana.",
+   "price": "£6,20",
+   "where": "Bunsik",
+   "photos": [
+    {
+     "src": "img/food-bunsik/pdf1",
+     "w": 181,
+     "h": 395,
+     "credit": "Foto do seu PDF"
+    }
+   ]
+  },
+  {
+   "id": "food-zala",
+   "placeId": "ldn-camden-market",
+   "name": "Zala",
+   "desc": "Bebida gelada com chantilly servida num copinho com capinha de crochê — a mais fotografada de Camden.",
+   "price": "£9",
+   "where": "Zala",
+   "photos": [
+    {
+     "src": "img/food-zala/pdf1",
+     "w": 213,
+     "h": 296,
+     "credit": "Foto do seu PDF"
+    }
+   ]
+  },
+  {
+   "id": "food-smokeeteers",
+   "placeId": "ldn-camden-market",
+   "name": "Sanduíche de carne desfiada (BBQ)",
+   "desc": "Pão brioche com carne defumada desfiada, molho barbecue e picles.",
+   "price": "£12",
+   "where": "Smokeeteers BBQ",
+   "photos": [
+    {
+     "src": "img/food-smokeeteers/pdf1",
+     "w": 406,
+     "h": 298,
+     "credit": "Foto do seu PDF"
+    }
+   ]
+  },
+  {
+   "id": "food-gnocchi-bar",
+   "placeId": "ldn-camden-market",
+   "name": "Gnocchi no copo",
+   "desc": "Nhoque frito ou cozido no copo, com molhos (tomate, pesto, cacio e pepe) e parmesão.",
+   "price": "£14",
+   "where": "Gnocchi Bar",
+   "photos": [
+    {
+     "src": "img/food-gnocchi-bar/pdf1",
+     "w": 390,
+     "h": 399,
+     "credit": "Foto do seu PDF"
+    }
+   ]
+  },
+  {
+   "id": "food-assador",
+   "placeId": "ldn-camden-market",
+   "name": "Assador — carne com batata",
+   "desc": "Bandeja de batatas com carne grelhada, molho e cebola crocante.",
+   "price": "£12",
+   "where": "Assador",
+   "photos": [
+    {
+     "src": "img/food-assador/pdf1",
+     "w": 312,
+     "h": 319,
+     "credit": "Foto do seu PDF"
+    }
+   ]
+  },
+  {
+   "id": "food-humble-camden",
+   "placeId": "ldn-camden-market",
+   "name": "Humble Crumble",
+   "desc": "Crumble quentinho de frutas com creme (custard) e coberturas — tem barraca aqui e no Borough.",
+   "price": "~£7",
+   "where": "Humble Crumble",
+   "photos": []
+  },
+  {
+   "id": "food-black-pig",
+   "placeId": "ldn-borough-market",
+   "name": "Sanduíche de porco",
+   "desc": "Sanduíche de pernil de porco assado com queijo ralado por cima, salada de repolho e picles — o mais famoso do mercado.",
+   "price": "£13,50",
+   "where": "The Black Pig",
+   "photos": [
+    {
+     "src": "img/food-black-pig/pdf1",
+     "w": 375,
+     "h": 393,
+     "credit": "Foto do seu PDF"
+    }
+   ]
+  },
+  {
+   "id": "food-bread-ahead",
+   "placeId": "ldn-borough-market",
+   "name": "Donut recheado",
+   "desc": "Donut gigante recheado (creme, chocolate, geleia ou caramelo salgado).",
+   "price": "£5",
+   "where": "Bread Ahead",
+   "photos": [
+    {
+     "src": "img/food-bread-ahead/pdf1",
+     "w": 348,
+     "h": 273,
+     "credit": "Foto do seu PDF"
+    }
+   ]
+  },
+  {
+   "id": "food-morango-chocolate",
+   "placeId": "ldn-borough-market",
+   "name": "Morango com chocolate",
+   "desc": "Copo de morangos frescos com chocolate derretido por cima.",
+   "price": "£9",
+   "where": "Barraca de morangos",
+   "photos": [
+    {
+     "src": "img/food-morango-chocolate/pdf1",
+     "w": 351,
+     "h": 252,
+     "credit": "Foto do seu PDF"
+    }
+   ]
+  },
+  {
+   "id": "food-humble-crumble",
+   "placeId": "ldn-borough-market",
+   "name": "Humble Crumble",
+   "desc": "Crumble de frutas quentinho com custard (creme inglês), farofa crocante e coberturas.",
+   "price": "£7",
+   "where": "Humble Crumble",
+   "photos": [
+    {
+     "src": "img/food-humble-crumble/pdf1",
+     "w": 359,
+     "h": 392,
+     "credit": "Foto do seu PDF"
+    }
+   ]
+  },
+  {
+   "id": "food-mac-cheese",
+   "placeId": "ldn-borough-market",
+   "name": "Mac and Cheese",
+   "desc": "Macarrão com muito queijo derretido e farofa crocante por cima.",
+   "price": "£11",
+   "photos": [
+    {
+     "src": "img/food-mac-cheese/pdf1",
+     "w": 378,
+     "h": 392,
+     "credit": "Foto do seu PDF"
+    }
+   ]
+  },
+  {
+   "id": "food-ww-chocolate",
+   "placeId": "ldn-winter-wonderland",
+   "name": "Chocolate quente com chantilly",
+   "desc": "Chocolate quente no copo azul do Winter Wonderland, com chantilly e biscoito.",
+   "price": "~£6",
+   "where": "Barracas do Winter Wonderland",
+   "photos": [
+    {
+     "src": "img/food-ww-chocolate/pdf1",
+     "w": 874,
+     "h": 942,
+     "credit": "Foto do seu PDF"
+    }
+   ]
+  },
+  {
+   "id": "food-ww-batata",
+   "placeId": "ldn-winter-wonderland",
+   "name": "Batata espiral no palito",
+   "desc": "Batata cortada em espiral, frita no palito, com temperos.",
+   "price": "~£7",
+   "where": "Barracas do Winter Wonderland",
+   "photos": []
+  },
+  {
+   "id": "food-ww-bratwurst",
+   "placeId": "ldn-winter-wonderland",
+   "name": "Bratwurst",
+   "desc": "Linguiça alemã grelhada no pão com cebola e mostarda.",
+   "price": "~£9",
+   "where": "Bavarian Village",
+   "photos": []
+  },
+  {
+   "id": "food-mulled-wine",
+   "placeId": "ldn-leicester-xmas",
+   "name": "Mulled wine (vinho quente)",
+   "desc": "Vinho tinto quente com especiarias (canela, cravo, laranja) — a bebida de todas as feiras.",
+   "price": "~£6–7",
+   "where": "Barracas da feira",
+   "photos": []
+  },
+  {
+   "id": "food-bunsik-2",
+   "placeId": "ldn-bunsik",
+   "name": "Corn dog de batata",
+   "desc": "Salsicha empanada com cubinhos de batata, frita e com açúcar e molhos.",
+   "price": "£6,20",
+   "where": "Bunsik",
+   "photos": []
+  },
+  {
+   "id": "food-hr-burger",
+   "placeId": "ldn-hard-rock",
+   "name": "Legendary Burger",
+   "desc": "O hambúrguer clássico da casa, com bacon, cheddar e onion ring.",
+   "price": "~£20",
+   "where": "Hard Rock Cafe",
+   "photos": []
+  },
+  {
+   "id": "food-bacon-naan",
+   "placeId": "ldn-dishoom",
+   "name": "Bacon Naan Roll",
+   "desc": "Pão naan quentinho com bacon defumado, cream cheese, ervas e chutney de tomate (café da manhã).",
+   "price": "~£12",
+   "where": "Dishoom",
+   "photos": []
+  },
+  {
+   "id": "food-black-daal",
+   "placeId": "ldn-dishoom",
+   "name": "House Black Daal",
+   "desc": "Lentilhas pretas cozidas por 24 horas, cremosas — o prato da casa.",
+   "price": "~£10",
+   "where": "Dishoom",
+   "photos": []
+  },
+  {
+   "id": "food-fish-chips",
+   "placeId": "ldn-poppies",
+   "name": "Fish & chips",
+   "desc": "Peixe (bacalhau ou hadoque) empanado na massa de cerveja com batatas grossas, ervilha amassada e molho tártaro.",
+   "price": "~£19",
+   "where": "Poppies",
+   "photos": []
+  },
+  {
+   "id": "food-pint",
+   "placeId": "ldn-churchill-arms",
+   "name": "Pint de cerveja (ale)",
+   "desc": "Uma pint (568 ml) de ale inglesa tirada na hora, no balcão.",
+   "price": "~£7",
+   "where": "The Churchill Arms",
+   "photos": []
+  },
+  {
+   "id": "food-pici",
+   "placeId": "ldn-padella",
+   "name": "Pici cacio e pepe",
+   "desc": "Massa grossa artesanal com queijo pecorino e pimenta-do-reino — o prato mais pedido.",
+   "price": "~£10",
+   "where": "Padella",
+   "photos": []
+  },
+  {
+   "id": "food-flat-iron",
+   "placeId": "ldn-flat-iron",
+   "name": "Flat Iron Steak",
+   "desc": "Bife flat iron grelhado, servido fatiado, com acompanhamentos à parte.",
+   "price": "~£14",
+   "where": "Flat Iron",
+   "photos": []
+  },
+  {
+   "id": "food-peri-peri",
+   "placeId": "ldn-nandos",
+   "name": "Frango peri-peri",
+   "desc": "Frango grelhado no molho de pimenta africana, do suave ao extra-quente, com batata.",
+   "price": "~£12",
+   "where": "Nando's",
+   "photos": []
+  },
+  {
+   "id": "food-afternoon-tea",
+   "placeId": "ldn-sketch",
+   "name": "Afternoon tea",
+   "desc": "Chá servido com sanduichinhos, scones com geleia e clotted cream e docinhos.",
+   "price": "~£90",
+   "where": "Sketch",
+   "photos": []
+  },
+  {
+   "id": "food-duck-waffle",
+   "placeId": "ldn-duck-waffle",
+   "name": "Duck & Waffle",
+   "desc": "Waffle com coxa de pato crocante, ovo frito e maple syrup com mostarda.",
+   "price": "~£24",
+   "where": "Duck & Waffle",
+   "photos": []
+  },
+  {
+   "id": "food-bao",
+   "placeId": "ldn-bao",
+   "name": "Classic Bao",
+   "desc": "Pão de vapor macio com porco desfiado, amendoim e coentro.",
+   "price": "~£6",
+   "where": "Bao",
+   "photos": []
+  },
+  {
+   "id": "food-sunday-roast",
+   "placeId": "ldn-blacklock",
+   "name": "Sunday roast",
+   "desc": "Carnes assadas com batatas assadas, Yorkshire pudding, legumes e muito gravy (molho).",
+   "price": "~£25",
+   "where": "Blacklock",
+   "photos": []
+  }
+ ],
+ "subs": [
+  {
+   "id": "sub-westminster-abbey",
+   "parentId": "ldn-big-ben",
+   "name": "Abadia de Westminster",
+   "desc": "Igreja gótica das coroações e casamentos reais (William e Kate casaram aqui). Visita paga, compre online.",
+   "address": "20 Deans Yd, London SW1P 3PA",
+   "hours": "seg–sáb ~9h30–15h30 (dom só missas)",
+   "price": "~£30",
+   "photos": []
+  },
+  {
+   "id": "sub-westminster-bridge",
+   "parentId": "ldn-big-ben",
+   "name": "Westminster Bridge",
+   "desc": "Ponte verde em frente ao Big Ben: melhor ângulo para foto do Parlamento e da London Eye.",
+   "address": "Westminster Bridge, London SE1 7GA",
+   "hours": "24h",
+   "price": "Grátis",
+   "photos": []
+  },
+  {
+   "id": "sub-victoria-memorial",
+   "parentId": "ldn-buckingham",
+   "name": "Victoria Memorial",
+   "desc": "Monumento dourado em frente ao palácio — melhor lugar para ver a troca da guarda.",
+   "address": "The Mall, London SW1A 1AA",
+   "hours": "24h",
+   "price": "Grátis",
+   "photos": []
+  },
+  {
+   "id": "sub-tower-of-london",
+   "parentId": "ldn-tower-bridge",
+   "name": "Torre de Londres",
+   "desc": "Fortaleza de 1066 com as Joias da Coroa, os corvos e os guardas Beefeaters. Compre online.",
+   "address": "London EC3N 4AB",
+   "hours": "9h–16h30 (dom/seg a partir das 10h)",
+   "price": "~£35",
+   "photos": []
+  },
+  {
+   "id": "sub-national-gallery",
+   "parentId": "ldn-trafalgar",
+   "name": "National Gallery",
+   "desc": "Museu com Van Gogh (Girassóis), Monet, Turner, Da Vinci. Grátis.",
+   "address": "Trafalgar Square, London WC2N 5DN",
+   "hours": "10h–18h (sex até 21h)",
+   "price": "Grátis",
+   "photos": []
+  },
+  {
+   "id": "sub-fortnum",
+   "parentId": "ldn-piccadilly",
+   "name": "Fortnum & Mason 🎄",
+   "desc": "Loja de 1707, fornecedora da família real: chás, biscoitos, geleias e cestas de Natal. As vitrines e a fachada viram um calendário do advento no Natal. Afternoon tea no Jubilee Tea Salon.",
+   "address": "181 Piccadilly, London W1A 1ER",
+   "hours": "seg–sáb 10h–20h, dom 11h30–18h",
+   "price": "Grátis (afternoon tea ~£75)",
+   "photos": []
+  },
+  {
+   "id": "sub-link-burlington",
+   "parentId": "ldn-piccadilly",
+   "name": "Burlington Arcade",
+   "desc": "Galeria coberta de luxo, a mais antiga de Londres — logo ao lado.",
+   "linkId": "ldn-burlington-arcade",
+   "photos": []
+  },
+  {
+   "id": "sub-link-bunsik",
+   "parentId": "ldn-chinatown",
+   "name": "Bunsik",
+   "desc": "Lanchonete coreana do corn dog.",
+   "linkId": "ldn-bunsik",
+   "photos": []
+  },
+  {
+   "id": "sub-kingly-court",
+   "parentId": "ldn-carnaby",
+   "name": "Kingly Court",
+   "desc": "Pátio com três andares de restaurantes (Dirty Bones, Señor Ceviche e outros). Bom para almoço no Soho.",
+   "address": "Kingly Court, London W1B 5PW",
+   "hours": "~11h–23h",
+   "photos": []
+  },
+  {
+   "id": "sub-apple-market",
+   "parentId": "ldn-covent-garden",
+   "name": "Apple Market",
+   "desc": "Barraquinhas de artesanato, joias e lembrancinhas dentro do Market Building.",
+   "address": "The Piazza, London WC2E 8RF",
+   "hours": "10h–18h, dom 11h–17h",
+   "price": "Grátis",
+   "photos": []
+  },
+  {
+   "id": "sub-neals-yard",
+   "parentId": "ldn-covent-garden",
+   "name": "Neal's Yard",
+   "desc": "Pátio escondido de prédios coloridos, cafés e lojinhas naturais — uma das fotos mais bonitas de Covent Garden.",
+   "address": "Neal's Yard, London WC2H 9DP",
+   "hours": "Lojas ~10h–19h",
+   "price": "Grátis",
+   "photos": [
+    {
+     "src": "img/sub-neals-yard/pdf1",
+     "w": 427,
+     "h": 396,
+     "credit": "Foto do seu PDF"
+    }
+   ]
+  },
+  {
+   "id": "sub-link-seven-dials",
+   "parentId": "ldn-covent-garden",
+   "name": "Seven Dials",
+   "desc": "Cruzamento de sete ruas com o relógio-coluna, a 3 min.",
+   "linkId": "ldn-seven-dials",
+   "photos": []
+  },
+  {
+   "id": "sub-link-the-yards",
+   "parentId": "ldn-covent-garden",
+   "name": "The Yards",
+   "desc": "Pátios de lojas e restaurantes ao lado.",
+   "linkId": "ldn-the-yards",
+   "photos": []
+  },
+  {
+   "id": "sub-link-cg-xmas",
+   "parentId": "ldn-covent-garden",
+   "name": "Christmas Covent Garden",
+   "desc": "A programação de Natal do bairro.",
+   "linkId": "ldn-covent-garden-xmas",
+   "photos": []
+  },
+  {
+   "id": "sub-seven-dials-market",
+   "parentId": "ldn-seven-dials",
+   "name": "Seven Dials Market",
+   "desc": "Food hall coberto num antigo armazém de bananas, com dezenas de barracas.",
+   "address": "35 Earlham St, London WC2H 9LD",
+   "hours": "~12h–22h",
+   "photos": []
+  },
+  {
+   "id": "sub-selfridges",
+   "parentId": "ldn-oxford-street",
+   "name": "Selfridges 🎄",
+   "desc": "Loja de departamento de 1909 com vitrines de Natal famosíssimas e uma Christmas Shop enorme.",
+   "address": "400 Oxford St, London W1A 1AB",
+   "hours": "seg–sáb 10h–22h, dom 11h30–18h",
+   "price": "Grátis",
+   "photos": []
+  },
+  {
+   "id": "sub-link-1864",
+   "parentId": "ldn-oxford-street",
+   "name": "1864 Rooftop Bar (John Lewis)",
+   "desc": "Rooftop no 6º andar da John Lewis.",
+   "linkId": "ldn-1864",
+   "photos": []
+  },
+  {
+   "id": "sub-hamleys",
+   "parentId": "ldn-regent-street",
+   "name": "Hamleys",
+   "desc": "Loja de brinquedos de 1760, 7 andares, com demonstrações e decoração de Natal.",
+   "address": "188–196 Regent St, London W1B 5BT",
+   "hours": "seg–sáb 10h–21h, dom 12h–18h",
+   "price": "Grátis",
+   "photos": []
+  },
+  {
+   "id": "sub-liberty",
+   "parentId": "ldn-regent-street",
+   "name": "Liberty London",
+   "desc": "Loja de departamento num prédio estilo Tudor de madeira; a Christmas Shop abre cedo.",
+   "address": "Regent St., Carnaby, London W1B 5AH",
+   "hours": "seg–sáb 10h–20h, dom 12h–18h",
+   "price": "Grátis",
+   "photos": []
+  },
+  {
+   "id": "sub-harrods-food-halls",
+   "parentId": "ldn-harrods",
+   "name": "Harrods Food Halls",
+   "desc": "Salões de comida com doces, chocolates, chás e o \"Harrods\" para lembrancinha.",
+   "address": "87–135 Brompton Rd, London SW1X 7XL",
+   "hours": "igual à loja",
+   "price": "Grátis",
+   "photos": []
+  },
+  {
+   "id": "sub-portobello",
+   "parentId": "ldn-notting-hill",
+   "name": "Portobello Road Market",
+   "desc": "Feira de antiguidades, roupas vintage e comida de rua. O dia mais cheio é sábado.",
+   "address": "Portobello Rd, London W11",
+   "hours": "seg–qua e sex–sáb ~9h–18h; qui até 13h",
+   "price": "Grátis",
+   "photos": []
+  },
+  {
+   "id": "sub-link-churchill",
+   "parentId": "ldn-notting-hill",
+   "name": "The Churchill Arms",
+   "desc": "Pub coberto de flores (e de árvores de Natal em dezembro).",
+   "linkId": "ldn-churchill-arms",
+   "photos": []
+  },
+  {
+   "id": "sub-waterside-cafe",
+   "parentId": "ldn-little-venice",
+   "name": "Waterside Café",
+   "desc": "Café dentro de um barco no canal.",
+   "address": "Little Venice, London W9 2PF",
+   "hours": "~9h–17h",
+   "photos": []
+  },
+  {
+   "id": "sub-princes-head",
+   "parentId": "ldn-richmond",
+   "name": "The Prince's Head (pub do Ted Lasso)",
+   "desc": "O \"Crown & Anchor\" da série. Pub de verdade, dá para comer e beber.",
+   "address": "28 The Green, Richmond TW9 1LX",
+   "hours": "~11h–23h",
+   "photos": []
+  },
+  {
+   "id": "sub-richmond-park",
+   "parentId": "ldn-richmond",
+   "name": "Richmond Park",
+   "desc": "Parque real gigante com centenas de cervos soltos.",
+   "address": "Richmond TW10 5HS",
+   "hours": "7h–pôr do sol (inverno)",
+   "price": "Grátis",
+   "photos": []
+  },
+  {
+   "id": "sub-bell-crown",
+   "parentId": "ldn-chiswick",
+   "name": "The Bell & Crown",
+   "desc": "Pub à beira do rio em Strand-on-the-Green, com mesas na calçada do Tâmisa.",
+   "address": "11–13 Thames Rd, London W4 3PL",
+   "hours": "~11h–23h",
+   "photos": []
+  },
+  {
+   "id": "sub-crossrail-roof-garden",
+   "parentId": "ldn-canary-wharf",
+   "name": "Crossrail Place – Roof Garden",
+   "desc": "Jardim suspenso no topo de um prédio, ambiente bonito com vista linda! Entrada gratuita.",
+   "address": "Crossrail Place, Canary Wharf, London E14 5AB",
+   "hours": "das 9h às 21h todos os dias",
+   "price": "Grátis",
+   "photos": [
+    {
+     "src": "img/sub-crossrail-roof-garden/pdf1",
+     "w": 375,
+     "h": 366,
+     "credit": "Foto do seu PDF"
+    },
+    {
+     "src": "img/sub-crossrail-roof-garden/pdf2",
+     "w": 477,
+     "h": 432,
+     "credit": "Foto do seu PDF"
+    },
+    {
+     "src": "img/sub-crossrail-roof-garden/pdf3",
+     "w": 453,
+     "h": 562,
+     "credit": "Foto do seu PDF"
+    },
+    {
+     "src": "img/sub-crossrail-roof-garden/pdf4",
+     "w": 351,
+     "h": 380,
+     "credit": "Foto do seu PDF"
+    }
+   ]
+  },
+  {
+   "id": "sub-link-uber-boat",
+   "parentId": "ldn-canary-wharf",
+   "name": "Uber Boat (píer Canary Wharf)",
+   "desc": "Barco do transporte público pelo Tâmisa.",
+   "linkId": "ldn-uber-boat",
+   "photos": []
+  },
+  {
+   "id": "sub-link-wbtr",
+   "parentId": "ldn-hays-galleria",
+   "name": "Winter by the River",
+   "desc": "Feira de Natal à beira do rio, logo em frente.",
+   "linkId": "ldn-winter-by-the-river",
+   "photos": []
+  },
+  {
+   "id": "sub-link-victorian",
+   "parentId": "ldn-st-katharine-docks",
+   "name": "The Victorian Christmas Market",
+   "desc": "Feirinha de Natal da marina.",
+   "linkId": "ldn-victorian-market",
+   "photos": []
+  },
+  {
+   "id": "sub-st-pauls",
+   "parentId": "ldn-millennium-bridge",
+   "name": "St Paul's Cathedral",
+   "desc": "Catedral com cúpula de Christopher Wren; dá para subir até a Golden Gallery.",
+   "address": "St. Paul's Churchyard, London EC4M 8AD",
+   "hours": "seg–sáb 8h30–16h30",
+   "price": "~£25",
+   "photos": []
+  },
+  {
+   "id": "sub-tate-modern",
+   "parentId": "ldn-millennium-bridge",
+   "name": "Tate Modern",
+   "desc": "Museu de arte moderna numa antiga usina, grátis. O mirante do 10º andar é grátis.",
+   "address": "Bankside, London SE1 9TG",
+   "hours": "10h–18h",
+   "price": "Grátis",
+   "photos": []
+  },
+  {
+   "id": "sub-link-southbank-market",
+   "parentId": "ldn-queens-walk",
+   "name": "Southbank Centre Winter Market",
+   "desc": "Chalés de Natal no caminho.",
+   "linkId": "ldn-southbank-winter",
+   "photos": []
+  },
+  {
+   "id": "sub-greenwich-market",
+   "parentId": "ldn-greenwich",
+   "name": "Greenwich Market",
+   "desc": "Mercado coberto com artesanato e muita comida de rua.",
+   "address": "Greenwich Market, London SE10 9HZ",
+   "hours": "10h–17h30",
+   "price": "Grátis",
+   "photos": []
+  },
+  {
+   "id": "sub-royal-observatory",
+   "parentId": "ldn-greenwich",
+   "name": "Royal Observatory (Meridiano)",
+   "desc": "Onde fica o meridiano de Greenwich (longitude 0°). Pé em cada hemisfério!",
+   "address": "Blackheath Ave, London SE10 8XJ",
+   "hours": "10h–17h",
+   "price": "~£24",
+   "photos": []
+  },
+  {
+   "id": "sub-trafalgar-tavern",
+   "parentId": "ldn-greenwich",
+   "name": "Trafalgar Tavern",
+   "desc": "Um dos pubs mais famosos e antigos, de 1837, com janelas para o rio.",
+   "address": "Park Row, London SE10 9NW",
+   "hours": "~12h–23h",
+   "photos": []
+  },
+  {
+   "id": "sub-link-padella",
+   "parentId": "ldn-borough-market",
+   "name": "Padella",
+   "desc": "Massa fresca famosa na entrada do mercado.",
+   "linkId": "ldn-padella",
+   "photos": []
+  },
+  {
+   "id": "sub-southwark-cathedral",
+   "parentId": "ldn-borough-market",
+   "name": "Southwark Cathedral",
+   "desc": "Catedral gótica colada no mercado, entrada gratuita.",
+   "address": "London Bridge, London SE1 9DA",
+   "hours": "~9h–17h",
+   "price": "Grátis",
+   "photos": []
+  },
+  {
+   "id": "sub-st-dunstan",
+   "parentId": "ldn-garden-120",
+   "name": "St Dunstan in the East",
+   "desc": "Ruínas de igreja tomadas por plantas — um dos lugares mais fotogênicos da City.",
+   "address": "St Dunstan's Hill, London EC3R 5DD",
+   "hours": "8h–19h",
+   "price": "Grátis",
+   "photos": []
+  },
+  {
+   "id": "sub-lift-109",
+   "parentId": "ldn-battersea-xmas",
+   "name": "Lift 109",
+   "desc": "Elevador de vidro que sobe por dentro de uma chaminé até 109 m — vista 360°.",
+   "address": "Battersea Power Station, London SW11 8DD",
+   "hours": "~10h–20h",
+   "price": "~£15–20",
+   "photos": []
+  },
+  {
+   "id": "sub-platform-934",
+   "parentId": "ldn-kings-cross-xmas",
+   "name": "Plataforma 9¾ (Harry Potter)",
+   "desc": "Carrinho \"atravessando\" a parede dentro da estação King's Cross — foto grátis (com fila) e loja oficial.",
+   "address": "King's Cross Station, London N1 9AP",
+   "hours": "~8h–22h",
+   "price": "Grátis (foto profissional paga)",
+   "photos": []
+  },
+  {
+   "id": "sub-coal-drops-yard",
+   "parentId": "ldn-kings-cross-xmas",
+   "name": "Coal Drops Yard",
+   "desc": "Antigos armazéns de carvão que viraram lojas e restaurantes, colados na Granary Square.",
+   "address": "Stable St, London N1C 4AB",
+   "hours": "~10h–19h",
+   "price": "Grátis",
+   "photos": []
+  },
+  {
+   "id": "sub-beigel-bake",
+   "parentId": "ldn-spitalfields-xmas",
+   "name": "Beigel Bake (Brick Lane)",
+   "desc": "Padaria 24h famosa pelo bagel de salt beef com mostarda (~£8).",
+   "address": "159 Brick Ln, London E1 6SB",
+   "hours": "24h",
+   "photos": []
+  },
+  {
+   "id": "sub-link-poppies",
+   "parentId": "ldn-spitalfields-xmas",
+   "name": "Poppies Fish & Chips",
+   "desc": "Fish & chips clássico a 2 min.",
+   "linkId": "ldn-poppies",
+   "photos": []
+  },
+  {
+   "id": "sub-link-cg",
+   "parentId": "ldn-covent-garden-xmas",
+   "name": "Covent Garden (bairro)",
+   "desc": "Mercados, Neal's Yard e Seven Dials.",
+   "linkId": "ldn-covent-garden",
+   "photos": []
+  },
+  {
+   "id": "sub-link-trafalgar",
+   "parentId": "1d-one-thing",
+   "name": "Trafalgar Square",
+   "desc": "A praça (e a feira de Natal).",
+   "linkId": "ldn-trafalgar",
+   "photos": []
+  },
+  {
+   "id": "sub-link-bigben",
+   "parentId": "1d-one-thing",
+   "name": "Big Ben e Parliament Square",
+   "desc": "Final do trajeto.",
+   "linkId": "ldn-big-ben",
+   "photos": []
+  },
+  {
+   "id": "sub-link-leicester",
+   "parentId": "1d-leicester-sq",
+   "name": "Christmas Market – Leicester Square",
+   "desc": "A feira de Natal da praça.",
+   "linkId": "ldn-leicester-xmas",
+   "photos": []
+  },
+  {
+   "id": "sub-ovo-arena",
+   "parentId": "1d-wembley-stadium",
+   "name": "OVO Arena Wembley (antiga Wembley Arena)",
+   "desc": "Arena ao lado do estádio. Segundo relatos de 2010, foi onde aconteceu o bootcamp do X Factor em que os cinco foram reunidos como grupo (23/07/2010) — confirmar.",
+   "address": "Arena Square, Engineers Way, London HA9 0AA",
+   "photos": []
+  },
+  {
+   "id": "sub-link-cable-car",
+   "parentId": "1d-o2",
+   "name": "Teleférico (IFS Cloud Cable Car)",
+   "desc": "Sai do lado da O2.",
+   "linkId": "ldn-cable-car",
+   "photos": []
+  }
+ ]
+}

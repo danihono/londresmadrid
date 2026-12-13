@@ -1,0 +1,780 @@
+{
+ "version": 1,
+ "city": "madrid",
+ "places": [
+  {
+   "id": "mad-sol",
+   "city": "madrid",
+   "cat": "pontos",
+   "name": "Puerta del Sol",
+   "address": "Puerta del Sol, 28013 Madrid",
+   "hours": "24h",
+   "price": "Grátis",
+   "info": "Praça central de Madrid e o \"quilômetro zero\" das estradas da Espanha (placa no chão em frente à Real Casa de Correos).\n• Estátua do Urso e o Medronheiro (símbolo da cidade) e o relógio das 12 badaladas do Ano Novo.\n• No Natal: árvore gigante de luzes e muita decoração.\n• Metrô Sol (L1, L2, L3) e Cercanías.",
+   "tags": [
+    "gratis",
+    "natal"
+   ],
+   "lat": 40.41694,
+   "lng": -3.70361,
+   "photos": []
+  },
+  {
+   "id": "mad-plaza-mayor",
+   "city": "madrid",
+   "cat": "pontos",
+   "name": "Plaza Mayor",
+   "address": "Plaza Mayor, 28012 Madrid",
+   "hours": "24h",
+   "price": "Grátis",
+   "info": "Praça retangular do século XVII, cercada de prédios com 237 varandas e o afresco da Casa de la Panadería.\n• No Natal recebe o mercado de Natal mais tradicional de Madrid (ver Feiras de Natal).\n• Cuidado com os restaurantes de turista na praça (caros) — coma nas ruas ao redor (Cava Baja, Calle Toledo).\n• Bocadillo de calamares nos barzinhos dos arcos (La Campana).",
+   "tags": [
+    "gratis",
+    "natal"
+   ],
+   "lat": 40.415456,
+   "lng": -3.707381,
+   "photos": []
+  },
+  {
+   "id": "mad-palacio-real",
+   "city": "madrid",
+   "cat": "pontos",
+   "name": "Palacio Real",
+   "address": "Calle de Bailén, s/n, 28071 Madrid",
+   "hours": "Inverno (out–mar): seg–sáb 10h–18h, dom 10h–16h",
+   "price": "~€14–18 · GRÁTIS seg–qui 16h–18h para ibero-americanos (brasileiros!)",
+   "info": "O maior palácio real da Europa Ocidental (3.418 salas), residência oficial (mas não moradia) do rei da Espanha.\n• Dica de ouro: cidadãos ibero-americanos (Brasil incluso) entram grátis de segunda a quinta nas duas últimas horas (16h–18h no inverno). Leve o passaporte e chegue cedo na fila.\n• Pode fechar sem aviso por atos oficiais — confirme no site do Patrimonio Nacional.\n• Ao lado: Catedral de la Almudena, Jardines de Sabatini e Plaza de Oriente.",
+   "lat": 40.417955,
+   "lng": -3.714312,
+   "photos": []
+  },
+  {
+   "id": "mad-debod",
+   "city": "madrid",
+   "cat": "pontos",
+   "name": "Templo de Debod",
+   "address": "Calle de Ferraz, 1, 28008 Madrid",
+   "hours": "Parque 24h · interior ter–dom ~10h–20h",
+   "price": "Grátis",
+   "info": "Templo egípcio de verdade (2.200 anos) doado pelo Egito à Espanha e remontado num parque alto.\n• Um dos melhores pores do sol de Madrid, com vista para o Palácio Real e a Almudena.\n• Em novembro o sol se põe cedo (~18h).",
+   "tags": [
+    "gratis"
+   ],
+   "lat": 40.424053,
+   "lng": -3.717778,
+   "photos": []
+  },
+  {
+   "id": "mad-gran-via",
+   "city": "madrid",
+   "cat": "pontos",
+   "name": "Gran Vía",
+   "address": "Gran Vía, 28013 Madrid",
+   "hours": "Lojas ~10h–22h",
+   "price": "Grátis",
+   "info": "A avenida mais famosa de Madrid, a \"Broadway espanhola\": teatros, lojas e prédios do começo do século XX.\n• Edifício Metrópolis (cúpula com o anjo dourado), na esquina com a Alcalá — a foto mais clássica.\n• Luzes de Natal a avenida inteira (2026: de 21/nov a 6/jan).\n• Plaza del Callao (letreiro da Schweppes) e o rooftop do El Corte Inglés de Callao.",
+   "tags": [
+    "gratis",
+    "natal"
+   ],
+   "lat": 40.42,
+   "lng": -3.70361,
+   "photos": []
+  },
+  {
+   "id": "mad-retiro",
+   "city": "madrid",
+   "cat": "pontos",
+   "name": "Parque del Retiro",
+   "address": "Plaza de la Independencia, 7, 28001 Madrid",
+   "hours": "Inverno (out–mar): 6h–22h",
+   "price": "Grátis",
+   "info": "Parque gigante e o favorito dos madrilenhos (Patrimônio Mundial com o Paseo del Prado).\n• Estanque Grande: barquinhos a remo (~€6–8) em frente ao monumento a Alfonso XII.\n• Palacio de Cristal: estufa de vidro e ferro sobre um lago (exposições grátis).\n• Em novembro as folhas ficam douradas — muito bonito.",
+   "tags": [
+    "gratis"
+   ],
+   "lat": 40.415,
+   "lng": -3.683889,
+   "photos": []
+  },
+  {
+   "id": "mad-prado",
+   "city": "madrid",
+   "cat": "pontos",
+   "name": "Museo del Prado",
+   "address": "Paseo del Prado, s/n, 28014 Madrid",
+   "hours": "seg–sáb 10h–20h, dom 10h–19h",
+   "price": "€15 · GRÁTIS seg–sáb 18h–20h e dom 17h–19h",
+   "info": "Um dos maiores museus de arte do mundo: Velázquez (As Meninas), Goya, El Greco, Bosch (O Jardim das Delícias).\n• Entrada grátis nas duas últimas horas (fila começa antes — chegue ~30 min antes).\n• Escolha 5–6 obras principais; o museu é enorme.",
+   "lat": 40.413889,
+   "lng": -3.692222,
+   "photos": []
+  },
+  {
+   "id": "mad-reina-sofia",
+   "city": "madrid",
+   "cat": "pontos",
+   "name": "Museo Reina Sofía",
+   "address": "Calle de Santa Isabel, 52, 28012 Madrid",
+   "hours": "seg, qua–sáb 10h–21h; dom 10h–14h30; fecha às terças",
+   "price": "€12 · GRÁTIS seg/qua–sáb 19h–21h e dom 12h30–14h30",
+   "info": "Museu de arte moderna onde fica o \"Guernica\" de Picasso, além de Dalí e Miró.\n• Fecha às terças-feiras!\n• Ao lado da estação Atocha (e do El Brillante, do bocadillo de calamares).",
+   "lat": 40.408571,
+   "lng": -3.693996,
+   "photos": []
+  },
+  {
+   "id": "mad-cibeles",
+   "city": "madrid",
+   "cat": "pontos",
+   "name": "Plaza de Cibeles",
+   "address": "Plaza de Cibeles, 28014 Madrid",
+   "hours": "24h · mirador CentroCentro ter–dom ~10h30–14h e 16h–19h",
+   "price": "Grátis · mirador ~€3",
+   "info": "Fonte da deusa Cibeles em frente ao Palácio de Cibeles (antigo correio, hoje prefeitura).\n• No Natal o palácio ganha projeções e é onde acontece o acendimento oficial das luzes.\n• Mirador do Palacio de Cibeles (CentroCentro): vista da Gran Vía e da Alcalá, barato — reserve online.",
+   "tags": [
+    "gratis",
+    "natal"
+   ],
+   "lat": 40.41917,
+   "lng": -3.69306,
+   "photos": []
+  },
+  {
+   "id": "mad-puerta-alcala",
+   "city": "madrid",
+   "cat": "pontos",
+   "name": "Puerta de Alcalá",
+   "address": "Plaza de la Independencia, 28001 Madrid",
+   "hours": "24h",
+   "price": "Grátis",
+   "info": "Arco do triunfo neoclássico de 1778, na entrada do Retiro.\n• À noite fica iluminado — bonito com as luzes de Natal da Calle de Alcalá.",
+   "tags": [
+    "gratis"
+   ],
+   "lat": 40.420024,
+   "lng": -3.688727,
+   "photos": []
+  },
+  {
+   "id": "mad-rastro",
+   "city": "madrid",
+   "cat": "pontos",
+   "name": "El Rastro",
+   "address": "Calle de la Ribera de Curtidores, 28005 Madrid",
+   "hours": "Só domingos e feriados, 9h–15h",
+   "price": "Grátis",
+   "info": "Feira de rua mais famosa da Espanha (desde o século XV): antiguidades, roupas, discos e quinquilharias.\n• Só no domingo de manhã — vá cedo e cuide da bolsa.\n• Depois: vermut e tapas no bairro de La Latina (Cava Baja).",
+   "tags": [
+    "gratis"
+   ],
+   "lat": null,
+   "lng": null,
+   "photos": []
+  },
+  {
+   "id": "mad-letras",
+   "city": "madrid",
+   "cat": "pontos",
+   "name": "Barrio de las Letras",
+   "address": "Calle de las Huertas, 28014 Madrid",
+   "hours": "Livre",
+   "price": "Grátis",
+   "info": "Bairro dos escritores do Século de Ouro (Cervantes, Lope de Vega): frases de livros escritas no chão da Calle de las Huertas.\n• Cheio de bares de tapas e entre o Sol e o Prado.",
+   "tags": [
+    "gratis"
+   ],
+   "lat": null,
+   "lng": null,
+   "photos": []
+  },
+  {
+   "id": "mad-malasana",
+   "city": "madrid",
+   "cat": "pontos",
+   "name": "Malasaña",
+   "address": "Plaza del Dos de Mayo, 28004 Madrid",
+   "hours": "Livre",
+   "price": "Grátis",
+   "info": "Bairro alternativo e jovem: brechós, cafés, street art e bares.\n• Centro: Plaza del Dos de Mayo. Ao lado de Chueca e da Gran Vía.",
+   "tags": [
+    "gratis"
+   ],
+   "lat": 40.425278,
+   "lng": -3.708333,
+   "photos": []
+  },
+  {
+   "id": "mad-plaza-espana",
+   "city": "madrid",
+   "cat": "pontos",
+   "name": "Plaza de España",
+   "address": "Plaza de España, 28008 Madrid",
+   "hours": "24h",
+   "price": "Grátis",
+   "info": "Praça reformada com o monumento a Cervantes (Dom Quixote e Sancho Pança) e os edifícios España e Torre de Madrid.\n• Rooftop 360º do hotel Riu, no topo do Edificio España — vista panorâmica (pago).\n• A caminho do Templo de Debod.",
+   "tags": [
+    "gratis"
+   ],
+   "lat": 40.423392,
+   "lng": -3.712233,
+   "photos": []
+  },
+  {
+   "id": "mad-madrid-rio",
+   "city": "madrid",
+   "cat": "pontos",
+   "name": "Madrid Río",
+   "address": "Paseo de la Virgen del Puerto, 28005 Madrid",
+   "hours": "Livre",
+   "price": "Grátis",
+   "info": "Parque linear à beira do rio Manzanares com pontes modernas (Puente de Arganzuela) e a Puente de Segovia.\n• Onde ficava o estádio Vicente Calderón (shows do 1D em 2014).\n• Bom para andar de bicicleta ou caminhar no fim de tarde.",
+   "tags": [
+    "gratis"
+   ],
+   "lat": 40.418,
+   "lng": -3.721,
+   "photos": []
+  },
+  {
+   "id": "mad-bernabeu",
+   "city": "madrid",
+   "cat": "passeios",
+   "name": "Tour Bernabéu (Real Madrid)",
+   "address": "Av. de Concha Espina, 1, 28036 Madrid",
+   "hours": "~10h–19h (varia em dia de jogo)",
+   "price": "~€30 (confirmar)",
+   "info": "Tour pelo estádio reformado do Real Madrid: museu com as Champions, campo, vestiário e banco de reservas.\n• Compre online; em dia de jogo o horário muda.\n• Metrô Santiago Bernabéu (L10).",
+   "tags": [
+    "reserva"
+   ],
+   "lat": 40.45306,
+   "lng": -3.68835,
+   "photos": []
+  },
+  {
+   "id": "mad-circulo",
+   "city": "madrid",
+   "cat": "passeios",
+   "name": "Azotea do Círculo de Bellas Artes",
+   "address": "Calle de Alcalá, 42, 28014 Madrid",
+   "hours": "~9h–24h (bar até tarde)",
+   "price": "~€6–7",
+   "info": "Terraço no alto do Círculo de Bellas Artes, com a melhor vista do Edificio Metrópolis e da Gran Vía.\n• Ótimo no pôr do sol. Tem bar/restaurante (Tartán Roof).",
+   "lat": 40.418307,
+   "lng": -3.696575,
+   "photos": []
+  },
+  {
+   "id": "mad-teleferico",
+   "city": "madrid",
+   "cat": "passeios",
+   "name": "Teleférico de Madrid",
+   "address": "Paseo del Pintor Rosales, s/n, 28008 Madrid",
+   "hours": "No inverno costuma abrir só fins de semana e feriados, ~12h–pôr do sol (confirmar)",
+   "price": "~€6,50 ida · ~€9 ida e volta",
+   "info": "Teleférico de 2,5 km do Parque del Oeste até a Casa de Campo, com vista do Palácio Real e da Almudena.\n• Sai perto do Templo de Debod.",
+   "lat": null,
+   "lng": null,
+   "photos": []
+  },
+  {
+   "id": "mad-xmas-plaza-mayor",
+   "city": "madrid",
+   "cat": "natal",
+   "name": "Mercado de Navidad de la Plaza Mayor",
+   "address": "Plaza Mayor, 28012 Madrid",
+   "hours": "dom–qui 10h–21h; sex, sáb e vésperas de feriado 10h–22h",
+   "price": "Entrada gratuita",
+   "info": "O mercado de Natal mais tradicional de Madrid, com mais de 100 barracas: enfeites, figuras de presépio (belén), perucas engraçadas e doces.\n• Árvore de Natal no centro da praça.\n• Em 2026: ~27/nov a 31/dez — ATENÇÃO, pode ainda não estar aberto se vocês estiverem em Madrid no começo/meio de novembro.",
+   "tags": [
+    "natal",
+    "gratis"
+   ],
+   "season": {
+    "from": "11-27",
+    "to": "12-31",
+    "label": "~27/nov – 31/dez (2026)"
+   },
+   "lat": 40.4154,
+   "lng": -3.7074,
+   "photos": []
+  },
+  {
+   "id": "mad-luces",
+   "city": "madrid",
+   "cat": "natal",
+   "name": "Luzes de Natal (Calle Mayor, Gran Vía, Sol, Cibeles)",
+   "address": "Calle Mayor / Gran Vía / Puerta del Sol, Madrid",
+   "hours": "Acesas ~18h–23h (sex–sáb até 24h)",
+   "price": "Grátis",
+   "info": "Madrid enfeita mais de 200 ruas e praças.\n• Em 2026 o acendimento oficial foi em 21/nov (Cibeles), e as luzes ficam até 6/jan.\n• Melhores: Calle Mayor, Calle de Alcalá, Gran Vía, Puerta del Sol (árvore), Calle Serrano, Plaza de Oriente.\n• Se a viagem for antes do acendimento, as luzes ainda estarão apagadas.",
+   "tags": [
+    "natal",
+    "gratis"
+   ],
+   "season": {
+    "from": "11-21",
+    "to": "01-06",
+    "label": "21/nov – 6/jan (2026)"
+   },
+   "lat": 40.4169,
+   "lng": -3.7035,
+   "photos": []
+  },
+  {
+   "id": "mad-naviluz",
+   "city": "madrid",
+   "cat": "natal",
+   "name": "Naviluz (ônibus das luzes)",
+   "address": "Plaza de Colón, 28001 Madrid",
+   "hours": "Fim da tarde e noite, de ~fim de nov a 5/jan",
+   "price": "Barato (confirmar o preço)",
+   "info": "Ônibus panorâmico sem teto da EMT que percorre as ruas iluminadas de Natal (~50 min).\n• Sai da Plaza de Colón. Compre online; esgota nos fins de semana.\n• Só funciona depois que as luzes acendem.",
+   "tags": [
+    "natal"
+   ],
+   "season": {
+    "from": "11-27",
+    "to": "01-05",
+    "label": "~fim de nov – 5/jan (estimado)"
+   },
+   "lat": 40.4249,
+   "lng": -3.6907,
+   "photos": []
+  },
+  {
+   "id": "mad-cortylandia",
+   "city": "madrid",
+   "cat": "natal",
+   "name": "Cortylandia",
+   "address": "Calle del Maestro Victoria, 28013 Madrid (El Corte Inglés Preciados)",
+   "hours": "Shows a cada ~1h, ~11h–21h",
+   "price": "Grátis",
+   "info": "Show natalino na fachada do El Corte Inglés da Preciados/Sol, com bonecos animados e música — tradição madrilenha desde 1979.\n• Fica a 2 min da Puerta del Sol.",
+   "tags": [
+    "natal",
+    "gratis"
+   ],
+   "season": {
+    "from": "11-27",
+    "to": "01-05",
+    "label": "~fim de nov – 5/jan (estimado)"
+   },
+   "lat": null,
+   "lng": null,
+   "photos": []
+  },
+  {
+   "id": "mad-naturaleza-encendida",
+   "city": "madrid",
+   "cat": "natal",
+   "name": "Naturaleza Encendida (Jardim Botânico)",
+   "address": "Real Jardín Botánico, Plaza de Murillo, 2, 28014 Madrid",
+   "hours": "Noites, com horário marcado",
+   "price": "Desde ~€11–20",
+   "info": "Trilha de luzes e som dentro do Real Jardín Botánico, ao lado do Prado — a versão madrilenha do \"Christmas at Kew\".\n• O local muda conforme o ano (Jardim Botânico ou Parque Tierno Galván) — confirme na compra.\n• Em 2026 abriu no comecinho de novembro (~2/nov), então costuma estar aberto mesmo no início do mês.",
+   "tags": [
+    "natal",
+    "reserva"
+   ],
+   "season": {
+    "from": "11-02",
+    "to": "01-16",
+    "label": "~2/nov – 16/jan (2026)"
+   },
+   "lat": 40.41087,
+   "lng": -3.691398,
+   "photos": []
+  },
+  {
+   "id": "mad-san-gines",
+   "city": "madrid",
+   "cat": "restaurantes",
+   "name": "Chocolatería San Ginés",
+   "address": "Pasadizo de San Ginés, 5, 28013 Madrid",
+   "hours": "Aberta quase o dia todo (~8h–23h30)",
+   "price": "€",
+   "info": "A churrería mais famosa de Madrid, desde 1894.\n• Churros (finos) ou porras (grossos) para molhar num chocolate quente grosso.\n• Fila anda rápido; pague no caixa e entregue o tíquete no balcão.",
+   "lat": 40.416775,
+   "lng": -3.706842,
+   "photos": []
+  },
+  {
+   "id": "mad-botin",
+   "city": "madrid",
+   "cat": "restaurantes",
+   "name": "Sobrino de Botín",
+   "address": "Calle de Cuchilleros, 17, 28005 Madrid",
+   "hours": "13h–16h e 20h–23h30",
+   "price": "€€€",
+   "info": "O restaurante mais antigo do mundo em funcionamento (Guinness, desde 1725), ao lado da Plaza Mayor.\n• Especialidade: cochinillo (leitão) e cordeiro assados no forno a lenha original.\n• Reserve com antecedência.",
+   "tags": [
+    "reserva"
+   ],
+   "lat": null,
+   "lng": null,
+   "photos": []
+  },
+  {
+   "id": "mad-el-brillante",
+   "city": "madrid",
+   "cat": "restaurantes",
+   "name": "El Brillante",
+   "address": "Glorieta del Emperador Carlos V, 8, 28012 Madrid",
+   "hours": "~6h30–24h",
+   "price": "€",
+   "info": "Bar clássico em frente à estação Atocha, famoso pelo bocadillo de calamares.\n• Perto do Reina Sofía e do Prado — bom para um lanche entre museus.",
+   "lat": null,
+   "lng": null,
+   "photos": []
+  },
+  {
+   "id": "mad-la-campana",
+   "city": "madrid",
+   "cat": "restaurantes",
+   "name": "Bar La Campana",
+   "address": "Calle de Botoneras, 6, 28012 Madrid",
+   "hours": "~9h–23h",
+   "price": "€",
+   "info": "Barzinho colado na Plaza Mayor com um dos bocadillos de calamares mais famosos (e baratos).\n• Peça no balcão e coma em pé, como os locais.",
+   "lat": null,
+   "lng": null,
+   "photos": []
+  },
+  {
+   "id": "mad-casa-labra",
+   "city": "madrid",
+   "cat": "restaurantes",
+   "name": "Casa Labra",
+   "address": "Calle de Tetuán, 12, 28013 Madrid",
+   "hours": "~11h–15h30 e 18h–23h",
+   "price": "€",
+   "info": "Taberna de 1860 ao lado do Sol, famosa pela tajada de bacalhau empanado e pelas croquetas.\n• Peça no balcão de fora — rápido e baratinho.",
+   "lat": null,
+   "lng": null,
+   "photos": []
+  },
+  {
+   "id": "mad-mallorquina",
+   "city": "madrid",
+   "cat": "restaurantes",
+   "name": "La Mallorquina",
+   "address": "Puerta del Sol, 8, 28013 Madrid",
+   "hours": "~8h30–21h",
+   "price": "€",
+   "info": "Confeitaria de 1894 na Puerta del Sol.\n• Napolitana de crema e, em dezembro e janeiro, o roscón de Reyes.\n• Salão de chá no andar de cima, com vista da praça.",
+   "lat": null,
+   "lng": null,
+   "photos": []
+  },
+  {
+   "id": "mad-casa-lucio",
+   "city": "madrid",
+   "cat": "restaurantes",
+   "name": "Casa Lucio",
+   "address": "Calle Cava Baja, 35, 28005 Madrid",
+   "hours": "13h–16h e 20h30–24h",
+   "price": "€€",
+   "info": "Restaurante tradicional da Cava Baja (La Latina), famoso pelos huevos rotos — já recebeu reis e famosos.\n• Reserve. A Cava Baja inteira é ótima para tapas.",
+   "tags": [
+    "reserva"
+   ],
+   "lat": null,
+   "lng": null,
+   "photos": []
+  },
+  {
+   "id": "mad-san-miguel",
+   "city": "madrid",
+   "cat": "restaurantes",
+   "name": "Mercado de San Miguel",
+   "address": "Plaza de San Miguel, s/n, 28005 Madrid",
+   "hours": "dom–qui 10h–24h, sex–sáb 10h–1h",
+   "price": "€€",
+   "info": "Mercado de ferro de 1916 transformado em food hall de tapas, ao lado da Plaza Mayor.\n• Ótimo para provar várias coisas: croquetas, jamón ibérico, ostras, azeitonas recheadas, vermut.\n• É turístico e um pouco mais caro, mas vale a experiência.",
+   "lat": 40.415438,
+   "lng": -3.708869,
+   "photos": []
+  },
+  {
+   "id": "mad-la-bola",
+   "city": "madrid",
+   "cat": "restaurantes",
+   "name": "Taberna La Bola",
+   "address": "Calle de la Bola, 5, 28013 Madrid",
+   "hours": "13h–16h30 e 20h30–23h",
+   "price": "€€",
+   "info": "Taberna de 1870 famosa pelo cocido madrileño, feito em panelinhas de barro individuais no fogo a lenha.\n• Perto do Palacio Real. Reserve.",
+   "tags": [
+    "reserva"
+   ],
+   "lat": null,
+   "lng": null,
+   "photos": []
+  },
+  {
+   "id": "mad-museo-jamon",
+   "city": "madrid",
+   "cat": "restaurantes",
+   "name": "Museo del Jamón (Sol)",
+   "address": "Calle Mayor, 7, 28013 Madrid",
+   "hours": "~9h–24h",
+   "price": "€",
+   "info": "Rede de bares com presuntos pendurados no teto. Barato e rápido: bocadillo de jamón e caña (chope pequeno).\n• Várias unidades no centro.",
+   "lat": null,
+   "lng": null,
+   "photos": []
+  },
+  {
+   "id": "1d-calderon",
+   "city": "madrid",
+   "cat": "onedirection",
+   "name": "Antigo Estádio Vicente Calderón (Madrid Río)",
+   "address": "Paseo de la Virgen del Puerto, 67, 28005 Madrid",
+   "hours": "Livre (área de parque)",
+   "price": "Grátis",
+   "info": "O One Direction fez dois shows lotados aqui em 10 e 11/07/2014, na Where We Are Tour — cerca de 65 mil pessoas por noite, com abertura do 5 Seconds of Summer e do Abraham Mateo. Foram os últimos shows da turnê na Espanha.\n• Em abril de 2014 o Niall assistiu aqui a Atlético de Madrid x Chelsea, pela Champions.\n• O estádio (que era do Atlético) foi demolido em 2019–2020; a área agora faz parte do parque Madrid Río e de um bairro novo.",
+   "tags": [
+    "gratis"
+   ],
+   "lat": 40.4018,
+   "lng": -3.7206,
+   "photos": []
+  }
+ ],
+ "foods": [
+  {
+   "id": "food-turron",
+   "placeId": "mad-xmas-plaza-mayor",
+   "name": "Turrón",
+   "desc": "Doce típico de Natal espanhol, de amêndoas com mel (duro, de Alicante, ou macio, de Jijona).",
+   "price": "~€5–10 a barra",
+   "where": "Barracas da praça",
+   "photos": []
+  },
+  {
+   "id": "food-churros",
+   "placeId": "mad-san-gines",
+   "name": "Churros com chocolate",
+   "desc": "6 churros crocantes + uma xícara de chocolate quente bem grosso para molhar.",
+   "price": "~€5–6",
+   "where": "San Ginés",
+   "photos": []
+  },
+  {
+   "id": "food-cochinillo",
+   "placeId": "mad-botin",
+   "name": "Cochinillo asado",
+   "desc": "Leitão assado no forno a lenha, com a pele crocante.",
+   "price": "~€30",
+   "where": "Botín",
+   "photos": []
+  },
+  {
+   "id": "food-bocadillo-calamares",
+   "placeId": "mad-el-brillante",
+   "name": "Bocadillo de calamares",
+   "desc": "Pão com anéis de lula empanados e fritos — o sanduíche mais madrilenho de todos.",
+   "price": "~€7–8",
+   "where": "El Brillante",
+   "photos": []
+  },
+  {
+   "id": "food-calamares-campana",
+   "placeId": "mad-la-campana",
+   "name": "Bocadillo de calamares",
+   "desc": "Lula frita no pão crocante, com maionese ou limão se quiser.",
+   "price": "~€5",
+   "where": "La Campana",
+   "photos": []
+  },
+  {
+   "id": "food-bacalao",
+   "placeId": "mad-casa-labra",
+   "name": "Tajada de bacalao",
+   "desc": "Pedaço de bacalhau empanado e frito, crocante por fora.",
+   "price": "~€2–3",
+   "where": "Casa Labra",
+   "photos": []
+  },
+  {
+   "id": "food-croquetas",
+   "placeId": "mad-casa-labra",
+   "name": "Croquetas de bacalao",
+   "desc": "Croquete cremoso de bacalhau.",
+   "price": "~€1,50 cada",
+   "where": "Casa Labra",
+   "photos": []
+  },
+  {
+   "id": "food-napolitana",
+   "placeId": "mad-mallorquina",
+   "name": "Napolitana de crema",
+   "desc": "Massa folhada recheada de creme de confeiteiro.",
+   "price": "~€2",
+   "where": "La Mallorquina",
+   "photos": []
+  },
+  {
+   "id": "food-huevos-rotos",
+   "placeId": "mad-casa-lucio",
+   "name": "Huevos rotos",
+   "desc": "Batatas fritas com ovos fritos \"quebrados\" por cima (e presunto, se quiser).",
+   "price": "~€14–16",
+   "where": "Casa Lucio",
+   "photos": []
+  },
+  {
+   "id": "food-jamon",
+   "placeId": "mad-san-miguel",
+   "name": "Jamón ibérico",
+   "desc": "Presunto curado de porco ibérico, fatiado fininho na hora (cone ou prato).",
+   "price": "~€6–12",
+   "where": "Bancas de jamón",
+   "photos": []
+  },
+  {
+   "id": "food-vermut",
+   "placeId": "mad-san-miguel",
+   "name": "Vermut",
+   "desc": "Vermute de torneira com gelo, laranja e azeitona — o aperitivo madrilenho.",
+   "price": "~€3–4",
+   "where": "Bancas de bebida",
+   "photos": []
+  },
+  {
+   "id": "food-cocido",
+   "placeId": "mad-la-bola",
+   "name": "Cocido madrileño",
+   "desc": "Cozido em três \"tempos\": primeiro a sopa, depois grão-de-bico com legumes e, por fim, as carnes.",
+   "price": "~€25",
+   "where": "La Bola",
+   "photos": []
+  },
+  {
+   "id": "food-bocadillo-jamon",
+   "placeId": "mad-museo-jamon",
+   "name": "Bocadillo de jamón",
+   "desc": "Pão com presunto serrano — simples e barato.",
+   "price": "~€2–4",
+   "where": "Museo del Jamón",
+   "photos": []
+  }
+ ],
+ "subs": [
+  {
+   "id": "sub-oso-madrono",
+   "parentId": "mad-sol",
+   "name": "El Oso y el Madroño",
+   "desc": "Estátua símbolo de Madrid — ponto de encontro clássico.",
+   "address": "Puerta del Sol, Madrid",
+   "hours": "24h",
+   "price": "Grátis",
+   "photos": []
+  },
+  {
+   "id": "sub-link-mallorquina",
+   "parentId": "mad-sol",
+   "name": "La Mallorquina",
+   "desc": "Confeitaria clássica na própria praça.",
+   "linkId": "mad-mallorquina",
+   "photos": []
+  },
+  {
+   "id": "sub-link-pm-market",
+   "parentId": "mad-plaza-mayor",
+   "name": "Mercado de Navidad de la Plaza Mayor",
+   "desc": "Feira de Natal da praça.",
+   "linkId": "mad-xmas-plaza-mayor",
+   "photos": []
+  },
+  {
+   "id": "sub-link-la-campana",
+   "parentId": "mad-plaza-mayor",
+   "name": "Bar La Campana",
+   "desc": "Bocadillo de calamares do lado da praça.",
+   "linkId": "mad-la-campana",
+   "photos": []
+  },
+  {
+   "id": "sub-almudena",
+   "parentId": "mad-palacio-real",
+   "name": "Catedral de la Almudena",
+   "desc": "Catedral em frente ao palácio; interior colorido e moderno. A cúpula e o museu são pagos.",
+   "address": "Calle de Bailén, 10, 28013 Madrid",
+   "hours": "10h–20h30",
+   "price": "Grátis (doação) · cúpula ~€7",
+   "photos": []
+  },
+  {
+   "id": "sub-sabatini",
+   "parentId": "mad-palacio-real",
+   "name": "Jardines de Sabatini",
+   "desc": "Jardim geométrico ao lado do palácio, ótimo para foto da fachada.",
+   "address": "Calle de Bailén, 2, 28013 Madrid",
+   "hours": "9h–21h (inverno)",
+   "price": "Grátis",
+   "photos": []
+  },
+  {
+   "id": "sub-metropolis",
+   "parentId": "mad-gran-via",
+   "name": "Edificio Metrópolis",
+   "desc": "Cúpula preta com dourado no início da Gran Vía — melhor vista da azotea do Círculo de Bellas Artes.",
+   "address": "Calle de Alcalá, 39, 28014 Madrid",
+   "hours": "24h (por fora)",
+   "price": "Grátis",
+   "photos": []
+  },
+  {
+   "id": "sub-callao-rooftop",
+   "parentId": "mad-gran-via",
+   "name": "Gourmet Experience Callao (El Corte Inglés)",
+   "desc": "Praça de alimentação no 9º andar com terraço e vista da Gran Vía — sem ingresso.",
+   "address": "Plaza de Callao, 2, 28013 Madrid",
+   "hours": "~10h–24h",
+   "price": "Grátis (consumo à parte)",
+   "photos": []
+  },
+  {
+   "id": "sub-palacio-cristal",
+   "parentId": "mad-retiro",
+   "name": "Palacio de Cristal",
+   "desc": "Pavilhão de vidro de 1887 dentro do Retiro, com exposições de arte moderna (Reina Sofía).",
+   "address": "Paseo de Venezuela, 4, 28009 Madrid",
+   "hours": "10h–18h (inverno)",
+   "price": "Grátis",
+   "photos": []
+  },
+  {
+   "id": "sub-estanque",
+   "parentId": "mad-retiro",
+   "name": "Estanque Grande del Retiro",
+   "desc": "Lago com barquinhos a remo e o monumento a Alfonso XII.",
+   "address": "Parque del Retiro, Madrid",
+   "hours": "~10h–pôr do sol",
+   "price": "Barco ~€6–8",
+   "photos": []
+  },
+  {
+   "id": "sub-mirador-cibeles",
+   "parentId": "mad-cibeles",
+   "name": "Mirador CentroCentro (Palacio de Cibeles)",
+   "desc": "Terraço no alto do Palácio de Cibeles com vista 360° do centro.",
+   "address": "Plaza de Cibeles, 1, 28014 Madrid",
+   "hours": "ter–dom ~10h30–14h, 16h–19h",
+   "price": "~€3",
+   "photos": []
+  },
+  {
+   "id": "sub-link-madrid-rio",
+   "parentId": "1d-calderon",
+   "name": "Madrid Río",
+   "desc": "O parque à beira do rio.",
+   "linkId": "mad-madrid-rio",
+   "photos": []
+  }
+ ]
+}

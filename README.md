@@ -1,1 +1,59 @@
-# londresmadrid
+# Viagem Madrid → Londres 🎄
+
+App da nossa viagem de novembro. Funciona no celular, pode ser instalado na tela inicial e funciona sem internet.
+
+- **Explorar:** Pontos turísticos, Passeios, Mercados de Natal, Restaurantes e One Direction.
+  - Cada lugar mostra 📍 endereço (abre no Google Maps), 🕢 horário, 💵 entrada (com o valor em R$), fotos, informações, comidas típicas, "mais lugares" dentro dele e o bloquinho de anotações.
+- **Mapa:** todos os pontos com cores por categoria e "onde estou".
+  - O modo **Dia** mostra os lugares do roteiro numerados, na ordem.
+- **Roteiro:** uma linha do tempo por dia, com atividades e trajetos de metrô em que a linha aparece na cor oficial.
+  - Tocar numa atividade abre a página do lugar.
+- **Ajustes:** sincronização, datas, cotação, modo escuro, baixar fotos para usar offline e backup.
+
+## Instalar no celular
+
+- **iPhone (Safari):** abra o link → botão Compartilhar → **Adicionar à Tela de Início**.
+- **Android (Chrome):** abra o link → menu ⋮ → **Instalar app**.
+
+Antes de viajar, com Wi-Fi, abra **Ajustes → Baixar todas as fotos**. Depois passeie pelo mapa de Madrid e de Londres: as regiões que vocês abrirem ficam guardadas para usar offline.
+
+## Ligar a sincronização entre os dois celulares (Firebase)
+
+Sem isso, o app funciona normalmente, mas cada celular guarda só as próprias anotações. O plano grátis (Spark) é suficiente.
+
+1. Em <https://console.firebase.google.com>, crie um projeto. O Google Analytics não é necessário.
+2. **Adicione um app Web** (ícone `</>`). Copie o objeto `firebaseConfig` e cole em `js/firebase-config.js`, no lugar dos comentários.
+3. Ative o login:
+   1. Abra **Authentication → Sign-in method** e ative **E-mail/senha**.
+   2. Na aba **Users**, crie as duas contas (uma para cada pessoa).
+   3. Em **Settings → User actions**, desmarque **Enable create (sign-up)** para ninguém mais conseguir criar conta.
+   4. Em **Settings → Authorized domains**, adicione `danihono.github.io`.
+4. Crie o banco:
+   1. Abra **Firestore Database → Criar banco de dados**. Pode escolher o modo de produção e a região `southamerica-east1` (São Paulo).
+   2. Na aba **Regras**, cole o conteúdo de `firestore.rules` e publique.
+5. No app, entre em **Ajustes → Sincronização** com o e-mail e a senha.
+
+O `firebaseConfig` pode ficar no repositório público, porque ele é público por natureza: quem protege os dados são o login e as regras. As fotos que vocês tiram ficam no próprio Firestore, comprimidas (cerca de 300 KB cada). O 1 GB grátis comporta cerca de 2.000 fotos.
+
+## Como funciona por dentro
+
+- Site estático (HTML, CSS e JavaScript), sem etapa de compilação, publicado pelo GitHub Pages.
+- O conteúdo base fica em `data/london.json` e `data/madrid.json`, e as fotos em `img/`.
+- Tudo que vocês mudam no app fica salvo no aparelho (IndexedDB), por cima do conteúdo base. Quando eu atualizo o conteúdo, nada do que vocês fizeram se perde.
+- Cada campo guarda a hora em que foi alterado. Na sincronização, a alteração mais recente vence, campo por campo.
+- `sw.js` é o service worker. **Ao publicar uma versão nova, mude `VERSION` em `sw.js`** para os celulares perceberem a atualização.
+
+### Rodar localmente
+
+```bash
+python3 -m http.server 8000
+# abra http://localhost:8000
+```
+
+## Créditos
+
+- As fotos dos PDFs são de vocês. As demais vêm do [Wikimedia Commons](https://commons.wikimedia.org), e o autor e a licença aparecem ao tocar em cada foto.
+- Mapa: © [OpenStreetMap](https://www.openstreetmap.org/copyright) e © [CARTO](https://carto.com/attributions), com [Leaflet](https://leafletjs.com) (BSD-2).
+- Fonte: DM Serif Display (SIL Open Font License).
+- Firebase JS SDK (Apache-2.0).
+- Preços, horários e datas dos mercados de Natal são da temporada 2026. Confirmem perto da viagem.

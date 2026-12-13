@@ -1,0 +1,178 @@
+// Mapa: todos os pontos por categoria, "onde estou", modo "dia do roteiro".
+import { h, CATS, CAT_IDS, CITIES, fmtDay, gmapsLink, directionsLink, toast } from '../util.js';
+import * as store from '../store.js';
+import { icon, photoImg, placeholder } from '../ui.js';
+import { tripDays, openActivitySheet } from './roteiro.js';
+
+let L = null, map = null, mapEl = null, layer = null, meMarker = null, meCircle = null, watchId = null, lastCity = null, lastMode = null;
+const S = { cats: new Set(CAT_IDS) };
+
+function loadLeaflet() {
+  if (window.L) return Promise.resolve(window.L);
+  return new Promise((res, rej) => {
+    const css = h('link', { rel: 'stylesheet', href: 'vendor/leaflet/leaflet.css' });
+    document.head.append(css);
+    const s = h('script', { src: 'vendor/leaflet/leaflet.js' });
+    s.onload = () => res(window.L);
+    s.onerror = rej;
+    document.head.append(s);
+  });
+}
+
+function pinIcon(cat, label, extra = '') {
+  return L.divIcon({
+    className: 'pin-wrap',
+    html: `<span class="pin cat-${cat} ${extra}"><span>${label}</span></span>`,
+    iconSize: [34, 34], iconAnchor: [17, 34], popupAnchor: [0, -30],
+  });
+}
+
+export function mapView(app, mode, arg) {
+  const city = app.city;
+  const card = h('div', { class: 'map-card', hidden: true });
+  const dayList = h('div', { class: 'map-daylist', hidden: true });
+  const days = tripDays();
+  const daySel = h('select', { class: 'map-day', 'aria-label': 'Mostrar dia do roteiro', onchange: () => {
+    location.hash = daySel.value ? '#/mapa/dia/' + daySel.value : '#/mapa';
+  } }, h('option', { value: '' }, 'Todos os lugares'), days.map((d) => h('option', { value: d.date }, '📅 ' + fmtDay(d.date) + ' · ' + d.cities.map((c) => CITIES[c].flag).join(''))));
+  daySel.value = mode === 'dia' ? arg : '';
+  const chips = h('div', { class: 'chips scroll map-chips' + (mode === 'dia' ? ' hidden' : '') }, CAT_IDS.map((c) => h('button', {
+    class: 'chip cat-' + c + (S.cats.has(c) ? ' on' : ''), onclick: (e) => {
+      S.cats.has(c) ? S.cats.delete(c) : S.cats.add(c);
+      e.currentTarget.classList.toggle('on');
+      draw();
+    } }, CATS[c].emoji + ' ' + CATS[c].short)));
+
+  if (!mapEl) mapEl = h('div', { class: 'map', id: 'map' });
+  const root = h('div', { class: 'map-page' },
+    mapEl,
+    h('div', { class: 'map-top' }, h('div', { class: 'map-top-row' }, daySel), chips),
+    h('div', { class: 'map-btns' },
+      h('button', { class: 'map-btn', 'aria-label': 'Aproximar', title: 'Aproximar', onclick: () => map && map.zoomIn() }, icon('plus')),
+      h('button', { class: 'map-btn', 'aria-label': 'Afastar', title: 'Afastar', onclick: () => map && map.zoomOut() }, h('span', { class: 'minus' }, '−')),
+      h('button', { class: 'map-btn', 'aria-label': 'Onde estou', title: 'Onde estou', onclick: () => locate(true) }, icon('locate')),
+      h('button', { class: 'map-btn', 'aria-label': 'Ver tudo', title: 'Ver tudo', onclick: () => fit() }, icon('layers'))),
+    dayList, card);
+
+  let markers = new Map();
+  function selectPlace(p, pan = true) {
+    const c = store.coverOf('place', p.id);
+    card.hidden = false;
+    card.replaceChildren(
+      h('button', { class: 'icon-btn mc-close', 'aria-label': 'Fechar', onclick: () => { card.hidden = true; } }, icon('close', 18)),
+      h('a', { class: 'mc-main', href: '#/lugar/' + p.id },
+        h('div', { class: 'mc-img' }, c ? photoImg(c, 't', { alt: '' }) : placeholder(p.cat, CATS[p.cat]?.emoji)),
+        h('div', { class: 'mc-body' },
+          h('span', { class: 'mc-cat' }, (CATS[p.cat]?.emoji || '') + ' ' + (CATS[p.cat]?.label || '')),
+          h('strong', null, p.name),
+          h('span', { class: 'muted small clamp2' }, [p.hours, p.price].filter(Boolean).join(' · ')))),
+      h('div', { class: 'mc-actions' },
+        h('a', { class: 'btn small primary', href: '#/lugar/' + p.id }, 'Ver detalhes'),
+        h('a', { class: 'btn small', href: directionsLink(p), target: '_blank', rel: 'noopener' }, '🚇 Como chegar'),
+        h('a', { class: 'btn small ghost', href: gmapsLink(p), target: '_blank', rel: 'noopener' }, 'Maps'),
+        h('button', { class: 'btn small ghost', onclick: () => openActivitySheet(app, { placeId: p.id }) }, '+ Roteiro')));
+    if (pan && p.lat) map.panTo([p.lat, p.lng], { animate: true });
+  }
+
+  function draw() {
+    if (!map) return;
+    layer.clearLayers();
+    markers = new Map();
+    if (mode === 'dia') {
+      const items = store.itemsOn(arg).filter((i) => i.type !== 'move' && i.placeId);
+      const pts = [];
+      let n = 0;
+      const rows = [];
+      for (const it of items) {
+        const p = store.place(it.placeId);
+        if (!p || p.hidden || p.lat == null) continue;
+        n++;
+        const m = L.marker([p.lat, p.lng], { icon: pinIcon(p.cat, String(n), 'num'), zIndexOffset: 1000 - n, title: p.name }).addTo(layer);
+        m.on('click', () => selectPlace(p, false));
+        markers.set(p.id, m);
+        pts.push([p.lat, p.lng]);
+        rows.push(h('button', { class: 'dl-row', onclick: () => { map.setView([p.lat, p.lng], 16); selectPlace(p, false); } },
+          h('span', { class: 'dl-n cat-' + p.cat }, n), h('span', { class: 'dl-t' }, it.start), h('span', { class: 'dl-name' }, p.name)));
+      }
+      if (pts.length > 1) L.polyline(pts, { color: '#B3122E', weight: 4, opacity: 0.75, dashArray: '8 8' }).addTo(layer);
+      dayList.hidden = false;
+      dayList.replaceChildren(h('strong', { class: 'dl-h' }, fmtDay(arg, true)),
+        rows.length ? h('div', { class: 'dl-rows' }, rows) : h('p', { class: 'muted small' }, 'Nenhum lugar do app neste dia ainda.'),
+        h('a', { class: 'btn small ghost', href: '#/roteiro/' + arg }, 'Abrir roteiro do dia'));
+      return pts;
+    }
+    dayList.hidden = true;
+    const pts = [];
+    for (const p of store.places({ city })) {
+      if (p.lat == null || p.lng == null) continue;
+      const cats = [p.cat, ...(p.also || [])];
+      if (!cats.some((c) => S.cats.has(c))) continue;
+      const cat = S.cats.has(p.cat) ? p.cat : cats.find((c) => S.cats.has(c));
+      const m = L.marker([p.lat, p.lng], { icon: pinIcon(cat, CATS[cat]?.emoji || '📍', (p.done ? 'done ' : '') + (p.fav ? 'fav' : '')), title: p.name, riseOnHover: true }).addTo(layer);
+      m.on('click', () => selectPlace(p, false));
+      markers.set(p.id, m);
+      pts.push([p.lat, p.lng]);
+    }
+    return pts;
+  }
+
+  function fit() {
+    const pts = [...markers.values()].map((m) => m.getLatLng());
+    const day = mode === 'dia';
+    if (pts.length > 1) map.fitBounds(L.latLngBounds(pts), { paddingTopLeft: [30, 120], paddingBottomRight: [day ? 30 : 70, day ? 260 : 40], maxZoom: 16 });
+    else if (pts.length === 1) map.setView(pts[0], 15);
+    else map.setView(CITIES[city].center, CITIES[city].zoom);
+  }
+
+  function locate(center) {
+    if (!navigator.geolocation) { toast('Sem GPS neste aparelho'); return; }
+    if (watchId != null && center && meMarker) { map.setView(meMarker.getLatLng(), Math.max(map.getZoom(), 15)); return; }
+    let first = true;
+    if (watchId != null) navigator.geolocation.clearWatch(watchId);
+    watchId = navigator.geolocation.watchPosition((pos) => {
+      const ll = [pos.coords.latitude, pos.coords.longitude];
+      if (!meMarker) {
+        meMarker = L.circleMarker(ll, { radius: 8, color: '#fff', weight: 3, fillColor: '#1A73E8', fillOpacity: 1 });
+        meCircle = L.circle(ll, { radius: pos.coords.accuracy, color: '#1A73E8', weight: 1, fillOpacity: 0.08 });
+      }
+      meMarker.setLatLng(ll).addTo(map); meCircle.setLatLng(ll).setRadius(pos.coords.accuracy).addTo(map);
+      if (first && center) map.setView(ll, Math.max(map.getZoom(), 15));
+      first = false;
+    }, () => toast('Não consegui sua localização. Libere a permissão.'), { enableHighAccuracy: true, maximumAge: 10000, timeout: 20000 });
+  }
+
+  loadLeaflet().then((Lx) => {
+    L = Lx;
+    if (!map) {
+      map = L.map(mapEl, { zoomControl: false, attributionControl: true, tap: true }).setView(CITIES[city].center, CITIES[city].zoom);
+      L.tileLayer('https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png', {
+        subdomains: 'abcd', maxZoom: 19, crossOrigin: true,
+        attribution: '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> &copy; <a href="https://carto.com/attributions" target="_blank" rel="noopener">CARTO</a>',
+      }).addTo(map);
+      layer = L.layerGroup().addTo(map);
+      map.on('click', () => { card.hidden = true; });
+    } else {
+      map.off('click'); map.on('click', () => { card.hidden = true; });
+    }
+    requestAnimationFrame(() => {
+      map.invalidateSize();
+      draw();
+      if (mode === 'lugar') {
+        const p = store.place(arg);
+        if (p?.lat != null) { map.setView([p.lat, p.lng], 16); selectPlace(p, false); }
+        else fit();
+      } else if (mode === 'dia' || lastCity !== city || lastMode !== 'all') fit();
+      lastCity = city; lastMode = mode === 'lugar' ? 'lugar' : mode;
+      if (watchId != null) locate(false);
+    });
+  }).catch(() => {
+    mapEl.replaceChildren(h('p', { class: 'pad center' }, 'Não consegui carregar o mapa (sem internet na primeira vez?).'));
+  });
+
+  root.update = () => { draw(); };
+  root.cleanup = () => {
+    if (watchId != null) { navigator.geolocation.clearWatch(watchId); watchId = null; }
+    if (meMarker) { meMarker.remove(); meCircle.remove(); meMarker = null; }
+  };
+  return root;
+}
