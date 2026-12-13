@@ -193,11 +193,12 @@ export function lightbox(kind, id, start = 0) {
 
 // ---------- bloquinho de anotações ----------
 // mostrado se o item tem anotações ou se foi "aberto"; dá para remover
+let justOpened = null;
 export function notepad(kind, id, { title = 'Bloquinho' } = {}) {
   const item = store.getAny(kind, id) || {};
   const open = item.notepad === true || (item.notepad !== false && !!(item.notes || '').trim());
   if (!open) {
-    return h('button', { class: 'btn add-note', onclick: async () => { await store.put(kind, id, { notepad: true }); } }, icon('note', 18), ' Bloquinho de anotações');
+    return h('button', { class: 'btn add-note', onclick: async () => { justOpened = kind + ':' + id; await store.put(kind, id, { notepad: true }); } }, icon('note', 18), ' Bloquinho de anotações');
   }
   const status = h('span', { class: 'np-status' });
   const save = debounce(async (v) => { await store.put(kind, id, { notes: v, notepad: true }, { silent: true }); status.textContent = 'salvo ✓'; }, 600);
@@ -206,7 +207,10 @@ export function notepad(kind, id, { title = 'Bloquinho' } = {}) {
     onblur: () => save.flush(ta.value) });
   ta.value = item.notes || '';
   function autosize() { ta.style.height = 'auto'; ta.style.height = Math.max(110, ta.scrollHeight + 4) + 'px'; }
-  requestAnimationFrame(autosize);
+  requestAnimationFrame(() => {
+    autosize();
+    if (justOpened === kind + ':' + id) { justOpened = null; ta.focus(); ta.scrollIntoView({ block: 'center', behavior: 'smooth' }); }
+  });
   const confirmBox = h('div', { class: 'np-confirm', hidden: true },
     h('span', null, 'Apagar o bloquinho e as anotações?'),
     h('button', { class: 'btn small ghost', onclick: () => { confirmBox.hidden = true; } }, 'Não'),
