@@ -1,6 +1,6 @@
 // Service worker: guarda o app para funcionar sem internet.
 // Ao publicar uma versão nova, mude VERSION (é assim que os celulares percebem a atualização).
-const VERSION = '2026-12-14.9';
+const VERSION = '2026-12-14.10';
 const SHELL = `shell-${VERSION}`;
 const DATA = 'data-v1';
 const IMG = 'img-v1';
@@ -14,7 +14,7 @@ const FILES = [
   'vendor/leaflet/images/marker-icon.png', 'vendor/leaflet/images/marker-shadow.png', 'vendor/leaflet/images/layers.png',
   'vendor/fonts/dmserif-latin.woff2', 'vendor/fonts/dmserif-latin-ext.woff2',
   'vendor/firebase.js',
-  'img/hero/london.jpg',
+  'img/hero/london.jpg', 'img/hero/madrid.jpg',
   'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png',
   'data/london.json', 'data/madrid.json',
 ];

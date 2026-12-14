@@ -57,7 +57,7 @@ export const CATS = {
 export const CAT_IDS = Object.keys(CATS);
 
 export const CITIES = {
-  madrid: { label: 'Madrid', cur: '€', code: 'EUR', flag: '🇪🇸', center: [40.4168, -3.7038], zoom: 14 },
+  madrid: { label: 'Madrid', cur: '€', code: 'EUR', flag: '🇪🇸', center: [40.4168, -3.7038], zoom: 14, hero: 'img/hero/madrid.jpg', heroPos: '58% 40%' },
   london: { label: 'Londres', cur: '£', code: 'GBP', flag: '🇬🇧', center: [51.5072, -0.1276], zoom: 13, hero: 'img/hero/london.jpg' },
 };
 

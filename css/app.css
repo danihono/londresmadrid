@@ -155,7 +155,7 @@ progress { width: 100%; height: 8px; accent-color: var(--red); }
 /* capa com foto da cidade: escurece à esquerda e embaixo, onde fica o texto */
 .hero.has-photo { min-height: 230px; display: flex; flex-direction: column; justify-content: flex-end;
   background: linear-gradient(90deg, rgba(8, 16, 30, .6) 0%, rgba(8, 16, 30, .25) 55%, rgba(8, 16, 30, .05) 100%),
-    linear-gradient(0deg, rgba(8, 16, 30, .45) 0%, rgba(8, 16, 30, 0) 55%), var(--hero) 62% 45% / cover no-repeat, var(--green); }
+    linear-gradient(0deg, rgba(8, 16, 30, .45) 0%, rgba(8, 16, 30, 0) 55%), var(--hero) var(--hero-pos, 62% 45%) / cover no-repeat, var(--green); }
 .hero.has-photo .hero-kicker, .hero.has-photo .hero-title, .hero.has-photo .hero-sub { text-shadow: 0 1px 12px rgba(0, 0, 0, .55); }
 .hero.has-photo .hero-kicker { opacity: .92; }
 .hero.has-photo .countdown { align-self: flex-start; }
