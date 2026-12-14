@@ -184,6 +184,6 @@ async function main() {
   syncBadge();
   sync.init();
   registerSW();
-  setInterval(() => checkUpdate(false), 60 * 60 * 1000);
+  setInterval(() => checkUpdate(false), 15 * 60 * 1000);
 }
 main();

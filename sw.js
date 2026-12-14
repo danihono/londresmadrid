@@ -1,6 +1,6 @@
 // Service worker: guarda o app para funcionar sem internet.
 // Ao publicar uma versão nova, mude VERSION (é assim que os celulares percebem a atualização).
-const VERSION = '2026-12-14.10';
+const VERSION = '2026-12-14.11';
 const SHELL = `shell-${VERSION}`;
 const DATA = 'data-v1';
 const IMG = 'img-v1';
@@ -89,7 +89,8 @@ self.addEventListener('fetch', (e) => {
       return;
     }
     if (path.startsWith('data/')) { e.respondWith(staleWhileRevalidate(e, req, DATA)); return; }
-    if (path.startsWith('img/')) { e.respondWith(cacheFirst(req, IMG)); return; }
+    // capas (img/hero) vêm guardadas junto com o app; as demais imagens, no cache de imagens
+    if (path.startsWith('img/')) { e.respondWith((async () => (await caches.match(req, { cacheName: SHELL })) || cacheFirst(req, IMG))()); return; }
     e.respondWith((async () => {
       const hit = await caches.match(req, { cacheName: SHELL, ignoreSearch: true });
       return hit || fetch(req);
