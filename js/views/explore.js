@@ -73,7 +73,7 @@ export function homeView(app) {
     }))] : null);
   const done = all.filter((p) => p.done).length;
   const view = h('div', { class: 'home' },
-    h('section', { class: 'hero' },
+    h('section', C.hero ? { class: 'hero has-photo', style: `--hero:url('${new URL(C.hero, location.href).href}')` } : { class: 'hero' },
       h('div', { class: 'lights', 'aria-hidden': 'true' }, Array.from({ length: 14 }, (_, i) => h('i', { style: `--i:${i}` }))),
       h('p', { class: 'hero-kicker' }, 'Viagem de novembro · Madrid → Londres'),
       h('h1', { class: 'hero-title' }, C.flag + ' ' + C.label),
