@@ -5,7 +5,7 @@ import * as sync from '../sync.js';
 import { icon, field, input, confirmSheet } from '../ui.js';
 import { tripSheet } from './roteiro.js';
 
-export const APP_VERSION = '1.1.0';
+export const APP_VERSION = '1.2.0';
 
 function card(title, ...kids) {
   return h('section', { class: 'set-card' }, h('h2', null, title), ...kids);

@@ -136,12 +136,22 @@ async function registerSW() {
       const w = reg.installing;
       w?.addEventListener('statechange', () => {
         if (w.state === 'installed' && navigator.serviceWorker.controller) {
-          toast('Nova versão do app disponível', { label: 'Atualizar', fn: () => w.postMessage('skipWaiting') });
+          toast('Atualizando o app…');
+          w.postMessage('skipWaiting');
         }
       });
     });
+    if (reg.waiting && navigator.serviceWorker.controller) reg.waiting.postMessage('skipWaiting');
+    // versão nova ativa: recarrega, mas sem interromper quem está digitando no bloquinho
     let reloaded = false;
-    navigator.serviceWorker.addEventListener('controllerchange', () => { if (!reloaded) { reloaded = true; location.reload(); } });
+    const editing = () => document.activeElement?.matches?.('textarea, input:not([type=file]), [contenteditable]');
+    const reload = () => {
+      if (reloaded) return;
+      if (editing()) { document.activeElement.addEventListener('blur', () => setTimeout(reload, 900), { once: true }); return; }
+      reloaded = true; location.reload();
+    };
+    navigator.serviceWorker.addEventListener('controllerchange', reload);
+    document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') checkUpdate(false); });
   } catch (e) { console.warn('SW', e); }
 }
 async function checkUpdate(manual) {
@@ -149,7 +159,7 @@ async function checkUpdate(manual) {
   try {
     await reg.update();
     if (manual && !reg.installing && !reg.waiting) toast('Você já está na versão mais nova');
-    if (reg.waiting) toast('Nova versão disponível', { label: 'Atualizar', fn: () => reg.waiting.postMessage('skipWaiting') });
+    if (reg.waiting) { toast('Atualizando o app…'); reg.waiting.postMessage('skipWaiting'); }
   } catch (e) { if (manual) toast('Sem internet'); }
 }
 

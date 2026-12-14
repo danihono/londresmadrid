@@ -1,6 +1,6 @@
 // Service worker: guarda o app para funcionar sem internet.
 // Ao publicar uma versão nova, mude VERSION (é assim que os celulares percebem a atualização).
-const VERSION = '2026-12-14.6';
+const VERSION = '2026-12-14.7';
 const SHELL = `shell-${VERSION}`;
 const DATA = 'data-v1';
 const IMG = 'img-v1';
@@ -29,6 +29,8 @@ self.addEventListener('install', (e) => {
         if (f.startsWith('data/') && r.ok) await (await caches.open(DATA)).put(f, r);
       } catch (err) { /* sem rede: tenta na próxima */ }
     }));
+    // entra em uso logo, sem esperar alguém tocar no aviso (o app recarrega sozinho)
+    await self.skipWaiting();
   })());
 });
 
