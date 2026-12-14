@@ -1,18 +1,27 @@
 rules_version = '2';
-// Só quem fez login (contas criadas por vocês no console) lê e grava.
-// Importante: em Authentication → Configurações → Ações do usuário,
-// desmarque "Ativar criação (inscrição)" para ninguém criar conta nova.
+// Sem login: cada viagem fica em trips/{código}, e o código (20 letras e números
+// aleatórios, criado no app) só existe nos celulares de vocês.
+// Não há regra para listar /trips nem para buscar em todas as viagens, então quem
+// não tem o código não consegue achar nem ler nada. Apagar é proibido (o app
+// só esconde itens).
 service cloud.firestore {
   match /databases/{database}/documents {
-    match /records/{id} {
-      allow read: if request.auth != null;
-      allow write: if request.auth != null
-        && request.resource.data.keys().hasAll(['key', 'kind', 'id'])
-        && request.resource.data.key == id;
+    function okTrip(t) { return t.matches('^[2-9A-HJ-NP-Z]{20}$'); }
+
+    match /trips/{trip}/records/{id} {
+      allow get, list: if okTrip(trip);
+      allow create, update: if okTrip(trip)
+        && request.resource.data.key == id
+        && request.resource.data.kind in ['place', 'food', 'sub', 'photo', 'it', 'day', 'cfg']
+        && request.resource.data.id is string
+        && request.resource.data.data is map
+        && request.resource.data.fts is map;
     }
-    match /photos/{id} {
-      allow read: if request.auth != null;
-      allow write: if request.auth != null;
+    match /trips/{trip}/photos/{id} {
+      allow get: if okTrip(trip);
+      allow create, update: if okTrip(trip)
+        && request.resource.data.b is bytes
+        && request.resource.data.b.size() < 1048000;
     }
   }
 }

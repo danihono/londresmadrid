@@ -1,6 +1,6 @@
 // Configuração do Firebase (Console → Configurações do projeto → Seus apps → app Web).
-// Esses dados são públicos por natureza; quem protege os dados são as regras do
-// Firestore (firestore.rules) e o login.
+// Esses dados são públicos por natureza; quem protege a viagem são as regras do
+// Firestore (firestore.rules) e o código da viagem, que fica só nos celulares.
 export const FIREBASE_CONFIG = {
   apiKey: 'AIzaSyBTNY6hiRx3NFGMIaiEcACJMURDV7tgwqk',
   authDomain: 'londres-madrid.firebaseapp.com',

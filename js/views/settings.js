@@ -5,7 +5,7 @@ import * as sync from '../sync.js';
 import { icon, field, input, confirmSheet } from '../ui.js';
 import { tripSheet } from './roteiro.js';
 
-export const APP_VERSION = '1.0.0';
+export const APP_VERSION = '1.1.0';
 
 function card(title, ...kids) {
   return h('section', { class: 'set-card' }, h('h2', null, title), ...kids);
@@ -19,8 +19,11 @@ export function settingsView(app) {
 }
 
 // ---------- sincronização ----------
+const SITE = () => location.origin + location.pathname;
+
 function syncCard(app) {
-  const box = h('div');
+  const box = h('div', { class: 'sync-box' });
+  let mode = 'start'; // start | join (desconectado)
   const draw = () => {
     const s = sync.status();
     if (!s.configured) {
@@ -29,45 +32,83 @@ function syncCard(app) {
         h('p', { class: 'muted small' }, 'Para os dois celulares verem as mesmas coisas, falta ligar o Firebase (veja o README do projeto). Enquanto isso, dá para passar tudo de um celular para o outro com o Backup aqui embaixo.'));
       return;
     }
-    if (s.error && !s.user && !s.ready) { box.replaceChildren(h('p', { class: 'form-err' }, s.error)); return; }
-    if (!s.user) {
-      const email = input('', { type: 'email', autocomplete: 'username', placeholder: 'seu e-mail', inputmode: 'email' });
-      const pass = input('', { type: 'password', autocomplete: 'current-password', placeholder: 'senha' });
-      const err = h('p', { class: 'form-err' });
-      const btn = h('button', { class: 'btn primary', type: 'submit' }, 'Entrar e sincronizar');
-      box.replaceChildren(h('form', { class: 'form', onsubmit: async (e) => {
-        e.preventDefault(); err.textContent = ''; btn.disabled = true; btn.textContent = 'Entrando…';
-        try { await sync.login(email.value, pass.value); toast('Conectado! Sincronizando…'); }
-        catch (x) {
-          const c = x.code || '';
-          err.textContent = c.includes('invalid-credential') || c.includes('wrong-password') || c.includes('user-not-found') ? 'E-mail ou senha incorretos.'
-            : c.includes('api-key') || c.includes('configuration') ? 'Configuração do Firebase inválida (confira o js/firebase-config.js).'
-            : c.includes('network') ? 'Sem internet agora.' : c.includes('too-many') ? 'Muitas tentativas. Espere um pouco.' : (x.message || String(x));
-        } finally { btn.disabled = false; btn.textContent = 'Entrar e sincronizar'; }
-      } },
-        h('p', { class: 'muted small' }, 'Entre com a conta criada no Firebase. Tudo que vocês fizerem aparece no outro celular, mesmo editando sem internet (sobe quando a conexão voltar).'),
-        field('E-mail', email), field('Senha', pass), err, btn));
-      return;
-    }
+    if (s.error && !s.ready) { box.replaceChildren(h('p', { class: 'form-err' }, s.error)); return; }
+    if (!s.code) { box.replaceChildren(...(mode === 'join' ? joinForm() : startView())); return; }
+
     const dot = !s.online ? 'off' : s.error ? 'err' : (s.pending || s.photosPending) ? 'pend' : 'ok';
     const label = !s.online ? 'Sem internet — salvando no aparelho, envio depois'
       : s.error ? s.error
       : s.pending || s.photosPending ? `Enviando…${s.photosPending ? ` (${s.photosPending} foto(s))` : ''}`
-      : 'Tudo sincronizado';
+      : s.lastSync ? 'Tudo sincronizado' : 'Conectando…';
+    const pretty = sync.formatCode(s.code);
     box.replaceChildren(
       h('div', { class: 'sync-st' }, h('span', { class: 'dot ' + dot }), h('span', null, label)),
-      h('p', { class: 'muted small' }, 'Conectado como ', h('strong', null, s.user.email || 'conta'), s.lastSync ? ` · última sincronização ${new Date(s.lastSync).toLocaleTimeString('pt-BR', { hour: '2-digit', minute: '2-digit' })}` : ''),
+      s.lastSync ? h('p', { class: 'muted small' }, `Última sincronização às ${new Date(s.lastSync).toLocaleTimeString('pt-BR', { hour: '2-digit', minute: '2-digit' })}`) : null,
+      h('div', { class: 'f-label' }, 'Código da viagem'),
+      h('div', { class: 'trip-code', translate: 'no' }, pretty),
+      h('div', { class: 'row-btns left' },
+        h('button', { class: 'btn small', onclick: () => copyText(s.code) }, icon('copy', 16), ' Copiar'),
+        navigator.share ? h('button', { class: 'btn small', onclick: () => shareCode(s.code) }, icon('share', 16), ' Enviar') : null),
+      h('p', { class: 'muted small' }, 'No outro celular: Ajustes → Sincronização → ', h('strong', null, 'Já tenho um código'), '. Quem tiver esse código vê e edita a viagem — mande só para quem vai com você.'),
       h('div', { class: 'row-btns left' },
         s.photosPending ? h('button', { class: 'btn small', onclick: () => sync.flushPhotos() }, 'Enviar fotos agora') : null,
         h('button', { class: 'btn small ghost', onclick: async () => {
-          if (await confirmSheet('Sair da conta?', { ok: 'Sair', danger: false, detail: 'O que já está no aparelho continua aqui. Só para de sincronizar.' })) sync.logout();
-        } }, 'Sair')));
+          if (await confirmSheet('Desconectar este celular?', { ok: 'Desconectar', danger: false, detail: 'O que já está aqui continua no aparelho. Só para de sincronizar. Para voltar, cole o código de novo.' })) {
+            mode = 'start'; await sync.disconnect(); toast('Desconectado');
+          }
+        } }, 'Desconectar deste celular')));
   };
+
+  function startView() {
+    const err = h('p', { class: 'form-err' });
+    const create = h('button', { class: 'btn primary', onclick: async () => {
+      create.disabled = true; err.textContent = '';
+      try { await sync.createCode(); toast('Código criado! Envie para o outro celular.'); }
+      catch (x) { err.textContent = x.message || String(x); create.disabled = false; }
+    } }, 'Criar código da viagem');
+    return [
+      h('p', null, 'Sem login nem senha: os dois celulares usam o mesmo ', h('strong', null, 'código da viagem'), '.'),
+      h('p', { class: 'muted small' }, 'Só um de vocês cria o código e manda para o outro, que cola aqui. O que cada um já fez no celular é juntado. Funciona mesmo editando sem internet (sobe quando a conexão voltar).'),
+      create,
+      h('button', { class: 'btn', onclick: () => { mode = 'join'; draw(); } }, 'Já tenho um código'),
+      err,
+    ];
+  }
+
+  function joinForm() {
+    const inp = input('', { placeholder: 'XXXXX-XXXXX-XXXXX-XXXXX', autocomplete: 'off', autocapitalize: 'characters', autocorrect: 'off', spellcheck: 'false', class: 'code-input', 'aria-label': 'Código da viagem' });
+    const err = h('p', { class: 'form-err' });
+    const btn = h('button', { class: 'btn primary', type: 'submit' }, 'Conectar');
+    setTimeout(() => inp.focus(), 50);
+    return [h('form', { class: 'form', onsubmit: async (e) => {
+      e.preventDefault(); err.textContent = '';
+      if (!sync.isValidCode(inp.value)) { err.textContent = 'Código inválido. Ele tem 20 letras e números (os traços não importam).'; return; }
+      btn.disabled = true; btn.textContent = 'Conectando…';
+      try { await sync.connect(inp.value); toast('Conectado! Sincronizando…'); }
+      catch (x) { err.textContent = x.message || String(x); btn.disabled = false; btn.textContent = 'Conectar'; }
+    } },
+      field('Código da viagem', inp, 'Cole o código que o outro celular mandou.'),
+      err,
+      h('div', { class: 'row-btns left' }, btn,
+        h('button', { class: 'btn ghost', type: 'button', onclick: () => { mode = 'start'; draw(); } }, 'Voltar')))];
+  }
+
   draw();
   const off = sync.onStatus(draw);
   const el = card('🔄 Sincronização', box);
   el.cleanup = off;
   return el;
+}
+
+async function copyText(code) {
+  const txt = sync.formatCode(code);
+  try { await navigator.clipboard.writeText(txt); toast('Código copiado'); }
+  catch (e) { toast('Não deu para copiar. Segure o código para selecionar.'); }
+}
+async function shareCode(code) {
+  const text = `Código da nossa viagem no app Viagem Madrid → Londres: ${sync.formatCode(code)}\n\nAbra ${SITE()} → Ajustes → Sincronização → "Já tenho um código" e cole.`;
+  try { await navigator.share({ title: 'Código da viagem', text }); }
+  catch (e) { if (e && e.name !== 'AbortError') copyText(code); }
 }
 
 // ---------- viagem ----------
@@ -136,7 +177,7 @@ function offlineCard() {
       }
     }
     await Promise.all([worker(), worker(), worker(), worker()]);
-    if (sync.status().user) await sync.downloadAllUserPhotos(() => { done++; step(); });
+    if (sync.status().code) await sync.downloadAllUserPhotos(() => { done++; step(); });
     btn.disabled = false; bar.hidden = true;
     btn.replaceChildren(icon('check', 18), fail ? ` Pronto (${fail} falharam — tente de novo)` : ' Fotos baixadas');
     est();

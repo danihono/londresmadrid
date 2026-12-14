@@ -19,21 +19,28 @@ Antes de viajar, com Wi-Fi, abra **Ajustes → Baixar todas as fotos**. Depois p
 
 ## Ligar a sincronização entre os dois celulares (Firebase)
 
-Sem isso, o app funciona normalmente, mas cada celular guarda só as próprias anotações. O plano grátis (Spark) é suficiente.
+Sem isso, o app funciona normalmente, mas cada celular guarda só as próprias anotações. O plano grátis (Spark) é suficiente. Não tem login: os dois celulares usam o mesmo **código da viagem**.
 
 1. Em <https://console.firebase.google.com>, crie um projeto. O Google Analytics não é necessário.
-2. **Adicione um app Web** (ícone `</>`). Copie o objeto `firebaseConfig` e cole em `js/firebase-config.js`, no lugar dos comentários.
-3. Ative o login:
-   1. Abra **Authentication → Sign-in method** e ative **E-mail/senha**.
-   2. Na aba **Users**, crie as duas contas (uma para cada pessoa).
-   3. Em **Settings → User actions**, desmarque **Enable create (sign-up)** para ninguém mais conseguir criar conta.
-   4. Em **Settings → Authorized domains**, adicione `danihono.github.io`.
-4. Crie o banco:
+2. **Adicione um app Web** (ícone `</>`). Copie o objeto `firebaseConfig` e cole em `js/firebase-config.js`.
+3. Crie o banco:
    1. Abra **Firestore Database → Criar banco de dados**. Pode escolher o modo de produção e a região `southamerica-east1` (São Paulo).
    2. Na aba **Regras**, cole o conteúdo de `firestore.rules` e publique.
-5. No app, entre em **Ajustes → Sincronização** com o e-mail e a senha.
+4. No app, num dos celulares, abra **Ajustes → Sincronização → Criar código da viagem** e toque em **Enviar** para mandar o código ao outro celular.
+5. No outro celular, abra **Ajustes → Sincronização → Já tenho um código**, cole o código e toque em **Conectar**.
 
-O `firebaseConfig` pode ficar no repositório público, porque ele é público por natureza: quem protege os dados são o login e as regras. As fotos que vocês tiram ficam no próprio Firestore, comprimidas (cerca de 300 KB cada). O 1 GB grátis comporta cerca de 2.000 fotos.
+O que cada celular já tinha é juntado na viagem compartilhada. Quando os dois editam a mesma coisa, vale a edição mais recente de cada campo.
+
+Não é preciso ativar o Authentication. Se o login por e-mail/senha já estiver ativado, pode deixar como está, porque o app não usa.
+
+**Segurança:** o `firebaseConfig` pode ficar no repositório público, porque ele é público por natureza. Quem protege a viagem é o código:
+
+- São 20 letras e números aleatórios, criados no celular. O código nunca vai para o repositório.
+- As regras não deixam listar as viagens.
+- As regras não deixam apagar nada.
+- Quem tem o código vê e edita a viagem, então mande-o só para quem vai junto.
+
+**Fotos:** as fotos que vocês tiram ficam no próprio Firestore, comprimidas (cerca de 300 KB cada). O 1 GB grátis comporta cerca de 2.000 fotos.
 
 ## Como funciona por dentro
 

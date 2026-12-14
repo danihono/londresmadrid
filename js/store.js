@@ -222,7 +222,16 @@ export async function markClean(key, updatedAt) {
   }
 }
 export const dirtyRecords = () => [...recs.values()].filter((r) => r.dirty);
+// ao entrar numa viagem compartilhada pela primeira vez neste aparelho:
+// tudo que já existe aqui precisa subir para ela
+export async function markAllDirty() {
+  const all = [...recs.values()];
+  for (const r of all) r.dirty = true;
+  if (all.length) await tx('records', 'readwrite', (st) => { for (const r of all) st.put(r); });
+  return all.length;
+}
 export const allRecords = () => [...recs.values()];
+export const record = (key) => recs.get(key);
 
 // ---------- fotos do usuário ----------
 async function loadBitmap(file) {

@@ -116,7 +116,7 @@ function drawTabbar() {
 function syncBadge() {
   const el = $('#sync-dot');
   const draw = (s) => {
-    if (!s.configured || !s.user) { el.hidden = true; return; }
+    if (!s.configured || !s.code) { el.hidden = true; return; }
     el.hidden = false;
     el.className = 'sync-dot ' + (!s.online ? 'off' : s.error ? 'err' : (s.pending || s.photosPending) ? 'pend' : 'ok');
     el.title = !s.online ? 'Offline' : s.error ? s.error : (s.pending || s.photosPending) ? 'Enviando…' : 'Sincronizado';
