@@ -3,9 +3,22 @@ import { h, CATS, CAT_IDS, CITIES, fmtDay, gmapsLink, directionsLink, toast } fr
 import * as store from '../store.js';
 import { icon, photoImg, placeholder } from '../ui.js';
 import { tripDays, openActivitySheet } from './roteiro.js';
+import { CARTO_KEY } from '../map-config.js';
 
 let L = null, map = null, mapEl = null, layer = null, meMarker = null, meCircle = null, watchId = null, lastCity = null, lastMode = null;
 const S = { cats: new Set(CAT_IDS) };
+
+// fundo do mapa: OpenStreetMap (sem chave) ou CARTO Voyager se houver chave
+const OSM_ATTR = '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>';
+function tileLayer() {
+  if (CARTO_KEY) {
+    return L.tileLayer('https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png?key=' + encodeURIComponent(CARTO_KEY), {
+      subdomains: 'abcd', maxZoom: 19, crossOrigin: true,
+      attribution: OSM_ATTR + ' &copy; <a href="https://carto.com/attributions" target="_blank" rel="noopener">CARTO</a>',
+    });
+  }
+  return L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19, crossOrigin: true, attribution: OSM_ATTR });
+}
 
 function loadLeaflet() {
   if (window.L) return Promise.resolve(window.L);
@@ -145,10 +158,7 @@ export function mapView(app, mode, arg) {
     L = Lx;
     if (!map) {
       map = L.map(mapEl, { zoomControl: false, attributionControl: true, tap: true }).setView(CITIES[city].center, CITIES[city].zoom);
-      L.tileLayer('https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png', {
-        subdomains: 'abcd', maxZoom: 19, crossOrigin: true,
-        attribution: '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> &copy; <a href="https://carto.com/attributions" target="_blank" rel="noopener">CARTO</a>',
-      }).addTo(map);
+      tileLayer().addTo(map);
       layer = L.layerGroup().addTo(map);
       map.on('click', () => { card.hidden = true; });
     } else {

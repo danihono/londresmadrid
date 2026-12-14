@@ -1,14 +1,14 @@
 // Service worker: guarda o app para funcionar sem internet.
 // Ao publicar uma versão nova, mude VERSION (é assim que os celulares percebem a atualização).
-const VERSION = '2026-12-14.5';
+const VERSION = '2026-12-14.6';
 const SHELL = `shell-${VERSION}`;
 const DATA = 'data-v1';
 const IMG = 'img-v1';
-const TILES = 'tiles-v1';
+const TILES = 'tiles-v2'; // v1 tinha imagens do CARTO com a marca "API KEY REQUIRED"
 
 const FILES = [
   './', 'index.html', 'manifest.webmanifest', 'css/app.css',
-  'js/app.js', 'js/util.js', 'js/store.js', 'js/ui.js', 'js/lines.js', 'js/sync.js', 'js/firebase-config.js',
+  'js/app.js', 'js/util.js', 'js/store.js', 'js/ui.js', 'js/lines.js', 'js/sync.js', 'js/firebase-config.js', 'js/map-config.js',
   'js/views/explore.js', 'js/views/place.js', 'js/views/map.js', 'js/views/roteiro.js', 'js/views/settings.js',
   'vendor/leaflet/leaflet.js', 'vendor/leaflet/leaflet.css',
   'vendor/leaflet/images/marker-icon.png', 'vendor/leaflet/images/marker-shadow.png', 'vendor/leaflet/images/layers.png',
@@ -34,7 +34,9 @@ self.addEventListener('install', (e) => {
 
 self.addEventListener('activate', (e) => {
   e.waitUntil((async () => {
-    for (const k of await caches.keys()) if (k.startsWith('shell-') && k !== SHELL) await caches.delete(k);
+    for (const k of await caches.keys()) {
+      if ((k.startsWith('shell-') && k !== SHELL) || (k.startsWith('tiles-') && k !== TILES)) await caches.delete(k);
+    }
     await self.clients.claim();
   })());
 });
@@ -91,7 +93,7 @@ self.addEventListener('fetch', (e) => {
     })());
     return;
   }
-  if (url.hostname.endsWith('basemaps.cartocdn.com')) { e.respondWith(cacheFirst(req, TILES, { limit: 4000 })); return; }
+  if (url.hostname === 'tile.openstreetmap.org' || url.hostname.endsWith('basemaps.cartocdn.com')) { e.respondWith(cacheFirst(req, TILES, { limit: 4000 })); return; }
   if (url.hostname === 'upload.wikimedia.org') { e.respondWith(cacheFirst(req, IMG)); return; }
   // Firebase/Google e demais: direto para a rede
 });

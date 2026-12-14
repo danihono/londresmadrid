@@ -60,7 +60,7 @@ python3 -m http.server 8000
 ## Créditos
 
 - As fotos dos PDFs são de vocês. As demais vêm do [Wikimedia Commons](https://commons.wikimedia.org), e o autor e a licença aparecem ao tocar em cada foto.
-- Mapa: © [OpenStreetMap](https://www.openstreetmap.org/copyright) e © [CARTO](https://carto.com/attributions), com [Leaflet](https://leafletjs.com) (BSD-2).
+- Mapa: © [OpenStreetMap](https://www.openstreetmap.org/copyright), com [Leaflet](https://leafletjs.com) (BSD-2). Não precisa de chave. Para usar o estilo do CARTO, que desde 2026 exige chave, coloque uma chave grátis em `js/map-config.js`.
 - Fonte: DM Serif Display (SIL Open Font License).
 - Firebase JS SDK (Apache-2.0).
 - Preços, horários e datas dos mercados de Natal são da temporada 2026. Confirmem perto da viagem.
