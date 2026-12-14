@@ -1,11 +1,11 @@
 // Configuração do Firebase (Console → Configurações do projeto → Seus apps → app Web).
 // Esses dados são públicos por natureza; quem protege os dados são as regras do
-// Firestore (firestore.rules) e o login. Deixe vazio para usar o app só no aparelho.
+// Firestore (firestore.rules) e o login.
 export const FIREBASE_CONFIG = {
-  // apiKey: "...",
-  // authDomain: "....firebaseapp.com",
-  // projectId: "...",
-  // storageBucket: "....firebasestorage.app",
-  // messagingSenderId: "...",
-  // appId: "..."
+  apiKey: 'AIzaSyBTNY6hiRx3NFGMIaiEcACJMURDV7tgwqk',
+  authDomain: 'londres-madrid.firebaseapp.com',
+  projectId: 'londres-madrid',
+  storageBucket: 'londres-madrid.firebasestorage.app',
+  messagingSenderId: '230263538700',
+  appId: '1:230263538700:web:7ecb0fe7259c06ba4dda29',
 };
