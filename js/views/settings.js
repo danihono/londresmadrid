@@ -120,8 +120,7 @@ function offlineCard() {
   btn.addEventListener('click', async () => {
     btn.disabled = true; bar.hidden = false;
     if (navigator.storage?.persist) { try { await navigator.storage.persist(); } catch (e) { /* ok */ } }
-    const srcs = store.allBasePhotoSrcs();
-    const urls = srcs.flatMap((s) => [`${s}-t.jpg`, `${s}-f.jpg`]);
+    const urls = store.allBasePhotoURLs().map((u) => new URL(u, location.href).href);
     const cache = await caches.open('img-v1');
     let done = 0, fail = 0;
     const total = urls.length + store.userPhotoIds().length;
@@ -131,7 +130,7 @@ function offlineCard() {
       while (queue.length) {
         const u = queue.shift();
         try {
-          if (!(await cache.match(u))) { const r = await fetch(u); if (r.ok) await cache.put(u, r); else fail++; }
+          if (!(await cache.match(u))) { const r = await fetch(u, { mode: 'cors' }); if (r.ok) await cache.put(u, r); else fail++; }
         } catch (e) { fail++; }
         done++; step();
       }

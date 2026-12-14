@@ -284,6 +284,7 @@ const urlCache = new Map();
 const inflight = new Map();
 // endereço (URL) da foto: base -> arquivo do repositório; do usuário -> blob local (ou nuvem)
 export function photoURL(p, size = 't') {
+  if (p.t || p.f) return size === 't' ? (p.t || p.f) : (p.f || p.t); // foto do Wikimedia (carregada pelo celular)
   if (p.base) return `${p.src}-${size}.jpg`;
   return null;
 }
@@ -307,12 +308,15 @@ export async function userPhotoURL(id, size = 't') {
   try { return await pr; } finally { inflight.delete(key); }
 }
 
-// lista de todas as fotos base (para baixar offline)
-export function allBasePhotoSrcs() {
+// endereços de todas as fotos base, miniatura e grande (para baixar offline)
+export function allBasePhotoURLs() {
   const out = new Set();
   for (const city of Object.keys(CITIES)) {
     const b = base[city] || {};
-    for (const list of [b.places, b.foods, b.subs]) for (const x of list || []) for (const p of x.photos || []) out.add(p.src);
+    for (const list of [b.places, b.foods, b.subs]) for (const x of list || []) for (const p of x.photos || []) {
+      const ph = { ...p, base: true };
+      out.add(photoURL(ph, 't')); out.add(photoURL(ph, 'f'));
+    }
   }
   return [...out];
 }

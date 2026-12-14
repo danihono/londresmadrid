@@ -86,7 +86,11 @@ export function confirmSheet(text, { ok = 'Apagar', danger = true, detail = '' }
 export function photoImg(p, size = 't', attrs = {}) {
   const img = h('img', { alt: attrs.alt || '', loading: attrs.eager ? 'eager' : 'lazy', decoding: 'async', class: attrs.class || '' });
   if (p.w && p.h) { img.width = p.w; img.height = p.h; }
-  if (p.base) img.src = store.photoURL(p, size);
+  if (p.base) {
+    const u = store.photoURL(p, size);
+    if (/^https?:/.test(u)) img.crossOrigin = 'anonymous'; // permite guardar a foto para usar offline
+    img.src = u;
+  }
   else {
     img.classList.add('loading');
     store.userPhotoURL(p.id, size).then((u) => {

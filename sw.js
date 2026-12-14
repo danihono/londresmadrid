@@ -1,6 +1,6 @@
 // Service worker: guarda o app para funcionar sem internet.
 // Ao publicar uma versão nova, mude VERSION (é assim que os celulares percebem a atualização).
-const VERSION = '2026-12-14.2';
+const VERSION = '2026-12-14.3';
 const SHELL = `shell-${VERSION}`;
 const DATA = 'data-v1';
 const IMG = 'img-v1';
@@ -92,5 +92,6 @@ self.addEventListener('fetch', (e) => {
     return;
   }
   if (url.hostname.endsWith('basemaps.cartocdn.com')) { e.respondWith(cacheFirst(req, TILES, { limit: 4000 })); return; }
+  if (url.hostname === 'upload.wikimedia.org') { e.respondWith(cacheFirst(req, IMG)); return; }
   // Firebase/Google e demais: direto para a rede
 });
