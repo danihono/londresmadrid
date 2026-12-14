@@ -1,5 +1,5 @@
 // Página de detalhe: lugar, comida e "mais lugares" (sub-lugar). Também os formulários de edição.
-import { h, CATS, CAT_IDS, CITIES, richText, priceBRL, gmapsLink, directionsLink, seasonText, inSeason, dateRange, fmtDay, fmtMD, toast, isFree } from '../util.js';
+import { h, CATS, CAT_IDS, CITIES, richText, priceBRL, gmapsLink, directionsLink, seasonText, inSeason, dateRange, fmtDay, fmtMD, toast, isFree, geocode } from '../util.js';
 import * as store from '../store.js';
 import { icon, gallery, notepad, openSheet, confirmSheet, field, input, textarea, select, photoImg, placeholder } from '../ui.js';
 import { openActivitySheet } from './roteiro.js';
@@ -238,12 +238,10 @@ export function editPlace(app, id, preset = {}) {
     if (!q) { geoMsg.textContent = 'Preencha o endereço primeiro'; return; }
     geoMsg.textContent = 'Procurando…';
     try {
-      const cc = f.city.value === 'london' ? 'gb' : 'es';
-      let r = await (await fetch(`https://nominatim.openstreetmap.org/search?format=json&limit=1&countrycodes=${cc}&q=${encodeURIComponent(f.address.value || q)}`)).json();
-      if (!r.length && f.address.value) r = await (await fetch(`https://nominatim.openstreetmap.org/search?format=json&limit=1&countrycodes=${cc}&q=${encodeURIComponent(q)}`)).json();
-      if (!r.length) { geoMsg.textContent = 'Não achei. Tente só a rua e o CEP.'; return; }
-      f.lat.value = (+r[0].lat).toFixed(6); f.lng.value = (+r[0].lon).toFixed(6);
-      geoMsg.textContent = '✓ ' + r[0].display_name.split(',').slice(0, 3).join(',');
+      const r = await geocode([f.address.value || q, q], f.city.value);
+      if (!r) { geoMsg.textContent = 'Não achei. Tente só a rua e o CEP.'; return; }
+      f.lat.value = r.lat.toFixed(6); f.lng.value = r.lng.toFixed(6);
+      geoMsg.textContent = '✓ ' + r.label;
     } catch (e) { geoMsg.textContent = 'Sem internet agora'; }
   } }, '📍 Pegar do endereço');
   const hereBtn = h('button', { type: 'button', class: 'btn small', onclick: () => {

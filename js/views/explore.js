@@ -3,6 +3,7 @@ import { h, CATS, CAT_IDS, CITIES, norm, daysUntil, dateRange, todayISO, isFree,
 import * as store from '../store.js';
 import { icon, photoImg, placeholder } from '../ui.js';
 import { editPlace, seasonStatus } from './place.js';
+import { stayStrip } from '../stay.js';
 
 const COVERS = {
   london: { pontos: 'ldn-tower-bridge', passeios: 'ldn-london-eye', natal: 'ldn-winter-wonderland', restaurantes: 'ldn-borough-market', onedirection: 'ldn-trafalgar' },
@@ -36,6 +37,7 @@ export function homeView(app) {
   const city = app.city, C = CITIES[city];
   const all = store.places({ city });
   const results = h('div', { class: 'search-results' });
+  const stay = stayStrip(app, city);
   const grid = h('div', { class: 'cat-grid' }, CAT_IDS.map((cat) => {
     const list = store.places({ city, cat });
     const cover = catCover(city, cat, list);
@@ -53,8 +55,8 @@ export function homeView(app) {
   function runSearch() {
     app.ui.homeQuery = q.value;
     const term = norm(q.value.trim());
-    if (term.length < 2) { results.replaceChildren(); grid.hidden = false; favBox.hidden = false; return; }
-    grid.hidden = true; favBox.hidden = true;
+    if (term.length < 2) { results.replaceChildren(); grid.hidden = false; favBox.hidden = false; if (stay) stay.hidden = false; return; }
+    grid.hidden = true; favBox.hidden = true; if (stay) stay.hidden = true;
     const hit = (...fields) => fields.some((x) => norm(x).includes(term));
     const ps = all.filter((p) => hit(p.name, p.address, p.info)).sort((a, b) => (norm(b.name).includes(term) - norm(a.name).includes(term)) || a.name.localeCompare(b.name));
     const fs = store.allFoods(city).filter((f) => hit(f.name, f.where, f.desc));
@@ -80,7 +82,7 @@ export function homeView(app) {
       countdown(city),
       done ? h('p', { class: 'hero-sub' }, `✓ ${done} de ${all.length} lugares visitados`) : null),
     h('div', { class: 'search-wrap' }, icon('search', 18), q),
-    results, grid, favBox,
+    stay, results, grid, favBox,
     h('div', { class: 'home-actions' },
       h('button', { class: 'btn ghost', onclick: () => editPlace(app, null, { city }) }, icon('plus', 18), ' Novo lugar')));
   if (q.value) setTimeout(runSearch);

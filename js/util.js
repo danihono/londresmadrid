@@ -147,6 +147,27 @@ export function directionsLink(p) {
   return 'https://www.google.com/maps/dir/?api=1&travelmode=transit&destination=' + encodeURIComponent(dest);
 }
 
+// ---------- endereço -> posição (Nominatim, chamado pelo próprio celular) ----------
+export async function geocode(queries, city) {
+  const cc = city === 'london' ? 'gb' : 'es';
+  for (const q of [...new Set(queries.filter(Boolean))]) {
+    const r = await (await fetch(`https://nominatim.openstreetmap.org/search?format=json&limit=1&countrycodes=${cc}&q=${encodeURIComponent(q)}`)).json();
+    if (r.length) return { lat: +(+r[0].lat).toFixed(6), lng: +(+r[0].lon).toFixed(6), label: r[0].display_name.split(',').slice(0, 3).join(',') };
+  }
+  return null;
+}
+// tentativas: endereço completo; rua + CEP; só o CEP (CEP do Reino Unido ou da Espanha)
+export function addressQueries(address, cityLabel) {
+  const a = String(address || '').trim();
+  const parts = a.split(',').map((x) => x.trim()).filter(Boolean);
+  const pc = (a.match(/\b[A-Z]{1,2}\d[A-Z\d]?\s*\d[A-Z]{2}\b/i) || a.match(/\b\d{5}\b/) || [])[0];
+  const out = [a];
+  if (cityLabel && !a.toLowerCase().includes(cityLabel.toLowerCase()) && !/london|madrid/i.test(a)) out.push(a + ', ' + (cityLabel === 'Londres' ? 'London' : cityLabel));
+  if (pc && parts.length > 1) out.push(parts[0] + ', ' + pc);
+  if (pc) out.push(pc);
+  return [...new Set(out)];
+}
+
 export function distKm(a, b) {
   const R = 6371, toR = (x) => x * Math.PI / 180;
   const dLat = toR(b.lat - a.lat), dLng = toR(b.lng - a.lng);

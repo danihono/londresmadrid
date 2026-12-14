@@ -8,6 +8,7 @@ import { placeView, foodView, subView } from './views/place.js';
 import { mapView } from './views/map.js';
 import { roteiroView } from './views/roteiro.js';
 import { settingsView } from './views/settings.js';
+import { importStays } from './stay.js';
 
 const app = {
   city: localStorage.getItem('city') || 'london',
@@ -43,9 +44,33 @@ const ROUTES = [
   [/^\/sub\/([\w-]+)$/, 'detail', (m) => subView(app, m[1])],
   [/^\/mapa$/, 'mapa', () => mapView(app, 'all')],
   [/^\/mapa\/(dia|lugar)\/([\w-]+)$/, 'mapa', (m) => mapView(app, m[1], m[2])],
+  [/^\/mapa\/casa$/, 'mapa', () => mapView(app, 'casa')],
+  [/^\/hospedagem\/importar\/([\w-]+)$/, 'ajustes', (m) => importView(m[1])],
   [/^\/roteiro(?:\/(\d{4}-\d{2}-\d{2}))?$/, 'roteiro', (m) => roteiroView(app, m[1])],
   [/^\/ajustes$/, 'ajustes', () => settingsView(app)],
 ];
+
+// link com a hospedagem depois do # (não vai para o servidor): salva e tira da barra/histórico
+let importing = false;
+function importView(b64) {
+  const el = h('div', { class: 'empty-page' }, h('p', null, '🏠 Adicionando a hospedagem…'));
+  el.update = () => {}; // salvar dispara re-desenho: não importar de novo
+  if (importing) return el;
+  importing = true;
+  importStays(b64).finally(() => { importing = false; }).then(({ saved, missing }) => {
+    stack.length = 0;
+    location.replace('#/mapa/casa');
+    if (!saved.length) toast('O link não tinha hospedagem.');
+    else if (missing.length) toast('🏠 Hospedagem adicionada. Não achei no mapa: ' + missing.map((c) => CITIES[c].label).join(', ') + ' (veja em Ajustes).');
+    else toast('🏠 Hospedagem adicionada: ' + saved.map((c) => CITIES[c].label).join(' e '));
+  }).catch((e) => {
+    console.error(e);
+    stack.length = 0;
+    location.replace('#/ajustes');
+    toast('Não consegui ler esse link.');
+  });
+  return el;
+}
 
 let current = null, currentPath = null, pendingRender = false;
 const stack = [location.hash || '#/explorar'];

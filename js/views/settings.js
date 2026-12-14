@@ -4,15 +4,17 @@ import * as store from '../store.js';
 import * as sync from '../sync.js';
 import { icon, field, input, confirmSheet } from '../ui.js';
 import { tripSheet } from './roteiro.js';
+import { stayOf, editStay } from '../stay.js';
+import { CITIES } from '../util.js';
 
-export const APP_VERSION = '1.3.0';
+export const APP_VERSION = '1.4.0';
 
 function card(title, ...kids) {
   return h('section', { class: 'set-card' }, h('h2', null, title), ...kids);
 }
 
 export function settingsView(app) {
-  const cards = [syncCard(app), tripCard(app), ratesCard(), themeCard(app), offlineCard(), backupCard(), installCard(app), aboutCard(app)];
+  const cards = [syncCard(app), tripCard(app), stayCard(app), ratesCard(), themeCard(app), offlineCard(), backupCard(), installCard(app), aboutCard(app)];
   const root = h('div', { class: 'settings' }, h('div', { class: 'page-head' }, h('h1', null, '⚙️ Ajustes')), cards);
   root.cleanup = () => cards.forEach((c) => c && c.cleanup && c.cleanup());
   return root;
@@ -117,6 +119,17 @@ function tripCard(app) {
   const line = (flag, label, r) => h('div', { class: 'kv' }, h('span', null, flag + ' ' + label), h('strong', null, r.from ? `${fmtDay(r.from)} → ${fmtDay(r.to)}` : 'sem data'));
   return card('📅 Datas da viagem', line('🇪🇸', 'Madrid', t.madrid), line('🇬🇧', 'Londres', t.london),
     h('button', { class: 'btn small', onclick: () => tripSheet(app) }, 'Alterar datas'));
+}
+
+function stayCard(app) {
+  const rows = Object.entries(CITIES).map(([k, c]) => {
+    const st = stayOf(k);
+    return h('div', { class: 'set-row' },
+      h('span', null, c.flag + ' ', h('strong', null, c.label), h('br'),
+        h('span', { class: 'muted small' }, st ? [st.address, st.floor].filter(Boolean).join(' · ') + (st.lat == null ? ' · sem posição no mapa' : '') : 'Não cadastrada')),
+      h('button', { class: 'btn small', onclick: () => editStay(app, k) }, st ? 'Editar' : 'Adicionar'));
+  });
+  return card('🏠 Hospedagem', h('p', { class: 'small muted' }, 'Fica só no app de vocês (e vai pelo código da viagem). Não aparece no site público.'), ...rows);
 }
 
 function ratesCard() {

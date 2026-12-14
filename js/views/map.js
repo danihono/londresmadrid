@@ -4,6 +4,7 @@ import * as store from '../store.js';
 import { icon, photoImg, placeholder } from '../ui.js';
 import { tripDays, openActivitySheet } from './roteiro.js';
 import { CARTO_KEY } from '../map-config.js';
+import { stayOf, stayFacts, stayDirections, stayMaps, editStay } from '../stay.js';
 
 let L = null, map = null, mapEl = null, layer = null, meMarker = null, meCircle = null, watchId = null, lastCity = null, lastMode = null;
 const S = { cats: new Set(CAT_IDS) };
@@ -61,11 +62,15 @@ export function mapView(app, mode, arg) {
     mapEl,
     h('div', { class: 'map-top' }, h('div', { class: 'map-top-row' }, daySel), chips),
     h('div', { class: 'map-btns' },
-      h('button', { class: 'map-btn', 'aria-label': 'Aproximar', title: 'Aproximar', onclick: () => map && map.zoomIn() }, icon('plus')),
-      h('button', { class: 'map-btn', 'aria-label': 'Afastar', title: 'Afastar', onclick: () => map && map.zoomOut() }, h('span', { class: 'minus' }, '−')),
+      h('button', { class: 'map-btn zoom-btn', 'aria-label': 'Aproximar', title: 'Aproximar', onclick: () => map && map.zoomIn() }, icon('plus')),
+      h('button', { class: 'map-btn zoom-btn', 'aria-label': 'Afastar', title: 'Afastar', onclick: () => map && map.zoomOut() }, h('span', { class: 'minus' }, '−')),
+      h('button', { class: 'map-btn home-btn', 'aria-label': 'Hospedagem', title: 'Hospedagem', onclick: () => goHome() }, '🏠'),
       h('button', { class: 'map-btn', 'aria-label': 'Onde estou', title: 'Onde estou', onclick: () => locate(true) }, icon('locate')),
-      h('button', { class: 'map-btn', 'aria-label': 'Ver tudo', title: 'Ver tudo', onclick: () => fit() }, icon('layers'))),
+      h('button', { class: 'map-btn fit-btn', 'aria-label': 'Ver tudo', title: 'Ver tudo', onclick: () => fit() }, icon('layers'))),
     dayList, card);
+
+  // os botões ficam logo acima do cartão (a altura do cartão muda conforme o conteúdo)
+  if (window.ResizeObserver) new ResizeObserver(() => { if (!card.hidden) root.style.setProperty('--cardh', card.offsetHeight + 'px'); }).observe(card);
 
   let markers = new Map();
   function selectPlace(p, pan = true) {
@@ -87,10 +92,43 @@ export function mapView(app, mode, arg) {
     if (pan && p.lat) map.panTo([p.lat, p.lng], { animate: true });
   }
 
+  // hospedagem: pin próprio, sempre visível (não depende dos filtros)
+  function selectHome(st) {
+    card.hidden = false;
+    card.replaceChildren(
+      h('button', { class: 'icon-btn mc-close', 'aria-label': 'Fechar', onclick: () => { card.hidden = true; } }, icon('close', 18)),
+      h('div', { class: 'mc-main' },
+        h('div', { class: 'mc-img mc-home', 'aria-hidden': 'true' }, '🏠'),
+        h('div', { class: 'mc-body' },
+          h('span', { class: 'mc-cat' }, '🏠 Nossa hospedagem'),
+          h('strong', null, st.name || 'Hospedagem'),
+          h('span', { class: 'muted small clamp2' }, st.address))),
+      stayFacts(st),
+      h('div', { class: 'mc-actions' },
+        h('a', { class: 'btn small primary', href: stayDirections(st), target: '_blank', rel: 'noopener' }, '🚇 Como chegar'),
+        h('a', { class: 'btn small ghost', href: stayMaps(st), target: '_blank', rel: 'noopener' }, 'Maps'),
+        h('button', { class: 'btn small ghost', onclick: () => editStay(app, city) }, 'Editar')));
+  }
+  function goHome() {
+    const st = stayOf(city);
+    if (!st) { editStay(app, city); return; }
+    if (st.lat == null) { toast('Falta a posição no mapa: toque em "Pegar do endereço".'); editStay(app, city); return; }
+    map.setView([st.lat, st.lng], Math.max(map.getZoom(), 16));
+    selectHome(st);
+  }
+  function drawHome() {
+    const st = stayOf(city);
+    if (!st || st.lat == null) return;
+    const m = L.marker([st.lat, st.lng], { icon: pinIcon('home', '🏠', 'home'), zIndexOffset: 3000, title: st.name || 'Hospedagem' }).addTo(layer);
+    m.on('click', () => selectHome(st));
+    markers.set('__home', m);
+  }
+
   function draw() {
     if (!map) return;
     layer.clearLayers();
     markers = new Map();
+    drawHome();
     if (mode === 'dia') {
       const items = store.itemsOn(arg).filter((i) => i.type !== 'move' && i.placeId);
       const pts = [];
@@ -171,8 +209,12 @@ export function mapView(app, mode, arg) {
         const p = store.place(arg);
         if (p?.lat != null) { map.setView([p.lat, p.lng], 16); selectPlace(p, false); }
         else fit();
+      } else if (mode === 'casa') {
+        const st = stayOf(city);
+        if (st?.lat != null) { map.setView([st.lat, st.lng], 16); selectHome(st); }
+        else fit();
       } else if (mode === 'dia' || lastCity !== city || lastMode !== 'all') fit();
-      lastCity = city; lastMode = mode === 'lugar' ? 'lugar' : mode;
+      lastCity = city; lastMode = mode;
       if (watchId != null) locate(false);
     });
   }).catch(() => {
