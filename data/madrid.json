@@ -17,7 +17,17 @@
    ],
    "lat": 40.41694,
    "lng": -3.70361,
-   "photos": []
+   "photos": [
+    {
+     "src": "wm/MADRID_100206_UDCI_023.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/MADRID_100206_UDCI_023.jpg/330px-MADRID_100206_UDCI_023.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/MADRID_100206_UDCI_023.jpg/960px-MADRID_100206_UDCI_023.jpg",
+     "w": 960,
+     "h": 638,
+     "credit": "Alfredo Urdaci / PromoMadrid · CC BY-SA 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:MADRID_100206_UDCI_023.jpg"
+    }
+   ]
   },
   {
    "id": "mad-plaza-mayor",
@@ -34,7 +44,17 @@
    ],
    "lat": 40.415456,
    "lng": -3.707381,
-   "photos": []
+   "photos": [
+    {
+     "src": "wm/Plaza_Mayor_de_Madrid_06.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Plaza_Mayor_de_Madrid_06.jpg/330px-Plaza_Mayor_de_Madrid_06.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Plaza_Mayor_de_Madrid_06.jpg/960px-Plaza_Mayor_de_Madrid_06.jpg",
+     "w": 960,
+     "h": 643,
+     "credit": "Sebastian Dubiel · CC BY-SA 3.0 de",
+     "url": "https://commons.wikimedia.org/wiki/File:Plaza_Mayor_de_Madrid_06.jpg"
+    }
+   ]
   },
   {
    "id": "mad-palacio-real",
@@ -47,7 +67,17 @@
    "info": "O maior palácio real da Europa Ocidental (3.418 salas), residência oficial (mas não moradia) do rei da Espanha.\n• Dica de ouro: cidadãos ibero-americanos (Brasil incluso) entram grátis de segunda a quinta nas duas últimas horas (16h–18h no inverno). Leve o passaporte e chegue cedo na fila.\n• Pode fechar sem aviso por atos oficiais — confirme no site do Patrimonio Nacional.\n• Ao lado: Catedral de la Almudena, Jardines de Sabatini e Plaza de Oriente.",
    "lat": 40.417955,
    "lng": -3.714312,
-   "photos": []
+   "photos": [
+    {
+     "src": "wm/Palacio_Real_de_Madrid_Julio_2016_(cropped).jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Palacio_Real_de_Madrid_Julio_2016_%28cropped%29.jpg/330px-Palacio_Real_de_Madrid_Julio_2016_%28cropped%29.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Palacio_Real_de_Madrid_Julio_2016_%28cropped%29.jpg/960px-Palacio_Real_de_Madrid_Julio_2016_%28cropped%29.jpg",
+     "w": 960,
+     "h": 726,
+     "credit": "Tim Adams · CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Palacio_Real_de_Madrid_Julio_2016_(cropped).jpg"
+    }
+   ]
   },
   {
    "id": "mad-debod",
@@ -63,7 +93,17 @@
    ],
    "lat": 40.424053,
    "lng": -3.717778,
-   "photos": []
+   "photos": [
+    {
+     "src": "wm/Templo_de_Debod_in_Madrid.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Templo_de_Debod_in_Madrid.jpg/330px-Templo_de_Debod_in_Madrid.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Templo_de_Debod_in_Madrid.jpg/960px-Templo_de_Debod_in_Madrid.jpg",
+     "w": 960,
+     "h": 627,
+     "credit": "https://www.flickr.com/photos/jiuguangw · CC BY-SA 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Templo_de_Debod_in_Madrid.jpg"
+    }
+   ]
   },
   {
    "id": "mad-gran-via",
@@ -80,7 +120,17 @@
    ],
    "lat": 40.42,
    "lng": -3.70361,
-   "photos": []
+   "photos": [
+    {
+     "src": "wm/MADRID_100206_UDCI_019.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/MADRID_100206_UDCI_019.jpg/330px-MADRID_100206_UDCI_019.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/MADRID_100206_UDCI_019.jpg/960px-MADRID_100206_UDCI_019.jpg",
+     "w": 960,
+     "h": 861,
+     "credit": "Alfredo Urdaci / PromoMadrid · CC BY-SA 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:MADRID_100206_UDCI_019.jpg"
+    }
+   ]
   },
   {
    "id": "mad-retiro",
@@ -96,7 +146,17 @@
    ],
    "lat": 40.415,
    "lng": -3.683889,
-   "photos": []
+   "photos": [
+    {
+     "src": "wm/Palacio_de_Cristal.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Palacio_de_Cristal.jpg/330px-Palacio_de_Cristal.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Palacio_de_Cristal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "w": 800,
+     "h": 533,
+     "credit": "PepeZoom · CC BY-SA 3.0 es",
+     "url": "https://commons.wikimedia.org/wiki/File:Palacio_de_Cristal.jpg"
+    }
+   ]
   },
   {
    "id": "mad-prado",
@@ -109,7 +169,17 @@
    "info": "Um dos maiores museus de arte do mundo: Velázquez (As Meninas), Goya, El Greco, Bosch (O Jardim das Delícias).\n• Entrada grátis nas duas últimas horas (fila começa antes — chegue ~30 min antes).\n• Escolha 5–6 obras principais; o museu é enorme.",
    "lat": 40.413889,
    "lng": -3.692222,
-   "photos": []
+   "photos": [
+    {
+     "src": "wm/Museo_del_Prado_2016_(25185969599).jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Museo_del_Prado_2016_%2825185969599%29.jpg/330px-Museo_del_Prado_2016_%2825185969599%29.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Museo_del_Prado_2016_%2825185969599%29.jpg/960px-Museo_del_Prado_2016_%2825185969599%29.jpg",
+     "w": 960,
+     "h": 717,
+     "credit": "Emilio J. Rodríguez Posada · CC BY-SA 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Museo_del_Prado_2016_(25185969599).jpg"
+    }
+   ]
   },
   {
    "id": "mad-reina-sofia",
@@ -122,7 +192,26 @@
    "info": "Museu de arte moderna onde fica o \"Guernica\" de Picasso, além de Dalí e Miró.\n• Fecha às terças-feiras!\n• Ao lado da estação Atocha (e do El Brillante, do bocadillo de calamares).",
    "lat": 40.408571,
    "lng": -3.693996,
-   "photos": []
+   "photos": [
+    {
+     "src": "wm/Entrada_al_Museo_Nacional_Reina_Sofía_entre_el_Edificio_Nouvel_y_el_Edificio_Sabatini,.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Entrada_al_Museo_Nacional_Reina_Sof%C3%ADa_entre_el_Edificio_Nouvel_y_el_Edificio_Sabatini%2C.jpg/330px-Entrada_al_Museo_Nacional_Reina_Sof%C3%ADa_entre_el_Edificio_Nouvel_y_el_Edificio_Sabatini%2C.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Entrada_al_Museo_Nacional_Reina_Sof%C3%ADa_entre_el_Edificio_Nouvel_y_el_Edificio_Sabatini%2C.jpg/960px-Entrada_al_Museo_Nacional_Reina_Sof%C3%ADa_entre_el_Edificio_Nouvel_y_el_Edificio_Sabatini%2C.jpg",
+     "w": 960,
+     "h": 723,
+     "credit": "Moniquiña · CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Entrada_al_Museo_Nacional_Reina_Sof%C3%ADa_entre_el_Edificio_Nouvel_y_el_Edificio_Sabatini,.jpg"
+    },
+    {
+     "src": "wm/Edificio_Sabatini._Museo_Nacional_Centro_de_Arte_Reina_Sofía.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Edificio_Sabatini._Museo_Nacional_Centro_de_Arte_Reina_Sof%C3%ADa.jpg/330px-Edificio_Sabatini._Museo_Nacional_Centro_de_Arte_Reina_Sof%C3%ADa.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Edificio_Sabatini._Museo_Nacional_Centro_de_Arte_Reina_Sof%C3%ADa.jpg/960px-Edificio_Sabatini._Museo_Nacional_Centro_de_Arte_Reina_Sof%C3%ADa.jpg",
+     "w": 960,
+     "h": 690,
+     "credit": "Museoreinasofia · CC BY-SA 3.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Edificio_Sabatini._Museo_Nacional_Centro_de_Arte_Reina_Sof%C3%ADa.jpg"
+    }
+   ]
   },
   {
    "id": "mad-cibeles",
@@ -139,7 +228,17 @@
    ],
    "lat": 40.41917,
    "lng": -3.69306,
-   "photos": []
+   "photos": [
+    {
+     "src": "wm/Cibeles_desde_el_Ayuntamiento_(Madrid)_(14203354114).jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Cibeles_desde_el_Ayuntamiento_%28Madrid%29_%2814203354114%29.jpg/330px-Cibeles_desde_el_Ayuntamiento_%28Madrid%29_%2814203354114%29.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Cibeles_desde_el_Ayuntamiento_%28Madrid%29_%2814203354114%29.jpg/960px-Cibeles_desde_el_Ayuntamiento_%28Madrid%29_%2814203354114%29.jpg",
+     "w": 960,
+     "h": 635,
+     "credit": "Miguel  Diaz from Boadilla del Monte, España-Spain · CC BY-SA 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Cibeles_desde_el_Ayuntamiento_(Madrid)_(14203354114).jpg"
+    }
+   ]
   },
   {
    "id": "mad-puerta-alcala",
@@ -155,7 +254,17 @@
    ],
    "lat": 40.420024,
    "lng": -3.688727,
-   "photos": []
+   "photos": [
+    {
+     "src": "wm/2026._La_Puerta_de_Alcalá_(Madrid)._España._Spain.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/2026._La_Puerta_de_Alcal%C3%A1_%28Madrid%29._Espa%C3%B1a._Spain.jpg/330px-2026._La_Puerta_de_Alcal%C3%A1_%28Madrid%29._Espa%C3%B1a._Spain.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/2026._La_Puerta_de_Alcal%C3%A1_%28Madrid%29._Espa%C3%B1a._Spain.jpg/960px-2026._La_Puerta_de_Alcal%C3%A1_%28Madrid%29._Espa%C3%B1a._Spain.jpg",
+     "w": 960,
+     "h": 758,
+     "credit": "CARLOS TEIXIDOR CADENAS · CC BY 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:2026._La_Puerta_de_Alcal%C3%A1_(Madrid)._Espa%C3%B1a._Spain.jpg"
+    }
+   ]
   },
   {
    "id": "mad-rastro",
@@ -169,9 +278,37 @@
    "tags": [
     "gratis"
    ],
-   "lat": null,
-   "lng": null,
-   "photos": []
+   "lat": 40.4087,
+   "lng": -3.7075,
+   "photos": [
+    {
+     "src": "wm/Rastro_-_Ribera_de_Curtidores_-_Madrid_01.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Rastro_-_Ribera_de_Curtidores_-_Madrid_01.jpg/330px-Rastro_-_Ribera_de_Curtidores_-_Madrid_01.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Rastro_-_Ribera_de_Curtidores_-_Madrid_01.jpg/960px-Rastro_-_Ribera_de_Curtidores_-_Madrid_01.jpg",
+     "w": 960,
+     "h": 640,
+     "credit": "Javier Perez Montes · CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Rastro_-_Ribera_de_Curtidores_-_Madrid_01.jpg"
+    },
+    {
+     "src": "wm/Rastro_-_Ribera_de_Curtidores_-_Madrid_02.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Rastro_-_Ribera_de_Curtidores_-_Madrid_02.jpg/330px-Rastro_-_Ribera_de_Curtidores_-_Madrid_02.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Rastro_-_Ribera_de_Curtidores_-_Madrid_02.jpg/960px-Rastro_-_Ribera_de_Curtidores_-_Madrid_02.jpg",
+     "w": 960,
+     "h": 640,
+     "credit": "Javier Perez Montes · CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Rastro_-_Ribera_de_Curtidores_-_Madrid_02.jpg"
+    },
+    {
+     "src": "wm/Rastro_-_Ribera_de_Curtidores_-_Madrid_04.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Rastro_-_Ribera_de_Curtidores_-_Madrid_04.jpg/330px-Rastro_-_Ribera_de_Curtidores_-_Madrid_04.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Rastro_-_Ribera_de_Curtidores_-_Madrid_04.jpg/960px-Rastro_-_Ribera_de_Curtidores_-_Madrid_04.jpg",
+     "w": 960,
+     "h": 540,
+     "credit": "Javier Perez Montes · CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Rastro_-_Ribera_de_Curtidores_-_Madrid_04.jpg"
+    }
+   ]
   },
   {
    "id": "mad-letras",
@@ -185,9 +322,19 @@
    "tags": [
     "gratis"
    ],
-   "lat": null,
-   "lng": null,
-   "photos": []
+   "lat": 40.412914,
+   "lng": -3.694723,
+   "photos": [
+    {
+     "src": "wm/Madrid_20.JPG",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Madrid_20.JPG/330px-Madrid_20.JPG",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Madrid_20.JPG/960px-Madrid_20.JPG",
+     "w": 960,
+     "h": 640,
+     "credit": "Wikimedia Commons · CC BY 2.5",
+     "url": "https://commons.wikimedia.org/wiki/File:Madrid_20.JPG"
+    }
+   ]
   },
   {
    "id": "mad-malasana",
@@ -203,7 +350,17 @@
    ],
    "lat": 40.425278,
    "lng": -3.708333,
-   "photos": []
+   "photos": [
+    {
+     "src": "wm/Monumento_a_Daoiz_y_Velarde_en_la_Plaza_del_2_de_Mayo_de_Madrid.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Monumento_a_Daoiz_y_Velarde_en_la_Plaza_del_2_de_Mayo_de_Madrid.jpg/330px-Monumento_a_Daoiz_y_Velarde_en_la_Plaza_del_2_de_Mayo_de_Madrid.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Monumento_a_Daoiz_y_Velarde_en_la_Plaza_del_2_de_Mayo_de_Madrid.jpg/960px-Monumento_a_Daoiz_y_Velarde_en_la_Plaza_del_2_de_Mayo_de_Madrid.jpg",
+     "w": 960,
+     "h": 718,
+     "credit": "Matiaest · Public domain",
+     "url": "https://commons.wikimedia.org/wiki/File:Monumento_a_Daoiz_y_Velarde_en_la_Plaza_del_2_de_Mayo_de_Madrid.jpg"
+    }
+   ]
   },
   {
    "id": "mad-plaza-espana",
@@ -219,7 +376,17 @@
    ],
    "lat": 40.423392,
    "lng": -3.712233,
-   "photos": []
+   "photos": [
+    {
+     "src": "wm/Plaza_de_España_de_Madrid_-_02.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Plaza_de_Espa%C3%B1a_de_Madrid_-_02.jpg/330px-Plaza_de_Espa%C3%B1a_de_Madrid_-_02.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Plaza_de_Espa%C3%B1a_de_Madrid_-_02.jpg/960px-Plaza_de_Espa%C3%B1a_de_Madrid_-_02.jpg",
+     "w": 960,
+     "h": 640,
+     "credit": "Carlos Delgado · CC BY-SA 3.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Plaza_de_Espa%C3%B1a_de_Madrid_-_02.jpg"
+    }
+   ]
   },
   {
    "id": "mad-madrid-rio",
@@ -235,7 +402,17 @@
    ],
    "lat": 40.418,
    "lng": -3.721,
-   "photos": []
+   "photos": [
+    {
+     "src": "wm/Madrid_in_May_2017_64_edited.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Madrid_in_May_2017_64_edited.jpg/330px-Madrid_in_May_2017_64_edited.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Madrid_in_May_2017_64_edited.jpg/960px-Madrid_in_May_2017_64_edited.jpg",
+     "w": 960,
+     "h": 641,
+     "credit": "Nicolas Vigier · CC0",
+     "url": "https://commons.wikimedia.org/wiki/File:Madrid_in_May_2017_64_edited.jpg"
+    }
+   ]
   },
   {
    "id": "mad-bernabeu",
@@ -251,7 +428,35 @@
    ],
    "lat": 40.45306,
    "lng": -3.68835,
-   "photos": []
+   "photos": [
+    {
+     "src": "wm/Exterior_Estadio_Santiago_Bernabéu.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Exterior_Estadio_Santiago_Bernab%C3%A9u.jpg/330px-Exterior_Estadio_Santiago_Bernab%C3%A9u.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Exterior_Estadio_Santiago_Bernab%C3%A9u.jpg/960px-Exterior_Estadio_Santiago_Bernab%C3%A9u.jpg",
+     "w": 960,
+     "h": 466,
+     "credit": "Sofíaa1999 · CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Exterior_Estadio_Santiago_Bernab%C3%A9u.jpg"
+    },
+    {
+     "src": "wm/Estadio_Santiago_Bernabéu_Fachada.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Estadio_Santiago_Bernab%C3%A9u_Fachada.jpg/330px-Estadio_Santiago_Bernab%C3%A9u_Fachada.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Estadio_Santiago_Bernab%C3%A9u_Fachada.jpg/960px-Estadio_Santiago_Bernab%C3%A9u_Fachada.jpg",
+     "w": 960,
+     "h": 720,
+     "credit": "Tativert · CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Estadio_Santiago_Bernab%C3%A9u_Fachada.jpg"
+    },
+    {
+     "src": "wm/Estadio_Santiago_Bernabéu_(Lateral_Este).jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Estadio_Santiago_Bernab%C3%A9u_%28Lateral_Este%29.jpg/330px-Estadio_Santiago_Bernab%C3%A9u_%28Lateral_Este%29.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Estadio_Santiago_Bernab%C3%A9u_%28Lateral_Este%29.jpg/960px-Estadio_Santiago_Bernab%C3%A9u_%28Lateral_Este%29.jpg",
+     "w": 960,
+     "h": 720,
+     "credit": "Roberto · CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Estadio_Santiago_Bernab%C3%A9u_(Lateral_Este).jpg"
+    }
+   ]
   },
   {
    "id": "mad-circulo",
@@ -264,7 +469,17 @@
    "info": "Terraço no alto do Círculo de Bellas Artes, com a melhor vista do Edificio Metrópolis e da Gran Vía.\n• Ótimo no pôr do sol. Tem bar/restaurante (Tartán Roof).",
    "lat": 40.418307,
    "lng": -3.696575,
-   "photos": []
+   "photos": [
+    {
+     "src": "wm/Círculo_de_Bellas_Artes_(Madrid)_06.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/C%C3%ADrculo_de_Bellas_Artes_%28Madrid%29_06.jpg/330px-C%C3%ADrculo_de_Bellas_Artes_%28Madrid%29_06.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/C%C3%ADrculo_de_Bellas_Artes_%28Madrid%29_06.jpg/960px-C%C3%ADrculo_de_Bellas_Artes_%28Madrid%29_06.jpg",
+     "w": 960,
+     "h": 1288,
+     "credit": "Luis García (Zaqarbal) · CC BY-SA 3.0",
+     "url": "https://commons.wikimedia.org/wiki/File:C%C3%ADrculo_de_Bellas_Artes_(Madrid)_06.jpg"
+    }
+   ]
   },
   {
    "id": "mad-teleferico",
@@ -275,9 +490,19 @@
    "hours": "No inverno costuma abrir só fins de semana e feriados, ~12h–pôr do sol (confirmar)",
    "price": "~€6,50 ida · ~€9 ida e volta",
    "info": "Teleférico de 2,5 km do Parque del Oeste até a Casa de Campo, com vista do Palácio Real e da Almudena.\n• Sai perto do Templo de Debod.",
-   "lat": null,
-   "lng": null,
-   "photos": []
+   "lat": 40.432165,
+   "lng": -3.724853,
+   "photos": [
+    {
+     "src": "wm/Teleferico-madrid-020910.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Teleferico-madrid-020910.jpg/330px-Teleferico-madrid-020910.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/3/38/Teleferico-madrid-020910.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "w": 800,
+     "h": 789,
+     "credit": "FDV · CC BY-SA 3.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Teleferico-madrid-020910.jpg"
+    }
+   ]
   },
   {
    "id": "mad-xmas-plaza-mayor",
@@ -299,7 +524,17 @@
    },
    "lat": 40.4154,
    "lng": -3.7074,
-   "photos": []
+   "photos": [
+    {
+     "src": "wm/Madrid_-_Plaza_Mayor_-_121212_140648.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Madrid_-_Plaza_Mayor_-_121212_140648.jpg/330px-Madrid_-_Plaza_Mayor_-_121212_140648.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Madrid_-_Plaza_Mayor_-_121212_140648.jpg/960px-Madrid_-_Plaza_Mayor_-_121212_140648.jpg",
+     "w": 960,
+     "h": 640,
+     "credit": "Barcex · CC BY-SA 3.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Madrid_-_Plaza_Mayor_-_121212_140648.jpg"
+    }
+   ]
   },
   {
    "id": "mad-luces",
@@ -321,7 +556,35 @@
    },
    "lat": 40.4169,
    "lng": -3.7035,
-   "photos": []
+   "photos": [
+    {
+     "src": "wm/Luces_Navidad_2008_(Madrid).jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Luces_Navidad_2008_%28Madrid%29.jpg/330px-Luces_Navidad_2008_%28Madrid%29.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Luces_Navidad_2008_%28Madrid%29.jpg/960px-Luces_Navidad_2008_%28Madrid%29.jpg",
+     "w": 960,
+     "h": 638,
+     "credit": "Alonso Javier Torres · CC BY 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Luces_Navidad_2008_(Madrid).jpg"
+    },
+    {
+     "src": "wm/Luces_de_Navidad_en_mi_\"_Ciudad\".jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Luces_de_Navidad_en_mi_%22_Ciudad%22.jpg/330px-Luces_de_Navidad_en_mi_%22_Ciudad%22.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Luces_de_Navidad_en_mi_%22_Ciudad%22.jpg/960px-Luces_de_Navidad_en_mi_%22_Ciudad%22.jpg",
+     "w": 960,
+     "h": 1280,
+     "credit": "jacinta lluch valero from madrid * barcelona...., (España-Spain) · CC BY-SA 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Luces_de_Navidad_en_mi_%22_Ciudad%22.jpg"
+    },
+    {
+     "src": "wm/Luces_de_navidad_en_la_Puerta_del_Sol.JPG",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Luces_de_navidad_en_la_Puerta_del_Sol.JPG/330px-Luces_de_navidad_en_la_Puerta_del_Sol.JPG",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Luces_de_navidad_en_la_Puerta_del_Sol.JPG/960px-Luces_de_navidad_en_la_Puerta_del_Sol.JPG",
+     "w": 960,
+     "h": 720,
+     "credit": "Asqueladd · CC BY-SA 3.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Luces_de_navidad_en_la_Puerta_del_Sol.JPG"
+    }
+   ]
   },
   {
    "id": "mad-naviluz",
@@ -342,7 +605,17 @@
    },
    "lat": 40.4249,
    "lng": -3.6907,
-   "photos": []
+   "photos": [
+    {
+     "src": "wm/Luces_de_Navidad_en_mi_\"_Ciudad\".jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Luces_de_Navidad_en_mi_%22_Ciudad%22.jpg/330px-Luces_de_Navidad_en_mi_%22_Ciudad%22.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Luces_de_Navidad_en_mi_%22_Ciudad%22.jpg/960px-Luces_de_Navidad_en_mi_%22_Ciudad%22.jpg",
+     "w": 960,
+     "h": 1280,
+     "credit": "jacinta lluch valero from madrid * barcelona...., (España-Spain) · CC BY-SA 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Luces_de_Navidad_en_mi_%22_Ciudad%22.jpg"
+    }
+   ]
   },
   {
    "id": "mad-cortylandia",
@@ -362,9 +635,37 @@
     "to": "01-05",
     "label": "~fim de nov – 5/jan (estimado)"
    },
-   "lat": null,
-   "lng": null,
-   "photos": []
+   "lat": 40.4188,
+   "lng": -3.7055,
+   "photos": [
+    {
+     "src": "wm/Cortylandia,_Coser_y_Cantar,_espectáculo_infantil_de_las_Navidades_de_2016,_en_Madrid,_España.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Cortylandia%2C_Coser_y_Cantar%2C_espect%C3%A1culo_infantil_de_las_Navidades_de_2016%2C_en_Madrid%2C_Espa%C3%B1a.jpg/330px-Cortylandia%2C_Coser_y_Cantar%2C_espect%C3%A1culo_infantil_de_las_Navidades_de_2016%2C_en_Madrid%2C_Espa%C3%B1a.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Cortylandia%2C_Coser_y_Cantar%2C_espect%C3%A1culo_infantil_de_las_Navidades_de_2016%2C_en_Madrid%2C_Espa%C3%B1a.jpg/960px-Cortylandia%2C_Coser_y_Cantar%2C_espect%C3%A1culo_infantil_de_las_Navidades_de_2016%2C_en_Madrid%2C_Espa%C3%B1a.jpg",
+     "w": 960,
+     "h": 720,
+     "credit": "CARLOS TEIXIDOR CADENAS · CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Cortylandia,_Coser_y_Cantar,_espect%C3%A1culo_infantil_de_las_Navidades_de_2016,_en_Madrid,_Espa%C3%B1a.jpg"
+    },
+    {
+     "src": "wm/Cortylandia-2010-2011-sol.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Cortylandia-2010-2011-sol.jpg/330px-Cortylandia-2010-2011-sol.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Cortylandia-2010-2011-sol.jpg/960px-Cortylandia-2010-2011-sol.jpg",
+     "w": 960,
+     "h": 720,
+     "credit": "FDV · CC BY 3.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Cortylandia-2010-2011-sol.jpg"
+    },
+    {
+     "src": "wm/Cortylandia_2008_Sol_Madrid_1.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Cortylandia_2008_Sol_Madrid_1.jpg/330px-Cortylandia_2008_Sol_Madrid_1.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Cortylandia_2008_Sol_Madrid_1.jpg/960px-Cortylandia_2008_Sol_Madrid_1.jpg",
+     "w": 960,
+     "h": 720,
+     "credit": "FDV · CC BY 3.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Cortylandia_2008_Sol_Madrid_1.jpg"
+    }
+   ]
   },
   {
    "id": "mad-naturaleza-encendida",
@@ -386,7 +687,17 @@
    },
    "lat": 40.41087,
    "lng": -3.691398,
-   "photos": []
+   "photos": [
+    {
+     "src": "wm/Jardin-Botanico-Madrid-Linneo.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Jardin-Botanico-Madrid-Linneo.jpg/330px-Jardin-Botanico-Madrid-Linneo.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Jardin-Botanico-Madrid-Linneo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "w": 800,
+     "h": 626,
+     "credit": "FDV · CC BY-SA 3.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Jardin-Botanico-Madrid-Linneo.jpg"
+    }
+   ]
   },
   {
    "id": "mad-san-gines",
@@ -399,7 +710,17 @@
    "info": "A churrería mais famosa de Madrid, desde 1894.\n• Churros (finos) ou porras (grossos) para molhar num chocolate quente grosso.\n• Fila anda rápido; pague no caixa e entregue o tíquete no balcão.",
    "lat": 40.416775,
    "lng": -3.706842,
-   "photos": []
+   "photos": [
+    {
+     "src": "wm/Chocolatería_\"San_Gines\"-Madrid-2009.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Chocolater%C3%ADa_%22San_Gines%22-Madrid-2009.jpg/330px-Chocolater%C3%ADa_%22San_Gines%22-Madrid-2009.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Chocolater%C3%ADa_%22San_Gines%22-Madrid-2009.jpg/960px-Chocolater%C3%ADa_%22San_Gines%22-Madrid-2009.jpg",
+     "w": 960,
+     "h": 1440,
+     "credit": "Tamorlan · CC BY 3.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Chocolater%C3%ADa_%22San_Gines%22-Madrid-2009.jpg"
+    }
+   ]
   },
   {
    "id": "mad-botin",
@@ -413,9 +734,19 @@
    "tags": [
     "reserva"
    ],
-   "lat": null,
-   "lng": null,
-   "photos": []
+   "lat": 40.414175,
+   "lng": -3.707981,
+   "photos": [
+    {
+     "src": "wm/Cochinillo_asado-Madrid.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Cochinillo_asado-Madrid.jpg/330px-Cochinillo_asado-Madrid.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Cochinillo_asado-Madrid.jpg/960px-Cochinillo_asado-Madrid.jpg",
+     "w": 960,
+     "h": 640,
+     "credit": "Tamorlan · CC BY 3.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Cochinillo_asado-Madrid.jpg"
+    }
+   ]
   },
   {
    "id": "mad-el-brillante",
@@ -426,9 +757,19 @@
    "hours": "~6h30–24h",
    "price": "€",
    "info": "Bar clássico em frente à estação Atocha, famoso pelo bocadillo de calamares.\n• Perto do Reina Sofía e do Prado — bom para um lanche entre museus.",
-   "lat": null,
-   "lng": null,
-   "photos": []
+   "lat": 40.4085,
+   "lng": -3.693,
+   "photos": [
+    {
+     "src": "wm/El_Brillante-Atocha_(Madrid).jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/El_Brillante-Atocha_%28Madrid%29.jpg/330px-El_Brillante-Atocha_%28Madrid%29.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/El_Brillante-Atocha_%28Madrid%29.jpg/960px-El_Brillante-Atocha_%28Madrid%29.jpg",
+     "w": 960,
+     "h": 640,
+     "credit": "Tamorlan · CC BY 3.0",
+     "url": "https://commons.wikimedia.org/wiki/File:El_Brillante-Atocha_(Madrid).jpg"
+    }
+   ]
   },
   {
    "id": "mad-la-campana",
@@ -439,9 +780,37 @@
    "hours": "~9h–23h",
    "price": "€",
    "info": "Barzinho colado na Plaza Mayor com um dos bocadillos de calamares mais famosos (e baratos).\n• Peça no balcão e coma em pé, como os locais.",
-   "lat": null,
-   "lng": null,
-   "photos": []
+   "lat": 40.41485,
+   "lng": -3.706833,
+   "photos": [
+    {
+     "src": "wm/Calle_de_Botoneras,_Madrid.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Calle_de_Botoneras%2C_Madrid.jpg/330px-Calle_de_Botoneras%2C_Madrid.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/9/94/Calle_de_Botoneras%2C_Madrid.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "w": 863,
+     "h": 780,
+     "credit": "Bernard Gagnon · CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Calle_de_Botoneras,_Madrid.jpg"
+    },
+    {
+     "src": "wm/View_of_house_No.8_at_Calle_de_Botoneras,_Madrid.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/View_of_house_No.8_at_Calle_de_Botoneras%2C_Madrid.jpg/330px-View_of_house_No.8_at_Calle_de_Botoneras%2C_Madrid.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/View_of_house_No.8_at_Calle_de_Botoneras%2C_Madrid.jpg/960px-View_of_house_No.8_at_Calle_de_Botoneras%2C_Madrid.jpg",
+     "w": 960,
+     "h": 720,
+     "credit": "Vasyatka1 · CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:View_of_house_No.8_at_Calle_de_Botoneras,_Madrid.jpg"
+    },
+    {
+     "src": "wm/®_MADRID_E.S.U._ARTECTURA.CALLE_DE_BOTONERAS_-_panoramio.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/%C2%AE_MADRID_E.S.U._ARTECTURA.CALLE_DE_BOTONERAS_-_panoramio.jpg/330px-%C2%AE_MADRID_E.S.U._ARTECTURA.CALLE_DE_BOTONERAS_-_panoramio.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/%C2%AE_MADRID_E.S.U._ARTECTURA.CALLE_DE_BOTONERAS_-_panoramio.jpg/960px-%C2%AE_MADRID_E.S.U._ARTECTURA.CALLE_DE_BOTONERAS_-_panoramio.jpg",
+     "w": 960,
+     "h": 643,
+     "credit": "Concepcion AMAT ORTA… · CC BY 3.0",
+     "url": "https://commons.wikimedia.org/wiki/File:%C2%AE_MADRID_E.S.U._ARTECTURA.CALLE_DE_BOTONERAS_-_panoramio.jpg"
+    }
+   ]
   },
   {
    "id": "mad-casa-labra",
@@ -452,9 +821,37 @@
    "hours": "~11h–15h30 e 18h–23h",
    "price": "€",
    "info": "Taberna de 1860 ao lado do Sol, famosa pela tajada de bacalhau empanado e pelas croquetas.\n• Peça no balcão de fora — rápido e baratinho.",
-   "lat": null,
-   "lng": null,
-   "photos": []
+   "lat": 40.417156,
+   "lng": -3.704611,
+   "photos": [
+    {
+     "src": "wm/Casa_Labra-2009.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Casa_Labra-2009.jpg/330px-Casa_Labra-2009.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Casa_Labra-2009.jpg/960px-Casa_Labra-2009.jpg",
+     "w": 960,
+     "h": 640,
+     "credit": "Tamorlan · CC BY 3.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Casa_Labra-2009.jpg"
+    },
+    {
+     "src": "wm/Casa_Labra-PSOE.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Casa_Labra-PSOE.jpg/330px-Casa_Labra-PSOE.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Casa_Labra-PSOE.jpg/960px-Casa_Labra-PSOE.jpg",
+     "w": 960,
+     "h": 1280,
+     "credit": "Pablo Sanchez · CC BY 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Casa_Labra-PSOE.jpg"
+    },
+    {
+     "src": "wm/Casa_labra.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Casa_labra.jpg/330px-Casa_labra.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Casa_labra.jpg/960px-Casa_labra.jpg",
+     "w": 960,
+     "h": 720,
+     "credit": "Midir · CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Casa_labra.jpg"
+    }
+   ]
   },
   {
    "id": "mad-mallorquina",
@@ -465,9 +862,37 @@
    "hours": "~8h30–21h",
    "price": "€",
    "info": "Confeitaria de 1894 na Puerta del Sol.\n• Napolitana de crema e, em dezembro e janeiro, o roscón de Reyes.\n• Salão de chá no andar de cima, com vista da praça.",
-   "lat": null,
-   "lng": null,
-   "photos": []
+   "lat": 40.416628,
+   "lng": -3.704773,
+   "photos": [
+    {
+     "src": "wm/Madrid_-_La_Mallorquina_1.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Madrid_-_La_Mallorquina_1.jpg/330px-Madrid_-_La_Mallorquina_1.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Madrid_-_La_Mallorquina_1.jpg/960px-Madrid_-_La_Mallorquina_1.jpg",
+     "w": 960,
+     "h": 720,
+     "credit": "Zarateman · CC0",
+     "url": "https://commons.wikimedia.org/wiki/File:Madrid_-_La_Mallorquina_1.jpg"
+    },
+    {
+     "src": "wm/Madrid_-_La_Mallorquina_2.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Madrid_-_La_Mallorquina_2.jpg/330px-Madrid_-_La_Mallorquina_2.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Madrid_-_La_Mallorquina_2.jpg/960px-Madrid_-_La_Mallorquina_2.jpg",
+     "w": 960,
+     "h": 1280,
+     "credit": "Zarateman · CC0",
+     "url": "https://commons.wikimedia.org/wiki/File:Madrid_-_La_Mallorquina_2.jpg"
+    },
+    {
+     "src": "wm/Madrid_-_La_Mallorquina_3.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Madrid_-_La_Mallorquina_3.jpg/330px-Madrid_-_La_Mallorquina_3.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Madrid_-_La_Mallorquina_3.jpg/960px-Madrid_-_La_Mallorquina_3.jpg",
+     "w": 960,
+     "h": 720,
+     "credit": "Zarateman · CC0",
+     "url": "https://commons.wikimedia.org/wiki/File:Madrid_-_La_Mallorquina_3.jpg"
+    }
+   ]
   },
   {
    "id": "mad-casa-lucio",
@@ -481,9 +906,37 @@
    "tags": [
     "reserva"
    ],
-   "lat": null,
-   "lng": null,
-   "photos": []
+   "lat": 40.412092,
+   "lng": -3.709674,
+   "photos": [
+    {
+     "src": "wm/Fiestas_de_la_Paloma_2023_-_Calle_de_la_Cava_Baja_-_Madrid_03.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Fiestas_de_la_Paloma_2023_-_Calle_de_la_Cava_Baja_-_Madrid_03.jpg/330px-Fiestas_de_la_Paloma_2023_-_Calle_de_la_Cava_Baja_-_Madrid_03.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Fiestas_de_la_Paloma_2023_-_Calle_de_la_Cava_Baja_-_Madrid_03.jpg/960px-Fiestas_de_la_Paloma_2023_-_Calle_de_la_Cava_Baja_-_Madrid_03.jpg",
+     "w": 960,
+     "h": 1438,
+     "credit": "Javier Pérez Montes · CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Fiestas_de_la_Paloma_2023_-_Calle_de_la_Cava_Baja_-_Madrid_03.jpg"
+    },
+    {
+     "src": "wm/Fiestas_de_la_Paloma_2023_-_Calle_de_la_Cava_Baja_-_Madrid_04.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Fiestas_de_la_Paloma_2023_-_Calle_de_la_Cava_Baja_-_Madrid_04.jpg/330px-Fiestas_de_la_Paloma_2023_-_Calle_de_la_Cava_Baja_-_Madrid_04.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Fiestas_de_la_Paloma_2023_-_Calle_de_la_Cava_Baja_-_Madrid_04.jpg/960px-Fiestas_de_la_Paloma_2023_-_Calle_de_la_Cava_Baja_-_Madrid_04.jpg",
+     "w": 960,
+     "h": 1438,
+     "credit": "Javier Pérez Montes · CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Fiestas_de_la_Paloma_2023_-_Calle_de_la_Cava_Baja_-_Madrid_04.jpg"
+    },
+    {
+     "src": "wm/Fiestas_de_la_Paloma_2023_-_Calle_de_la_Cava_Baja_-_Madrid_07.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Fiestas_de_la_Paloma_2023_-_Calle_de_la_Cava_Baja_-_Madrid_07.jpg/330px-Fiestas_de_la_Paloma_2023_-_Calle_de_la_Cava_Baja_-_Madrid_07.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Fiestas_de_la_Paloma_2023_-_Calle_de_la_Cava_Baja_-_Madrid_07.jpg/960px-Fiestas_de_la_Paloma_2023_-_Calle_de_la_Cava_Baja_-_Madrid_07.jpg",
+     "w": 960,
+     "h": 641,
+     "credit": "Javier Pérez Montes · CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Fiestas_de_la_Paloma_2023_-_Calle_de_la_Cava_Baja_-_Madrid_07.jpg"
+    }
+   ]
   },
   {
    "id": "mad-san-miguel",
@@ -496,7 +949,17 @@
    "info": "Mercado de ferro de 1916 transformado em food hall de tapas, ao lado da Plaza Mayor.\n• Ótimo para provar várias coisas: croquetas, jamón ibérico, ostras, azeitonas recheadas, vermut.\n• É turístico e um pouco mais caro, mas vale a experiência.",
    "lat": 40.415438,
    "lng": -3.708869,
-   "photos": []
+   "photos": [
+    {
+     "src": "wm/Mercado_de_San_Miguel_2025.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Mercado_de_San_Miguel_2025.jpg/330px-Mercado_de_San_Miguel_2025.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Mercado_de_San_Miguel_2025.jpg/960px-Mercado_de_San_Miguel_2025.jpg",
+     "w": 960,
+     "h": 540,
+     "credit": "Fernando · CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Mercado_de_San_Miguel_2025.jpg"
+    }
+   ]
   },
   {
    "id": "mad-la-bola",
@@ -510,9 +973,37 @@
    "tags": [
     "reserva"
    ],
-   "lat": null,
-   "lng": null,
-   "photos": []
+   "lat": 40.419997,
+   "lng": -3.710511,
+   "photos": [
+    {
+     "src": "wm/La_Bola_-_Madrid.JPG",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/La_Bola_-_Madrid.JPG/330px-La_Bola_-_Madrid.JPG",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/La_Bola_-_Madrid.JPG/960px-La_Bola_-_Madrid.JPG",
+     "w": 960,
+     "h": 640,
+     "credit": "Tamorlan · CC BY-SA 3.0",
+     "url": "https://commons.wikimedia.org/wiki/File:La_Bola_-_Madrid.JPG"
+    },
+    {
+     "src": "wm/Portada_de_\"La_Bola\"-2009.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Portada_de_%22La_Bola%22-2009.jpg/330px-Portada_de_%22La_Bola%22-2009.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Portada_de_%22La_Bola%22-2009.jpg/960px-Portada_de_%22La_Bola%22-2009.jpg",
+     "w": 960,
+     "h": 640,
+     "credit": "Tamorlan · CC BY 3.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Portada_de_%22La_Bola%22-2009.jpg"
+    },
+    {
+     "src": "wm/Cocido_-_panoramio.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Cocido_-_panoramio.jpg/330px-Cocido_-_panoramio.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Cocido_-_panoramio.jpg/960px-Cocido_-_panoramio.jpg",
+     "w": 960,
+     "h": 720,
+     "credit": "DJuan · CC BY 3.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Cocido_-_panoramio.jpg"
+    }
+   ]
   },
   {
    "id": "mad-museo-jamon",
@@ -523,9 +1014,37 @@
    "hours": "~9h–24h",
    "price": "€",
    "info": "Rede de bares com presuntos pendurados no teto. Barato e rápido: bocadillo de jamón e caña (chope pequeno).\n• Várias unidades no centro.",
-   "lat": null,
-   "lng": null,
-   "photos": []
+   "lat": 40.348503,
+   "lng": -3.827553,
+   "photos": [
+    {
+     "src": "wm/Madrid_-_Museo_del_Jamón_(Calle_Mayor_7)_2.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Madrid_-_Museo_del_Jam%C3%B3n_%28Calle_Mayor_7%29_2.jpg/330px-Madrid_-_Museo_del_Jam%C3%B3n_%28Calle_Mayor_7%29_2.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Madrid_-_Museo_del_Jam%C3%B3n_%28Calle_Mayor_7%29_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "w": 894,
+     "h": 860,
+     "credit": "Zarateman · CC0",
+     "url": "https://commons.wikimedia.org/wiki/File:Madrid_-_Museo_del_Jam%C3%B3n_(Calle_Mayor_7)_2.jpg"
+    },
+    {
+     "src": "wm/Madrid_-_Museo_del_Jamón_(Calle_Mayor_7)_3.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Madrid_-_Museo_del_Jam%C3%B3n_%28Calle_Mayor_7%29_3.jpg/330px-Madrid_-_Museo_del_Jam%C3%B3n_%28Calle_Mayor_7%29_3.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Madrid_-_Museo_del_Jam%C3%B3n_%28Calle_Mayor_7%29_3.jpg/960px-Madrid_-_Museo_del_Jam%C3%B3n_%28Calle_Mayor_7%29_3.jpg",
+     "w": 960,
+     "h": 620,
+     "credit": "Zarateman · CC0",
+     "url": "https://commons.wikimedia.org/wiki/File:Madrid_-_Museo_del_Jam%C3%B3n_(Calle_Mayor_7)_3.jpg"
+    },
+    {
+     "src": "wm/Madrid_-_Museo_del_Jamón_(Calle_Mayor_7)_7.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Madrid_-_Museo_del_Jam%C3%B3n_%28Calle_Mayor_7%29_7.jpg/330px-Madrid_-_Museo_del_Jam%C3%B3n_%28Calle_Mayor_7%29_7.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Madrid_-_Museo_del_Jam%C3%B3n_%28Calle_Mayor_7%29_7.jpg/960px-Madrid_-_Museo_del_Jam%C3%B3n_%28Calle_Mayor_7%29_7.jpg",
+     "w": 960,
+     "h": 1240,
+     "credit": "Zarateman · CC0",
+     "url": "https://commons.wikimedia.org/wiki/File:Madrid_-_Museo_del_Jam%C3%B3n_(Calle_Mayor_7)_7.jpg"
+    }
+   ]
   },
   {
    "id": "1d-calderon",
@@ -541,7 +1060,26 @@
    ],
    "lat": 40.4018,
    "lng": -3.7206,
-   "photos": []
+   "photos": [
+    {
+     "src": "wm/Estadio_Vicente_Calderón_-_05.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Estadio_Vicente_Calder%C3%B3n_-_05.jpg/330px-Estadio_Vicente_Calder%C3%B3n_-_05.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Estadio_Vicente_Calder%C3%B3n_-_05.jpg/960px-Estadio_Vicente_Calder%C3%B3n_-_05.jpg",
+     "w": 960,
+     "h": 576,
+     "credit": "Carlos Delgado · CC BY-SA 3.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Estadio_Vicente_Calder%C3%B3n_-_05.jpg"
+    },
+    {
+     "src": "wm/Vicente_Calderón_Stadium_by_BruceW.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Vicente_Calder%C3%B3n_Stadium_by_BruceW.jpg/330px-Vicente_Calder%C3%B3n_Stadium_by_BruceW.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Vicente_Calder%C3%B3n_Stadium_by_BruceW.jpg/960px-Vicente_Calder%C3%B3n_Stadium_by_BruceW.jpg",
+     "w": 960,
+     "h": 644,
+     "credit": "BruceW. · CC BY-SA 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Vicente_Calder%C3%B3n_Stadium_by_BruceW.jpg"
+    }
+   ]
   }
  ],
  "foods": [
@@ -552,7 +1090,17 @@
    "desc": "Doce típico de Natal espanhol, de amêndoas com mel (duro, de Alicante, ou macio, de Jijona).",
    "price": "~€5–10 a barra",
    "where": "Barracas da praça",
-   "photos": []
+   "photos": [
+    {
+     "src": "wm/Turrón_de_Alicante_(Casa_Mira).jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Turr%C3%B3n_de_Alicante_%28Casa_Mira%29.jpg/330px-Turr%C3%B3n_de_Alicante_%28Casa_Mira%29.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Turr%C3%B3n_de_Alicante_%28Casa_Mira%29.jpg/960px-Turr%C3%B3n_de_Alicante_%28Casa_Mira%29.jpg",
+     "w": 960,
+     "h": 640,
+     "credit": "Tamorlan · CC BY 3.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Turr%C3%B3n_de_Alicante_(Casa_Mira).jpg"
+    }
+   ]
   },
   {
    "id": "food-churros",
@@ -561,7 +1109,17 @@
    "desc": "6 churros crocantes + uma xícara de chocolate quente bem grosso para molhar.",
    "price": "~€5–6",
    "where": "San Ginés",
-   "photos": []
+   "photos": [
+    {
+     "src": "wm/Bandeja_de_churros.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Bandeja_de_churros.jpg/330px-Bandeja_de_churros.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Bandeja_de_churros.jpg/960px-Bandeja_de_churros.jpg",
+     "w": 960,
+     "h": 640,
+     "credit": "Tamorlan · CC BY 3.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Bandeja_de_churros.jpg"
+    }
+   ]
   },
   {
    "id": "food-cochinillo",
@@ -570,7 +1128,17 @@
    "desc": "Leitão assado no forno a lenha, com a pele crocante.",
    "price": "~€30",
    "where": "Botín",
-   "photos": []
+   "photos": [
+    {
+     "src": "wm/Cochinillo_asado-Madrid.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Cochinillo_asado-Madrid.jpg/330px-Cochinillo_asado-Madrid.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Cochinillo_asado-Madrid.jpg/960px-Cochinillo_asado-Madrid.jpg",
+     "w": 960,
+     "h": 640,
+     "credit": "Tamorlan · CC BY 3.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Cochinillo_asado-Madrid.jpg"
+    }
+   ]
   },
   {
    "id": "food-bocadillo-calamares",
@@ -579,7 +1147,17 @@
    "desc": "Pão com anéis de lula empanados e fritos — o sanduíche mais madrilenho de todos.",
    "price": "~€7–8",
    "where": "El Brillante",
-   "photos": []
+   "photos": [
+    {
+     "src": "wm/Caña_y_Bocadillo_0628.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Ca%C3%B1a_y_Bocadillo_0628.jpg/330px-Ca%C3%B1a_y_Bocadillo_0628.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Ca%C3%B1a_y_Bocadillo_0628.jpg/960px-Ca%C3%B1a_y_Bocadillo_0628.jpg",
+     "w": 960,
+     "h": 640,
+     "credit": "Tamorlan · CC BY 3.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Ca%C3%B1a_y_Bocadillo_0628.jpg"
+    }
+   ]
   },
   {
    "id": "food-calamares-campana",
@@ -588,7 +1166,17 @@
    "desc": "Lula frita no pão crocante, com maionese ou limão se quiser.",
    "price": "~€5",
    "where": "La Campana",
-   "photos": []
+   "photos": [
+    {
+     "src": "wm/Caña_y_Bocadillo_0628.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Ca%C3%B1a_y_Bocadillo_0628.jpg/330px-Ca%C3%B1a_y_Bocadillo_0628.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Ca%C3%B1a_y_Bocadillo_0628.jpg/960px-Ca%C3%B1a_y_Bocadillo_0628.jpg",
+     "w": 960,
+     "h": 640,
+     "credit": "Tamorlan · CC BY 3.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Ca%C3%B1a_y_Bocadillo_0628.jpg"
+    }
+   ]
   },
   {
    "id": "food-bacalao",
@@ -597,7 +1185,17 @@
    "desc": "Pedaço de bacalhau empanado e frito, crocante por fora.",
    "price": "~€2–3",
    "where": "Casa Labra",
-   "photos": []
+   "photos": [
+    {
+     "src": "wm/Soldaditos_de_Pavia-Bacalao.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Soldaditos_de_Pavia-Bacalao.jpg/330px-Soldaditos_de_Pavia-Bacalao.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Soldaditos_de_Pavia-Bacalao.jpg/960px-Soldaditos_de_Pavia-Bacalao.jpg",
+     "w": 960,
+     "h": 640,
+     "credit": "Tamorlan · CC BY 3.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Soldaditos_de_Pavia-Bacalao.jpg"
+    }
+   ]
   },
   {
    "id": "food-croquetas",
@@ -606,7 +1204,17 @@
    "desc": "Croquete cremoso de bacalhau.",
    "price": "~€1,50 cada",
    "where": "Casa Labra",
-   "photos": []
+   "photos": [
+    {
+     "src": "wm/Croquetas_Caseras_(7068664101).jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Croquetas_Caseras_%287068664101%29.jpg/330px-Croquetas_Caseras_%287068664101%29.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Croquetas_Caseras_%287068664101%29.jpg/960px-Croquetas_Caseras_%287068664101%29.jpg",
+     "w": 960,
+     "h": 571,
+     "credit": "Jonathan Pincas from Leon, Spain · CC BY 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Croquetas_Caseras_(7068664101).jpg"
+    }
+   ]
   },
   {
    "id": "food-napolitana",
@@ -615,7 +1223,17 @@
    "desc": "Massa folhada recheada de creme de confeiteiro.",
    "price": "~€2",
    "where": "La Mallorquina",
-   "photos": []
+   "photos": [
+    {
+     "src": "wm/Pain_au_chocolat_Luc_Viatour.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Pain_au_chocolat_Luc_Viatour.jpg/330px-Pain_au_chocolat_Luc_Viatour.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Pain_au_chocolat_Luc_Viatour.jpg/960px-Pain_au_chocolat_Luc_Viatour.jpg",
+     "w": 960,
+     "h": 665,
+     "credit": "Luc Viatour · CC BY-SA 3.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Pain_au_chocolat_Luc_Viatour.jpg"
+    }
+   ]
   },
   {
    "id": "food-huevos-rotos",
@@ -624,7 +1242,17 @@
    "desc": "Batatas fritas com ovos fritos \"quebrados\" por cima (e presunto, se quiser).",
    "price": "~€14–16",
    "where": "Casa Lucio",
-   "photos": []
+   "photos": [
+    {
+     "src": "wm/Detalle-Huevos_Rotos.JPG",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Detalle-Huevos_Rotos.JPG/330px-Detalle-Huevos_Rotos.JPG",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Detalle-Huevos_Rotos.JPG/960px-Detalle-Huevos_Rotos.JPG",
+     "w": 960,
+     "h": 640,
+     "credit": "Tamorlan · CC BY 3.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Detalle-Huevos_Rotos.JPG"
+    }
+   ]
   },
   {
    "id": "food-jamon",
@@ -633,7 +1261,17 @@
    "desc": "Presunto curado de porco ibérico, fatiado fininho na hora (cone ou prato).",
    "price": "~€6–12",
    "where": "Bancas de jamón",
-   "photos": []
+   "photos": [
+    {
+     "src": "wm/Jamón_bellota_Muñana.jpeg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Jam%C3%B3n_bellota_Mu%C3%B1ana.jpeg/330px-Jam%C3%B3n_bellota_Mu%C3%B1ana.jpeg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Jam%C3%B3n_bellota_Mu%C3%B1ana.jpeg/960px-Jam%C3%B3n_bellota_Mu%C3%B1ana.jpeg",
+     "w": 960,
+     "h": 1925,
+     "credit": "Xemenendura · CC BY-SA 3.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Jam%C3%B3n_bellota_Mu%C3%B1ana.jpeg"
+    }
+   ]
   },
   {
    "id": "food-vermut",
@@ -642,7 +1280,17 @@
    "desc": "Vermute de torneira com gelo, laranja e azeitona — o aperitivo madrilenho.",
    "price": "~€3–4",
    "where": "Bancas de bebida",
-   "photos": []
+   "photos": [
+    {
+     "src": "wm/Four_bottles_of_vermouth.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Four_bottles_of_vermouth.jpg/330px-Four_bottles_of_vermouth.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Four_bottles_of_vermouth.jpg/960px-Four_bottles_of_vermouth.jpg",
+     "w": 960,
+     "h": 809,
+     "credit": "Kenneth C. Zirkel · CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Four_bottles_of_vermouth.jpg"
+    }
+   ]
   },
   {
    "id": "food-cocido",
@@ -651,7 +1299,17 @@
    "desc": "Cozido em três \"tempos\": primeiro a sopa, depois grão-de-bico com legumes e, por fim, as carnes.",
    "price": "~€25",
    "where": "La Bola",
-   "photos": []
+   "photos": [
+    {
+     "src": "wm/CocidoMadrileño.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/CocidoMadrile%C3%B1o.jpg/330px-CocidoMadrile%C3%B1o.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/CocidoMadrile%C3%B1o.jpg/960px-CocidoMadrile%C3%B1o.jpg",
+     "w": 960,
+     "h": 720,
+     "credit": "Tnarik · CC BY-SA 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:CocidoMadrile%C3%B1o.jpg"
+    }
+   ]
   },
   {
    "id": "food-bocadillo-jamon",
@@ -660,7 +1318,17 @@
    "desc": "Pão com presunto serrano — simples e barato.",
    "price": "~€2–4",
    "where": "Museo del Jamón",
-   "photos": []
+   "photos": [
+    {
+     "src": "wm/Bocadillo_de_Jamón_Serrano_-_travelwayoflife.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Bocadillo_de_Jam%C3%B3n_Serrano_-_travelwayoflife.jpg/330px-Bocadillo_de_Jam%C3%B3n_Serrano_-_travelwayoflife.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Bocadillo_de_Jam%C3%B3n_Serrano_-_travelwayoflife.jpg/960px-Bocadillo_de_Jam%C3%B3n_Serrano_-_travelwayoflife.jpg",
+     "w": 960,
+     "h": 720,
+     "credit": "travelwayoflife · CC BY-SA 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Bocadillo_de_Jam%C3%B3n_Serrano_-_travelwayoflife.jpg"
+    }
+   ]
   }
  ],
  "subs": [
@@ -706,7 +1374,17 @@
    "address": "Calle de Bailén, 10, 28013 Madrid",
    "hours": "10h–20h30",
    "price": "Grátis (doação) · cúpula ~€7",
-   "photos": []
+   "photos": [
+    {
+     "src": "wm/Almudena_2022_-_overview.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Almudena_2022_-_overview.jpg/330px-Almudena_2022_-_overview.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Almudena_2022_-_overview.jpg/960px-Almudena_2022_-_overview.jpg",
+     "w": 960,
+     "h": 640,
+     "credit": "Fernando · CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Almudena_2022_-_overview.jpg"
+    }
+   ]
   },
   {
    "id": "sub-sabatini",
@@ -716,7 +1394,17 @@
    "address": "Calle de Bailén, 2, 28013 Madrid",
    "hours": "9h–21h (inverno)",
    "price": "Grátis",
-   "photos": []
+   "photos": [
+    {
+     "src": "wm/Palacio_Real,_Madrid,_España,_2014-12-27,_DD_09.JPG",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Palacio_Real%2C_Madrid%2C_Espa%C3%B1a%2C_2014-12-27%2C_DD_09.JPG/330px-Palacio_Real%2C_Madrid%2C_Espa%C3%B1a%2C_2014-12-27%2C_DD_09.JPG",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Palacio_Real%2C_Madrid%2C_Espa%C3%B1a%2C_2014-12-27%2C_DD_09.JPG/960px-Palacio_Real%2C_Madrid%2C_Espa%C3%B1a%2C_2014-12-27%2C_DD_09.JPG",
+     "w": 960,
+     "h": 665,
+     "credit": "Diego Delso · CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Palacio_Real,_Madrid,_Espa%C3%B1a,_2014-12-27,_DD_09.JPG"
+    }
+   ]
   },
   {
    "id": "sub-metropolis",
@@ -726,7 +1414,17 @@
    "address": "Calle de Alcalá, 39, 28014 Madrid",
    "hours": "24h (por fora)",
    "price": "Grátis",
-   "photos": []
+   "photos": [
+    {
+     "src": "wm/Edificio_Metrópolis_(6_de_diciembre_de_2005,_Madrid).JPG",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Edificio_Metr%C3%B3polis_%286_de_diciembre_de_2005%2C_Madrid%29.JPG/330px-Edificio_Metr%C3%B3polis_%286_de_diciembre_de_2005%2C_Madrid%29.JPG",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Edificio_Metr%C3%B3polis_%286_de_diciembre_de_2005%2C_Madrid%29.JPG/960px-Edificio_Metr%C3%B3polis_%286_de_diciembre_de_2005%2C_Madrid%29.JPG",
+     "w": 960,
+     "h": 1283,
+     "credit": "Discasto · CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Edificio_Metr%C3%B3polis_(6_de_diciembre_de_2005,_Madrid).JPG"
+    }
+   ]
   },
   {
    "id": "sub-callao-rooftop",
