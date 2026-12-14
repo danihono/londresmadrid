@@ -131,6 +131,33 @@
      "h": 1337,
      "credit": "Tony Hisgett from Birmingham, UK · CC BY 2.0",
      "url": "https://commons.wikimedia.org/wiki/File:St_Jamess_Palace.jpg"
+    },
+    {
+     "src": "wm/St_James's_Palace_-_geograph.org.uk_-_7485477.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/St_James%27s_Palace_-_geograph.org.uk_-_7485477.jpg/330px-St_James%27s_Palace_-_geograph.org.uk_-_7485477.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/St_James%27s_Palace_-_geograph.org.uk_-_7485477.jpg/960px-St_James%27s_Palace_-_geograph.org.uk_-_7485477.jpg",
+     "w": 960,
+     "h": 1280,
+     "credit": "Colin Smith · CC BY-SA 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:St_James%27s_Palace_-_geograph.org.uk_-_7485477.jpg"
+    },
+    {
+     "src": "wm/St_James's_palace_in_London.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/St_James%27s_palace_in_London.jpg/330px-St_James%27s_palace_in_London.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/St_James%27s_palace_in_London.jpg/960px-St_James%27s_palace_in_London.jpg",
+     "w": 960,
+     "h": 640,
+     "credit": "camerawalker · CC BY-SA 3.0",
+     "url": "https://commons.wikimedia.org/wiki/File:St_James%27s_palace_in_London.jpg"
+    },
+    {
+     "src": "wm/St_James_Palace_London_(1).jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/St_James_Palace_London_%281%29.jpg/330px-St_James_Palace_London_%281%29.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/St_James_Palace_London_%281%29.jpg/960px-St_James_Palace_London_%281%29.jpg",
+     "w": 960,
+     "h": 461,
+     "credit": "Ricardalovesmonuments · CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:St_James_Palace_London_(1).jpg"
     }
    ]
   },
@@ -175,6 +202,15 @@
      "h": 720,
      "credit": "Kunstlerbob (Robert Bauer) · CC BY-SA 3.0",
      "url": "https://commons.wikimedia.org/wiki/File:Cottage_Duck_Island_London.jpg"
+    },
+    {
+     "src": "wm/St_James's_Park,_Duck_island_cottage_7286.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/St_James%27s_Park%2C_Duck_island_cottage_7286.jpg/330px-St_James%27s_Park%2C_Duck_island_cottage_7286.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/St_James%27s_Park%2C_Duck_island_cottage_7286.jpg/960px-St_James%27s_Park%2C_Duck_island_cottage_7286.jpg",
+     "w": 960,
+     "h": 452,
+     "credit": "Peter K Burian · CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:St_James%27s_Park,_Duck_island_cottage_7286.jpg"
     }
    ]
   },
@@ -210,6 +246,33 @@
      "h": 640,
      "credit": "Cmglee · CC BY-SA 3.0",
      "url": "https://commons.wikimedia.org/wiki/File:Cmglee_Tower_Bridge_tall_ship.jpg"
+    },
+    {
+     "src": "wm/South_Arch_of_Tower_Bridge_(South_Face_-_01).jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/South_Arch_of_Tower_Bridge_%28South_Face_-_01%29.jpg/330px-South_Arch_of_Tower_Bridge_%28South_Face_-_01%29.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/South_Arch_of_Tower_Bridge_%28South_Face_-_01%29.jpg/960px-South_Arch_of_Tower_Bridge_%28South_Face_-_01%29.jpg",
+     "w": 960,
+     "h": 696,
+     "credit": "Doyle of London · CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:South_Arch_of_Tower_Bridge_(South_Face_-_01).jpg"
+    },
+    {
+     "src": "wm/Tower.bridge.9.walkwaysinterior.london.arp.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Tower.bridge.9.walkwaysinterior.london.arp.jpg/330px-Tower.bridge.9.walkwaysinterior.london.arp.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Tower.bridge.9.walkwaysinterior.london.arp.jpg/960px-Tower.bridge.9.walkwaysinterior.london.arp.jpg",
+     "w": 960,
+     "h": 718,
+     "credit": "Wikimedia Commons · Public domain",
+     "url": "https://commons.wikimedia.org/wiki/File:Tower.bridge.9.walkwaysinterior.london.arp.jpg"
+    },
+    {
+     "src": "wm/Tower.bridge.99.machinery.london.arp.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Tower.bridge.99.machinery.london.arp.jpg/330px-Tower.bridge.99.machinery.london.arp.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Tower.bridge.99.machinery.london.arp.jpg/960px-Tower.bridge.99.machinery.london.arp.jpg",
+     "w": 960,
+     "h": 718,
+     "credit": "Wikimedia Commons · Public domain",
+     "url": "https://commons.wikimedia.org/wiki/File:Tower.bridge.99.machinery.london.arp.jpg"
     }
    ]
   },
@@ -258,6 +321,24 @@
      "h": 644,
      "credit": "Billy Hicks · CC BY-SA 3.0",
      "url": "https://commons.wikimedia.org/wiki/File:People_feeding_pigeons_in_Trafalgar_Square_c.1993.jpg"
+    },
+    {
+     "src": "wm/Statue_of_Henry_Havelock,_October_2014_(15555081947).jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Statue_of_Henry_Havelock%2C_October_2014_%2815555081947%29.jpg/330px-Statue_of_Henry_Havelock%2C_October_2014_%2815555081947%29.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Statue_of_Henry_Havelock%2C_October_2014_%2815555081947%29.jpg/960px-Statue_of_Henry_Havelock%2C_October_2014_%2815555081947%29.jpg",
+     "w": 960,
+     "h": 1523,
+     "credit": "Peter from Lincoln, UK · CC BY 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Statue_of_Henry_Havelock,_October_2014_(15555081947).jpg"
+    },
+    {
+     "src": "wm/TrafalgarSquareLion.JPG",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/TrafalgarSquareLion.JPG/330px-TrafalgarSquareLion.JPG",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/TrafalgarSquareLion.JPG/960px-TrafalgarSquareLion.JPG",
+     "w": 960,
+     "h": 643,
+     "credit": "Florinux · CC BY-SA 3.0",
+     "url": "https://commons.wikimedia.org/wiki/File:TrafalgarSquareLion.JPG"
     }
    ]
   },
@@ -302,6 +383,24 @@
      "h": 720,
      "credit": "Cristian Bortes from Cluj-Napoca, Romania · CC BY 2.0",
      "url": "https://commons.wikimedia.org/wiki/File:County_Fire_Office_attic_storey,_Piccadilly_Circus.jpg"
+    },
+    {
+     "src": "wm/Eingang_zur_London_Underground_am_Piccadilly_Circus_(cropped).jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Eingang_zur_London_Underground_am_Piccadilly_Circus_%28cropped%29.jpg/330px-Eingang_zur_London_Underground_am_Piccadilly_Circus_%28cropped%29.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Eingang_zur_London_Underground_am_Piccadilly_Circus_%28cropped%29.jpg/960px-Eingang_zur_London_Underground_am_Piccadilly_Circus_%28cropped%29.jpg",
+     "w": 960,
+     "h": 841,
+     "credit": "Martin Dunst · CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Eingang_zur_London_Underground_am_Piccadilly_Circus_(cropped).jpg"
+    },
+    {
+     "src": "wm/MK17684_Piccadilly_Circus.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/MK17684_Piccadilly_Circus.jpg/330px-MK17684_Piccadilly_Circus.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/MK17684_Piccadilly_Circus.jpg/960px-MK17684_Piccadilly_Circus.jpg",
+     "w": 960,
+     "h": 1440,
+     "credit": "Martin Kraft · CC BY-SA 3.0",
+     "url": "https://commons.wikimedia.org/wiki/File:MK17684_Piccadilly_Circus.jpg"
     }
    ]
   },
@@ -346,6 +445,15 @@
      "h": 638,
      "credit": "The original uploader was SElephant at Chinese Wikipedia. · CC BY-SA 3.0",
      "url": "https://commons.wikimedia.org/wiki/File:Bilingual_StreetSign_in_LondonChinaTown.jpg"
+    },
+    {
+     "src": "wm/London,_China_Town_--_2016_--_4868.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/London%2C_China_Town_--_2016_--_4868.jpg/330px-London%2C_China_Town_--_2016_--_4868.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/London%2C_China_Town_--_2016_--_4868.jpg/960px-London%2C_China_Town_--_2016_--_4868.jpg",
+     "w": 960,
+     "h": 640,
+     "credit": "Dietmar Rabich · CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:London,_China_Town_--_2016_--_4868.jpg"
     }
    ]
   },
@@ -614,6 +722,24 @@
      "h": 654,
      "credit": "Richard Law · CC BY-SA 2.0",
      "url": "https://commons.wikimedia.org/wiki/File:Hamleys_toy_shop.jpg"
+    },
+    {
+     "src": "wm/London_-_Regent_Street_-_Redeveloped_1895-28_Sir_Reginald_Blomfield_-_Beaux_Arts_Architecture_-_View_SE_III.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/London_-_Regent_Street_-_Redeveloped_1895-28_Sir_Reginald_Blomfield_-_Beaux_Arts_Architecture_-_View_SE_III.jpg/330px-London_-_Regent_Street_-_Redeveloped_1895-28_Sir_Reginald_Blomfield_-_Beaux_Arts_Architecture_-_View_SE_III.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/London_-_Regent_Street_-_Redeveloped_1895-28_Sir_Reginald_Blomfield_-_Beaux_Arts_Architecture_-_View_SE_III.jpg/960px-London_-_Regent_Street_-_Redeveloped_1895-28_Sir_Reginald_Blomfield_-_Beaux_Arts_Architecture_-_View_SE_III.jpg",
+     "w": 960,
+     "h": 640,
+     "credit": "Txllxt TxllxT · CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:London_-_Regent_Street_-_Redeveloped_1895-28_Sir_Reginald_Blomfield_-_Beaux_Arts_Architecture_-_View_SE_III.jpg"
+    },
+    {
+     "src": "wm/London_-_Regent_Street_-_The_Quadrant_1926_by_Sir_Reginald_Blomfield_-_View_SSE.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/London_-_Regent_Street_-_The_Quadrant_1926_by_Sir_Reginald_Blomfield_-_View_SSE.jpg/330px-London_-_Regent_Street_-_The_Quadrant_1926_by_Sir_Reginald_Blomfield_-_View_SSE.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/London_-_Regent_Street_-_The_Quadrant_1926_by_Sir_Reginald_Blomfield_-_View_SSE.jpg/960px-London_-_Regent_Street_-_The_Quadrant_1926_by_Sir_Reginald_Blomfield_-_View_SSE.jpg",
+     "w": 960,
+     "h": 636,
+     "credit": "Txllxt TxllxT · CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:London_-_Regent_Street_-_The_Quadrant_1926_by_Sir_Reginald_Blomfield_-_View_SSE.jpg"
     }
    ]
   },
@@ -656,6 +782,15 @@
      "w": 388,
      "h": 499,
      "credit": "Foto do seu PDF"
+    },
+    {
+     "src": "wm/Old_Bond_Street_2_db.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Old_Bond_Street_2_db.jpg/330px-Old_Bond_Street_2_db.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Old_Bond_Street_2_db.jpg/960px-Old_Bond_Street_2_db.jpg",
+     "w": 960,
+     "h": 1280,
+     "credit": "Wikimedia Commons · CC BY-SA 3.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Old_Bond_Street_2_db.jpg"
     }
    ]
   },
@@ -749,6 +884,24 @@
      "w": 390,
      "h": 697,
      "credit": "Foto do seu PDF"
+    },
+    {
+     "src": "wm/Harrods_(London).jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Harrods_%28London%29.jpg/330px-Harrods_%28London%29.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Harrods_%28London%29.jpg/960px-Harrods_%28London%29.jpg",
+     "w": 960,
+     "h": 720,
+     "credit": "user: Sokkk y · Public domain",
+     "url": "https://commons.wikimedia.org/wiki/File:Harrods_(London).jpg"
+    },
+    {
+     "src": "wm/Harrods'_Egyptian_room.JPG",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Harrods%27_Egyptian_room.JPG/330px-Harrods%27_Egyptian_room.JPG",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Harrods%27_Egyptian_room.JPG/960px-Harrods%27_Egyptian_room.JPG",
+     "w": 960,
+     "h": 720,
+     "credit": "Targeman · CC BY-SA 3.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Harrods%27_Egyptian_room.JPG"
     }
    ]
   },
@@ -791,6 +944,15 @@
      "w": 412,
      "h": 339,
      "credit": "Foto do seu PDF"
+    },
+    {
+     "src": "wm/Leadenhall_Market_In_London_-_Feb_2006_rotated.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Leadenhall_Market_In_London_-_Feb_2006_rotated.jpg/330px-Leadenhall_Market_In_London_-_Feb_2006_rotated.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Leadenhall_Market_In_London_-_Feb_2006_rotated.jpg/960px-Leadenhall_Market_In_London_-_Feb_2006_rotated.jpg",
+     "w": 960,
+     "h": 650,
+     "credit": "Diliff · CC BY 2.5",
+     "url": "https://commons.wikimedia.org/wiki/File:Leadenhall_Market_In_London_-_Feb_2006_rotated.jpg"
     }
    ]
   },
@@ -826,6 +988,24 @@
      "h": 720,
      "credit": "DAVID HOLT from London, England · CC BY-SA 2.0",
      "url": "https://commons.wikimedia.org/wiki/File:Flickr_-_davehighbury_-_Royal_Exchange,_London_(frieze).jpg"
+    },
+    {
+     "src": "wm/Royal_Exchange_from_above.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Royal_Exchange_from_above.jpg/330px-Royal_Exchange_from_above.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Royal_Exchange_from_above.jpg/960px-Royal_Exchange_from_above.jpg",
+     "w": 960,
+     "h": 720,
+     "credit": "Reguiieee (talk) · Public domain",
+     "url": "https://commons.wikimedia.org/wiki/File:Royal_Exchange_from_above.jpg"
+    },
+    {
+     "src": "wm/The_Iron_Duke_-_panoramio.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/The_Iron_Duke_-_panoramio.jpg/330px-The_Iron_Duke_-_panoramio.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/The_Iron_Duke_-_panoramio.jpg/960px-The_Iron_Duke_-_panoramio.jpg",
+     "w": 960,
+     "h": 640,
+     "credit": "trolvag · CC BY-SA 3.0",
+     "url": "https://commons.wikimedia.org/wiki/File:The_Iron_Duke_-_panoramio.jpg"
     }
    ]
   },
@@ -852,6 +1032,15 @@
      "h": 720,
      "credit": "Robert Lamb · CC BY-SA 2.0",
      "url": "https://commons.wikimedia.org/wiki/File:View_of_Cannon_Street_station_and_St_Paul%27s_Cathedral_from_outside_the_Old_Thameside_Inn_-_geograph.org.uk_-_3410260.jpg"
+    },
+    {
+     "src": "wm/Flickr_-_Duncan~_-_Nicholson_^_Griffin,_Cannon_Street..jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Flickr_-_Duncan~_-_Nicholson_%5E_Griffin%2C_Cannon_Street..jpg/330px-Flickr_-_Duncan~_-_Nicholson_%5E_Griffin%2C_Cannon_Street..jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Flickr_-_Duncan~_-_Nicholson_%5E_Griffin%2C_Cannon_Street..jpg/960px-Flickr_-_Duncan~_-_Nicholson_%5E_Griffin%2C_Cannon_Street..jpg",
+     "w": 960,
+     "h": 697,
+     "credit": "Duncan Harris from Nottingham, UK · CC BY 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Flickr_-_Duncan~_-_Nicholson_%5E_Griffin,_Cannon_Street..jpg"
     }
    ]
   },
@@ -896,6 +1085,15 @@
      "h": 720,
      "credit": "Papertree at English Wikipedia · CC BY-SA 3.0",
      "url": "https://commons.wikimedia.org/wiki/File:Portobello_Road,_Notting_Hill.jpg"
+    },
+    {
+     "src": "wm/Notting_hill_colorful_houses.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Notting_hill_colorful_houses.jpg/330px-Notting_hill_colorful_houses.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Notting_hill_colorful_houses.jpg/960px-Notting_hill_colorful_houses.jpg",
+     "w": 960,
+     "h": 640,
+     "credit": "Camerawalker · CC BY 3.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Notting_hill_colorful_houses.jpg"
     }
    ]
   },
@@ -984,6 +1182,24 @@
      "h": 640,
      "credit": "Roger Davies · CC BY-SA 2.0",
      "url": "https://commons.wikimedia.org/wiki/File:Summit_of_Primrose_Hill_NW1_-_geograph.org.uk_-_2553830.jpg"
+    },
+    {
+     "src": "wm/Primrose_Hill_(7263649972).jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Primrose_Hill_%287263649972%29.jpg/330px-Primrose_Hill_%287263649972%29.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Primrose_Hill_%287263649972%29.jpg/960px-Primrose_Hill_%287263649972%29.jpg",
+     "w": 960,
+     "h": 608,
+     "credit": "Cristian Bortes from Cluj-Napoca, Romania · CC BY 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Primrose_Hill_(7263649972).jpg"
+    },
+    {
+     "src": "wm/Terrace_of_houses_on_Regent's_Park_Road,_Primrose_Hill_-_geograph.org.uk_-_8242527.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Terrace_of_houses_on_Regent%27s_Park_Road%2C_Primrose_Hill_-_geograph.org.uk_-_8242527.jpg/330px-Terrace_of_houses_on_Regent%27s_Park_Road%2C_Primrose_Hill_-_geograph.org.uk_-_8242527.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Terrace_of_houses_on_Regent%27s_Park_Road%2C_Primrose_Hill_-_geograph.org.uk_-_8242527.jpg/960px-Terrace_of_houses_on_Regent%27s_Park_Road%2C_Primrose_Hill_-_geograph.org.uk_-_8242527.jpg",
+     "w": 960,
+     "h": 640,
+     "credit": "David Howard · CC BY-SA 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Terrace_of_houses_on_Regent%27s_Park_Road,_Primrose_Hill_-_geograph.org.uk_-_8242527.jpg"
     }
    ]
   },
@@ -1019,6 +1235,15 @@
      "h": 1280,
      "credit": "Cmglee · CC BY-SA 3.0",
      "url": "https://commons.wikimedia.org/wiki/File:Cmglee_London_Richmond_aerial.jpg"
+    },
+    {
+     "src": "wm/Hill_Street,_Richmond,_London.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Hill_Street%2C_Richmond%2C_London.jpg/330px-Hill_Street%2C_Richmond%2C_London.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Hill_Street%2C_Richmond%2C_London.jpg/960px-Hill_Street%2C_Richmond%2C_London.jpg",
+     "w": 960,
+     "h": 433,
+     "credit": "Brit in Seoul · CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Hill_Street,_Richmond,_London.jpg"
     }
    ]
   },
@@ -1172,6 +1397,15 @@
      "h": 720,
      "credit": "C. G. P. Grey · CC BY 2.0",
      "url": "https://commons.wikimedia.org/wiki/File:Butlers_Wharf.JPG"
+    },
+    {
+     "src": "wm/Butlers_wharf_on_the_river_Thames_in_London.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Butlers_wharf_on_the_river_Thames_in_London.jpg/330px-Butlers_wharf_on_the_river_Thames_in_London.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Butlers_wharf_on_the_river_Thames_in_London.jpg/960px-Butlers_wharf_on_the_river_Thames_in_London.jpg",
+     "w": 960,
+     "h": 720,
+     "credit": "Jon Sullivan · Public domain",
+     "url": "https://commons.wikimedia.org/wiki/File:Butlers_wharf_on_the_river_Thames_in_London.jpg"
     }
    ]
   },
@@ -1208,6 +1442,24 @@
      "w": 291,
      "h": 649,
      "credit": "Foto do seu PDF"
+    },
+    {
+     "src": "wm/Hay's_Galleria_-_September_2007.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Hay%27s_Galleria_-_September_2007.jpg/330px-Hay%27s_Galleria_-_September_2007.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Hay%27s_Galleria_-_September_2007.jpg/960px-Hay%27s_Galleria_-_September_2007.jpg",
+     "w": 960,
+     "h": 1001,
+     "credit": "Diliff · CC BY-SA 3.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Hay%27s_Galleria_-_September_2007.jpg"
+    },
+    {
+     "src": "wm/Hay's_Galleria_London_June_2016.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Hay%27s_Galleria_London_June_2016.jpg/330px-Hay%27s_Galleria_London_June_2016.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Hay%27s_Galleria_London_June_2016.jpg/960px-Hay%27s_Galleria_London_June_2016.jpg",
+     "w": 960,
+     "h": 480,
+     "credit": "King of Hearts · CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Hay%27s_Galleria_London_June_2016.jpg"
     }
    ]
   },
@@ -1244,6 +1496,33 @@
      "h": 721,
      "credit": "Doyle of London · CC BY-SA 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:Ivory_House_in_Saint_Katharine_Dock_(04).jpg"
+    },
+    {
+     "src": "wm/St_Katarine's_Docks.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/St_Katarine%27s_Docks.jpg/330px-St_Katarine%27s_Docks.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/St_Katarine%27s_Docks.jpg/960px-St_Katarine%27s_Docks.jpg",
+     "w": 960,
+     "h": 720,
+     "credit": "No machine-readable author provided. Marsupilud~commonswiki assumed (based on co · Public domain",
+     "url": "https://commons.wikimedia.org/wiki/File:St_Katarine%27s_Docks.jpg"
+    },
+    {
+     "src": "wm/St_Katharine_Dock.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/St_Katharine_Dock.jpg/330px-St_Katharine_Dock.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/St_Katharine_Dock.jpg/960px-St_Katharine_Dock.jpg",
+     "w": 960,
+     "h": 669,
+     "credit": "St. Katharine Dock Company · Public domain",
+     "url": "https://commons.wikimedia.org/wiki/File:St_Katharine_Dock.jpg"
+    },
+    {
+     "src": "wm/St_Katharine_pier_2.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/St_Katharine_pier_2.jpg/330px-St_Katharine_pier_2.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/St_Katharine_pier_2.jpg/960px-St_Katharine_pier_2.jpg",
+     "w": 960,
+     "h": 639,
+     "credit": "Cnbrb · Public domain",
+     "url": "https://commons.wikimedia.org/wiki/File:St_Katharine_pier_2.jpg"
     }
    ]
   },
@@ -1279,6 +1558,33 @@
      "h": 720,
      "credit": "IIya Kuzhekin · CC BY 3.0",
      "url": "https://commons.wikimedia.org/wiki/File:City_of_London,_London,_UK_-_panoramio_-_IIya_Kuzhekin_(37).jpg"
+    },
+    {
+     "src": "wm/London_Millenium_Bridge.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/London_Millenium_Bridge.jpg/330px-London_Millenium_Bridge.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/London_Millenium_Bridge.jpg/960px-London_Millenium_Bridge.jpg",
+     "w": 960,
+     "h": 720,
+     "credit": "AlisonW (Alison M Wheeler) · CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:London_Millenium_Bridge.jpg"
+    },
+    {
+     "src": "wm/Millennium_Bridge,_2018.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Millennium_Bridge%2C_2018.jpg/330px-Millennium_Bridge%2C_2018.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Millennium_Bridge%2C_2018.jpg/960px-Millennium_Bridge%2C_2018.jpg",
+     "w": 960,
+     "h": 640,
+     "credit": "Touarise · CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Millennium_Bridge,_2018.jpg"
+    },
+    {
+     "src": "wm/Millennium_Bridge_August_2020.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Millennium_Bridge_August_2020.jpg/330px-Millennium_Bridge_August_2020.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Millennium_Bridge_August_2020.jpg/960px-Millennium_Bridge_August_2020.jpg",
+     "w": 960,
+     "h": 720,
+     "credit": "Andybee76 · CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Millennium_Bridge_August_2020.jpg"
     }
    ]
   },
@@ -1324,6 +1630,24 @@
      "h": 720,
      "credit": "Lewis Clarke · CC BY-SA 2.0",
      "url": "https://commons.wikimedia.org/wiki/File:London_,_Lambeth_-_The_Queen%27s_Walk_-_geograph.org.uk_-_1741103.jpg"
+    },
+    {
+     "src": "wm/London_,_Lambeth_-_The_Queen's_Walk_-_geograph.org.uk_-_1741109.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/London_%2C_Lambeth_-_The_Queen%27s_Walk_-_geograph.org.uk_-_1741109.jpg/330px-London_%2C_Lambeth_-_The_Queen%27s_Walk_-_geograph.org.uk_-_1741109.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/London_%2C_Lambeth_-_The_Queen%27s_Walk_-_geograph.org.uk_-_1741109.jpg/960px-London_%2C_Lambeth_-_The_Queen%27s_Walk_-_geograph.org.uk_-_1741109.jpg",
+     "w": 960,
+     "h": 715,
+     "credit": "Lewis Clarke · CC BY-SA 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:London_,_Lambeth_-_The_Queen%27s_Walk_-_geograph.org.uk_-_1741109.jpg"
+    },
+    {
+     "src": "wm/The_Queen's_Walk_Waterfront,_Bankside,_London_-_geograph.org.uk_-_1779171.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/The_Queen%27s_Walk_Waterfront%2C_Bankside%2C_London_-_geograph.org.uk_-_1779171.jpg/330px-The_Queen%27s_Walk_Waterfront%2C_Bankside%2C_London_-_geograph.org.uk_-_1779171.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/The_Queen%27s_Walk_Waterfront%2C_Bankside%2C_London_-_geograph.org.uk_-_1779171.jpg/960px-The_Queen%27s_Walk_Waterfront%2C_Bankside%2C_London_-_geograph.org.uk_-_1779171.jpg",
+     "w": 960,
+     "h": 643,
+     "credit": "Peter Trimming · CC BY-SA 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:The_Queen%27s_Walk_Waterfront,_Bankside,_London_-_geograph.org.uk_-_1779171.jpg"
     }
    ]
   },
@@ -1400,6 +1724,15 @@
      "h": 1805,
      "credit": "Harry Mitchell · CC BY 3.0",
      "url": "https://commons.wikimedia.org/wiki/File:Civil_Service_Rifles_Memorial,_front_(3,_cropped).jpg"
+    },
+    {
+     "src": "wm/Nelson_Stair_Somerset_House_2.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Nelson_Stair_Somerset_House_2.jpg/330px-Nelson_Stair_Somerset_House_2.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Nelson_Stair_Somerset_House_2.jpg/960px-Nelson_Stair_Somerset_House_2.jpg",
+     "w": 960,
+     "h": 1707,
+     "credit": "Barabbas1312 · CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Nelson_Stair_Somerset_House_2.jpg"
     }
    ]
   },
@@ -1445,6 +1778,24 @@
      "h": 488,
      "credit": "Michael Reeve · CC BY-SA 3.0",
      "url": "https://commons.wikimedia.org/wiki/File:Entrance_to_the_Earth_Galleries_of_the_Natural_History_Museum_(London,_2002-06-07).jpg"
+    },
+    {
+     "src": "wm/NHM_Whale.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/NHM_Whale.jpg/330px-NHM_Whale.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/9/91/NHM_Whale.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "w": 850,
+     "h": 638,
+     "credit": "Murgatroyd49 · CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:NHM_Whale.jpg"
+    },
+    {
+     "src": "wm/NaturalHistoryMuseumLondon.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/NaturalHistoryMuseumLondon.jpg/330px-NaturalHistoryMuseumLondon.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/NaturalHistoryMuseumLondon.jpg/960px-NaturalHistoryMuseumLondon.jpg",
+     "w": 960,
+     "h": 1268,
+     "credit": "Etan J. Tal · CC BY-SA 3.0",
+     "url": "https://commons.wikimedia.org/wiki/File:NaturalHistoryMuseumLondon.jpg"
     }
    ]
   },
@@ -1471,6 +1822,42 @@
      "h": 720,
      "credit": "Matt Brown · CC BY 2.0",
      "url": "https://commons.wikimedia.org/wiki/File:The_Outernet_facade.jpg"
+    },
+    {
+     "src": "wm/Outernet_London,_Tottenham_Court_Road,_July_2023_05.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Outernet_London%2C_Tottenham_Court_Road%2C_July_2023_05.jpg/330px-Outernet_London%2C_Tottenham_Court_Road%2C_July_2023_05.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Outernet_London%2C_Tottenham_Court_Road%2C_July_2023_05.jpg/960px-Outernet_London%2C_Tottenham_Court_Road%2C_July_2023_05.jpg",
+     "w": 960,
+     "h": 1280,
+     "credit": "No Swan So Fine · CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Outernet_London,_Tottenham_Court_Road,_July_2023_05.jpg"
+    },
+    {
+     "src": "wm/Outernet_London,_Tottenham_Court_Road,_July_2023_14.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Outernet_London%2C_Tottenham_Court_Road%2C_July_2023_14.jpg/330px-Outernet_London%2C_Tottenham_Court_Road%2C_July_2023_14.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Outernet_London%2C_Tottenham_Court_Road%2C_July_2023_14.jpg/960px-Outernet_London%2C_Tottenham_Court_Road%2C_July_2023_14.jpg",
+     "w": 960,
+     "h": 1280,
+     "credit": "No Swan So Fine · CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Outernet_London,_Tottenham_Court_Road,_July_2023_14.jpg"
+    },
+    {
+     "src": "wm/Outernet_London,_Tottenham_Court_Road,_July_2023_01.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Outernet_London%2C_Tottenham_Court_Road%2C_July_2023_01.jpg/330px-Outernet_London%2C_Tottenham_Court_Road%2C_July_2023_01.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Outernet_London%2C_Tottenham_Court_Road%2C_July_2023_01.jpg/960px-Outernet_London%2C_Tottenham_Court_Road%2C_July_2023_01.jpg",
+     "w": 960,
+     "h": 1280,
+     "credit": "No Swan So Fine · CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Outernet_London,_Tottenham_Court_Road,_July_2023_01.jpg"
+    },
+    {
+     "src": "wm/Outernet_London,_Tottenham_Court_Road,_July_2023_07.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Outernet_London%2C_Tottenham_Court_Road%2C_July_2023_07.jpg/330px-Outernet_London%2C_Tottenham_Court_Road%2C_July_2023_07.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Outernet_London%2C_Tottenham_Court_Road%2C_July_2023_07.jpg/960px-Outernet_London%2C_Tottenham_Court_Road%2C_July_2023_07.jpg",
+     "w": 960,
+     "h": 1280,
+     "credit": "No Swan So Fine · CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Outernet_London,_Tottenham_Court_Road,_July_2023_07.jpg"
     }
    ]
   },
@@ -1639,6 +2026,15 @@
      "h": 720,
      "credit": "Misterweiss at English Wikipedia · Public domain",
      "url": "https://commons.wikimedia.org/wiki/File:Eye_Pod_1.jpg"
+    },
+    {
+     "src": "wm/InsidetheLondonEye.JPG",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/InsidetheLondonEye.JPG/330px-InsidetheLondonEye.JPG",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/InsidetheLondonEye.JPG/960px-InsidetheLondonEye.JPG",
+     "w": 960,
+     "h": 1280,
+     "credit": "Sauron9 at English Wikipedia · Public domain",
+     "url": "https://commons.wikimedia.org/wiki/File:InsidetheLondonEye.JPG"
     }
    ]
   },
@@ -1809,6 +2205,15 @@
      "h": 723,
      "credit": "Andy Li · CC0",
      "url": "https://commons.wikimedia.org/wiki/File:20_Fenchurch_Street_viewed_from_The_Garden_at_120_2026-09-22_(1).jpg"
+    },
+    {
+     "src": "wm/The_Garden_at_120,_London_2026-09-22_(3).jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/The_Garden_at_120%2C_London_2026-09-22_%283%29.jpg/330px-The_Garden_at_120%2C_London_2026-09-22_%283%29.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/The_Garden_at_120%2C_London_2026-09-22_%283%29.jpg/960px-The_Garden_at_120%2C_London_2026-09-22_%283%29.jpg",
+     "w": 960,
+     "h": 723,
+     "credit": "Andy Li · CC0",
+     "url": "https://commons.wikimedia.org/wiki/File:The_Garden_at_120,_London_2026-09-22_(3).jpg"
     }
    ]
   },
@@ -1850,6 +2255,24 @@
      "h": 720,
      "credit": "Romazur · CC BY-SA 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:East_London_cable_car.jpg"
+    },
+    {
+     "src": "wm/Emirates_Air_Line_Cable_Car.JPG",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Emirates_Air_Line_Cable_Car.JPG/330px-Emirates_Air_Line_Cable_Car.JPG",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Emirates_Air_Line_Cable_Car.JPG/960px-Emirates_Air_Line_Cable_Car.JPG",
+     "w": 960,
+     "h": 720,
+     "credit": "PaddyBriggs · CC BY-SA 3.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Emirates_Air_Line_Cable_Car.JPG"
+    },
+    {
+     "src": "wm/Emirates_Air_Line_gondolas_24_May_2012.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Emirates_Air_Line_gondolas_24_May_2012.jpg/330px-Emirates_Air_Line_gondolas_24_May_2012.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Emirates_Air_Line_gondolas_24_May_2012.jpg/960px-Emirates_Air_Line_gondolas_24_May_2012.jpg",
+     "w": 960,
+     "h": 580,
+     "credit": "Nick Cooper. · CC BY-SA 3.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Emirates_Air_Line_gondolas_24_May_2012.jpg"
     }
    ]
   },
@@ -1900,6 +2323,15 @@
      "h": 639,
      "credit": "Michael Gaylard from Horsham, UK · CC BY 2.0",
      "url": "https://commons.wikimedia.org/wiki/File:Chelsea_Bridge_to_Waterloo_-_Uber_Boat_Passing_Palace_Of_Westminster-0808_copy_(52028989777).jpg"
+    },
+    {
+     "src": "wm/Earth_Clipper_on_The_Thames.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Earth_Clipper_on_The_Thames.jpg/330px-Earth_Clipper_on_The_Thames.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Earth_Clipper_on_The_Thames.jpg/960px-Earth_Clipper_on_The_Thames.jpg",
+     "w": 960,
+     "h": 456,
+     "credit": "Tim Sheerman-Chase · CC BY 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Earth_Clipper_on_The_Thames.jpg"
     }
    ]
   },
@@ -1941,6 +2373,24 @@
      "w": 708,
      "h": 1000,
      "credit": "Foto do seu PDF"
+    },
+    {
+     "src": "wm/Hyde_Park_Winter_Wonderland_2011_-_19.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Hyde_Park_Winter_Wonderland_2011_-_19.jpg/330px-Hyde_Park_Winter_Wonderland_2011_-_19.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Hyde_Park_Winter_Wonderland_2011_-_19.jpg/960px-Hyde_Park_Winter_Wonderland_2011_-_19.jpg",
+     "w": 960,
+     "h": 636,
+     "credit": "Garry Knight · CC BY-SA 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Hyde_Park_Winter_Wonderland_2011_-_19.jpg"
+    },
+    {
+     "src": "wm/Hyde_Park_Winter_Wonderland_2011_-_35.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Hyde_Park_Winter_Wonderland_2011_-_35.jpg/330px-Hyde_Park_Winter_Wonderland_2011_-_35.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Hyde_Park_Winter_Wonderland_2011_-_35.jpg/960px-Hyde_Park_Winter_Wonderland_2011_-_35.jpg",
+     "w": 960,
+     "h": 636,
+     "credit": "Garry Knight · CC BY-SA 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Hyde_Park_Winter_Wonderland_2011_-_35.jpg"
     }
    ]
   },
@@ -2047,6 +2497,24 @@
      "h": 1438,
      "credit": "Edison McCullen · CC BY-SA 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:St_Katharine_Docks_Marina.jpg"
+    },
+    {
+     "src": "wm/St_Katharine_Docks_^_the_Royal_Barge,_Wapping_-_geograph.org.uk_-_4291624.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/St_Katharine_Docks_%5E_the_Royal_Barge%2C_Wapping_-_geograph.org.uk_-_4291624.jpg/330px-St_Katharine_Docks_%5E_the_Royal_Barge%2C_Wapping_-_geograph.org.uk_-_4291624.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/St_Katharine_Docks_%5E_the_Royal_Barge%2C_Wapping_-_geograph.org.uk_-_4291624.jpg/960px-St_Katharine_Docks_%5E_the_Royal_Barge%2C_Wapping_-_geograph.org.uk_-_4291624.jpg",
+     "w": 960,
+     "h": 720,
+     "credit": "Colin Park · CC BY-SA 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:St_Katharine_Docks_%5E_the_Royal_Barge,_Wapping_-_geograph.org.uk_-_4291624.jpg"
+    },
+    {
+     "src": "wm/St_Katharine_Dock_-_geograph.org.uk_-_2200858.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/St_Katharine_Dock_-_geograph.org.uk_-_2200858.jpg/330px-St_Katharine_Dock_-_geograph.org.uk_-_2200858.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/St_Katharine_Dock_-_geograph.org.uk_-_2200858.jpg/960px-St_Katharine_Dock_-_geograph.org.uk_-_2200858.jpg",
+     "w": 960,
+     "h": 640,
+     "credit": "Steve Daniels · CC BY-SA 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:St_Katharine_Dock_-_geograph.org.uk_-_2200858.jpg"
     }
    ]
   },
@@ -2265,6 +2733,24 @@
      "h": 480,
      "credit": "Chris Allen · CC BY-SA 2.0",
      "url": "https://commons.wikimedia.org/wiki/File:Granary_Square,_King%27s_Cross_-_geograph.org.uk_-_3666865.jpg"
+    },
+    {
+     "src": "wm/King's_Cross,_Granary_Square_and_Central_St_Martins_-_geograph.org.uk_-_5808647.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/King%27s_Cross%2C_Granary_Square_and_Central_St_Martins_-_geograph.org.uk_-_5808647.jpg/330px-King%27s_Cross%2C_Granary_Square_and_Central_St_Martins_-_geograph.org.uk_-_5808647.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/King%27s_Cross%2C_Granary_Square_and_Central_St_Martins_-_geograph.org.uk_-_5808647.jpg/960px-King%27s_Cross%2C_Granary_Square_and_Central_St_Martins_-_geograph.org.uk_-_5808647.jpg",
+     "w": 960,
+     "h": 640,
+     "credit": "John Sutton · CC BY-SA 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:King%27s_Cross,_Granary_Square_and_Central_St_Martins_-_geograph.org.uk_-_5808647.jpg"
+    },
+    {
+     "src": "wm/Granary_Square_fountains,_King's_Cross_-_geograph.org.uk_-_7736852.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Granary_Square_fountains%2C_King%27s_Cross_-_geograph.org.uk_-_7736852.jpg/330px-Granary_Square_fountains%2C_King%27s_Cross_-_geograph.org.uk_-_7736852.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Granary_Square_fountains%2C_King%27s_Cross_-_geograph.org.uk_-_7736852.jpg/960px-Granary_Square_fountains%2C_King%27s_Cross_-_geograph.org.uk_-_7736852.jpg",
+     "w": 960,
+     "h": 640,
+     "credit": "Stephen McKay · CC BY-SA 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Granary_Square_fountains,_King%27s_Cross_-_geograph.org.uk_-_7736852.jpg"
     }
    ]
   },
@@ -2460,6 +2946,15 @@
      "h": 720,
      "credit": "Elliott Brown · CC BY-SA 2.0",
      "url": "https://commons.wikimedia.org/wiki/File:The_South_Bank,_London_-_Queen_Elizabeth_Hall_-_Undercroft_graffiti.jpg"
+    },
+    {
+     "src": "wm/Southbank_Centre_-_The_Overture.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Southbank_Centre_-_The_Overture.jpg/330px-Southbank_Centre_-_The_Overture.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Southbank_Centre_-_The_Overture.jpg/960px-Southbank_Centre_-_The_Overture.jpg",
+     "w": 960,
+     "h": 640,
+     "credit": "Opringle at English Wikipedia · Public domain",
+     "url": "https://commons.wikimedia.org/wiki/File:Southbank_Centre_-_The_Overture.jpg"
     }
    ]
   },
@@ -2495,6 +2990,33 @@
      "w": 399,
      "h": 643,
      "credit": "Foto do seu PDF"
+    },
+    {
+     "src": "wm/Ever_After_Garden,_Grosvenor_Square_2024-11-22.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Ever_After_Garden%2C_Grosvenor_Square_2024-11-22.jpg/330px-Ever_After_Garden%2C_Grosvenor_Square_2024-11-22.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Ever_After_Garden%2C_Grosvenor_Square_2024-11-22.jpg/960px-Ever_After_Garden%2C_Grosvenor_Square_2024-11-22.jpg",
+     "w": 960,
+     "h": 464,
+     "credit": "Matt Brown · CC BY 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Ever_After_Garden,_Grosvenor_Square_2024-11-22.jpg"
+    },
+    {
+     "src": "wm/Ever_After_garden_at_dusk,_Grosvenor_Square_2024-11-22.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Ever_After_garden_at_dusk%2C_Grosvenor_Square_2024-11-22.jpg/330px-Ever_After_garden_at_dusk%2C_Grosvenor_Square_2024-11-22.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Ever_After_garden_at_dusk%2C_Grosvenor_Square_2024-11-22.jpg/960px-Ever_After_garden_at_dusk%2C_Grosvenor_Square_2024-11-22.jpg",
+     "w": 960,
+     "h": 720,
+     "credit": "Matt Brown · CC BY 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Ever_After_garden_at_dusk,_Grosvenor_Square_2024-11-22.jpg"
+    },
+    {
+     "src": "wm/Ever_After_Garden_at_Grosvenor_Square_London.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Ever_After_Garden_at_Grosvenor_Square_London.jpg/330px-Ever_After_Garden_at_Grosvenor_Square_London.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Ever_After_Garden_at_Grosvenor_Square_London.jpg/960px-Ever_After_Garden_at_Grosvenor_Square_London.jpg",
+     "w": 960,
+     "h": 657,
+     "credit": "Loco Steve · CC BY-SA 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Ever_After_Garden_at_Grosvenor_Square_London.jpg"
     }
    ]
   },
@@ -2545,6 +3067,24 @@
      "h": 720,
      "credit": "Eddie Johnston · CC BY-SA 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:Davies_Exploration_House_Kew_Gardens.jpg"
+    },
+    {
+     "src": "wm/Henry_Moore_Sculpture,_Kew_Gardens.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Henry_Moore_Sculpture%2C_Kew_Gardens.jpg/330px-Henry_Moore_Sculpture%2C_Kew_Gardens.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Henry_Moore_Sculpture%2C_Kew_Gardens.jpg/960px-Henry_Moore_Sculpture%2C_Kew_Gardens.jpg",
+     "w": 960,
+     "h": 1440,
+     "credit": "12121343A · CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Henry_Moore_Sculpture,_Kew_Gardens.jpg"
+    },
+    {
+     "src": "wm/Kew_Gardens,_London_Borough_of_Richmond_upon_Thames,_TW9_(3039724552).jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Kew_Gardens%2C_London_Borough_of_Richmond_upon_Thames%2C_TW9_%283039724552%29.jpg/330px-Kew_Gardens%2C_London_Borough_of_Richmond_upon_Thames%2C_TW9_%283039724552%29.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Kew_Gardens%2C_London_Borough_of_Richmond_upon_Thames%2C_TW9_%283039724552%29.jpg/960px-Kew_Gardens%2C_London_Borough_of_Richmond_upon_Thames%2C_TW9_%283039724552%29.jpg",
+     "w": 960,
+     "h": 720,
+     "credit": "Ewan Munro from London, UK · CC BY-SA 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Kew_Gardens,_London_Borough_of_Richmond_upon_Thames,_TW9_(3039724552).jpg"
     }
    ]
   },
@@ -2677,6 +3217,24 @@
      "h": 784,
      "credit": "Martin Addison · CC BY-SA 2.0",
      "url": "https://commons.wikimedia.org/wiki/File:John_Lewis,_Oxford_Street_-_geograph.org.uk_-_3793086.jpg"
+    },
+    {
+     "src": "wm/John_Lewis,_Oxford_Street_2008-10-23.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/John_Lewis%2C_Oxford_Street_2008-10-23.jpg/330px-John_Lewis%2C_Oxford_Street_2008-10-23.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/John_Lewis%2C_Oxford_Street_2008-10-23.jpg/960px-John_Lewis%2C_Oxford_Street_2008-10-23.jpg",
+     "w": 960,
+     "h": 1280,
+     "credit": "Mark Hillary · CC BY 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:John_Lewis,_Oxford_Street_2008-10-23.jpg"
+    },
+    {
+     "src": "wm/Oxford_Street,_John_Lewis_after_pedestrianisation.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Oxford_Street%2C_John_Lewis_after_pedestrianisation.jpg/330px-Oxford_Street%2C_John_Lewis_after_pedestrianisation.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Oxford_Street%2C_John_Lewis_after_pedestrianisation.jpg/960px-Oxford_Street%2C_John_Lewis_after_pedestrianisation.jpg",
+     "w": 960,
+     "h": 640,
+     "credit": "Aubrey · CC BY 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Oxford_Street,_John_Lewis_after_pedestrianisation.jpg"
     }
    ]
   },
@@ -2700,6 +3258,42 @@
      "h": 637,
      "credit": "snowpea&bokchoi · CC BY 2.0",
      "url": "https://commons.wikimedia.org/wiki/File:Annapurna_Naan.jpg"
+    },
+    {
+     "src": "wm/Dishoom_King's_Cross_interior_2025-03-17.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Dishoom_King%27s_Cross_interior_2025-03-17.jpg/330px-Dishoom_King%27s_Cross_interior_2025-03-17.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Dishoom_King%27s_Cross_interior_2025-03-17.jpg/960px-Dishoom_King%27s_Cross_interior_2025-03-17.jpg",
+     "w": 960,
+     "h": 1707,
+     "credit": "Eden, Janine and Jim · CC BY 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Dishoom_King%27s_Cross_interior_2025-03-17.jpg"
+    },
+    {
+     "src": "wm/Dishoom_breakfast.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Dishoom_breakfast.jpg/330px-Dishoom_breakfast.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Dishoom_breakfast.jpg/960px-Dishoom_breakfast.jpg",
+     "w": 960,
+     "h": 960,
+     "credit": "Scott Dexter · CC BY-SA 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Dishoom_breakfast.jpg"
+    },
+    {
+     "src": "wm/Dishoom_Paneer_Tikka.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Dishoom_Paneer_Tikka.jpg/330px-Dishoom_Paneer_Tikka.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Dishoom_Paneer_Tikka.jpg/960px-Dishoom_Paneer_Tikka.jpg",
+     "w": 960,
+     "h": 720,
+     "credit": "SuVaM Epicure · CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Dishoom_Paneer_Tikka.jpg"
+    },
+    {
+     "src": "wm/Downstairs_at_Dishoom_King's_Cross_2025-03-17.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Downstairs_at_Dishoom_King%27s_Cross_2025-03-17.jpg/330px-Downstairs_at_Dishoom_King%27s_Cross_2025-03-17.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Downstairs_at_Dishoom_King%27s_Cross_2025-03-17.jpg/960px-Downstairs_at_Dishoom_King%27s_Cross_2025-03-17.jpg",
+     "w": 960,
+     "h": 540,
+     "credit": "Eden, Janine and Jim · CC BY 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Downstairs_at_Dishoom_King%27s_Cross_2025-03-17.jpg"
     }
    ]
   },
@@ -2741,6 +3335,24 @@
      "h": 682,
      "credit": "Maggie Jones from London, England · Public domain",
      "url": "https://commons.wikimedia.org/wiki/File:Poppies_Fish_%26_Chips._(6595916495).jpg"
+    },
+    {
+     "src": "wm/View_of_Poppies_Fish_^_Chips_from_Hawley_Crescent_-_geograph.org.uk_-_5425614.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/View_of_Poppies_Fish_%5E_Chips_from_Hawley_Crescent_-_geograph.org.uk_-_5425614.jpg/330px-View_of_Poppies_Fish_%5E_Chips_from_Hawley_Crescent_-_geograph.org.uk_-_5425614.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/View_of_Poppies_Fish_%5E_Chips_from_Hawley_Crescent_-_geograph.org.uk_-_5425614.jpg/960px-View_of_Poppies_Fish_%5E_Chips_from_Hawley_Crescent_-_geograph.org.uk_-_5425614.jpg",
+     "w": 960,
+     "h": 643,
+     "credit": "Robert Lamb · CC BY-SA 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:View_of_Poppies_Fish_%5E_Chips_from_Hawley_Crescent_-_geograph.org.uk_-_5425614.jpg"
+    },
+    {
+     "src": "wm/Poppies_Fish_&_Chips_6-8_Hanbury_Street_2015-05-18.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Poppies_Fish_%26_Chips_6-8_Hanbury_Street_2015-05-18.jpg/330px-Poppies_Fish_%26_Chips_6-8_Hanbury_Street_2015-05-18.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Poppies_Fish_%26_Chips_6-8_Hanbury_Street_2015-05-18.jpg/960px-Poppies_Fish_%26_Chips_6-8_Hanbury_Street_2015-05-18.jpg",
+     "w": 960,
+     "h": 1707,
+     "credit": "terencechisholm · CC BY 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Poppies_Fish_%26_Chips_6-8_Hanbury_Street_2015-05-18.jpg"
     }
    ]
   },
@@ -2764,6 +3376,42 @@
      "w": 384,
      "h": 377,
      "credit": "Foto do seu PDF"
+    },
+    {
+     "src": "wm/Churchill_Arms,_Kensington,_W8_(7459617058).jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/Churchill_Arms%2C_Kensington%2C_W8_%287459617058%29.jpg/330px-Churchill_Arms%2C_Kensington%2C_W8_%287459617058%29.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/Churchill_Arms%2C_Kensington%2C_W8_%287459617058%29.jpg/960px-Churchill_Arms%2C_Kensington%2C_W8_%287459617058%29.jpg",
+     "w": 960,
+     "h": 640,
+     "credit": "Ewan Munro from London, UK · CC BY-SA 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Churchill_Arms,_Kensington,_W8_(7459617058).jpg"
+    },
+    {
+     "src": "wm/The_Churchill_Arms,_Kensington_Church_Street_-_geograph.org.uk_-_5233052.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/The_Churchill_Arms%2C_Kensington_Church_Street_-_geograph.org.uk_-_5233052.jpg/330px-The_Churchill_Arms%2C_Kensington_Church_Street_-_geograph.org.uk_-_5233052.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/The_Churchill_Arms%2C_Kensington_Church_Street_-_geograph.org.uk_-_5233052.jpg/960px-The_Churchill_Arms%2C_Kensington_Church_Street_-_geograph.org.uk_-_5233052.jpg",
+     "w": 960,
+     "h": 640,
+     "credit": "Oast House Archive · CC BY-SA 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:The_Churchill_Arms,_Kensington_Church_Street_-_geograph.org.uk_-_5233052.jpg"
+    },
+    {
+     "src": "wm/The_Churchill_Arms,_Kensington_Church_Street_-_geograph.org.uk_-_5233051.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/The_Churchill_Arms%2C_Kensington_Church_Street_-_geograph.org.uk_-_5233051.jpg/330px-The_Churchill_Arms%2C_Kensington_Church_Street_-_geograph.org.uk_-_5233051.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/The_Churchill_Arms%2C_Kensington_Church_Street_-_geograph.org.uk_-_5233051.jpg/960px-The_Churchill_Arms%2C_Kensington_Church_Street_-_geograph.org.uk_-_5233051.jpg",
+     "w": 960,
+     "h": 640,
+     "credit": "Oast House Archive · CC BY-SA 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:The_Churchill_Arms,_Kensington_Church_Street_-_geograph.org.uk_-_5233051.jpg"
+    },
+    {
+     "src": "wm/The_Churchill_Arms,_Kensington_Church_Street_-_geograph.org.uk_-_5233358.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/The_Churchill_Arms%2C_Kensington_Church_Street_-_geograph.org.uk_-_5233358.jpg/330px-The_Churchill_Arms%2C_Kensington_Church_Street_-_geograph.org.uk_-_5233358.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/The_Churchill_Arms%2C_Kensington_Church_Street_-_geograph.org.uk_-_5233358.jpg/960px-The_Churchill_Arms%2C_Kensington_Church_Street_-_geograph.org.uk_-_5233358.jpg",
+     "w": 960,
+     "h": 720,
+     "credit": "Oast House Archive · CC BY-SA 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:The_Churchill_Arms,_Kensington_Church_Street_-_geograph.org.uk_-_5233358.jpg"
     }
    ]
   },
@@ -2837,6 +3485,15 @@
      "h": 720,
      "credit": "DiscoA340 · CC BY-SA 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:Henrietta_Street,_London_(August_2023)_01.jpg"
+    },
+    {
+     "src": "wm/Flat_Iron_Steak_-_Flat_Iron_2025-05-12.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Flat_Iron_Steak_-_Flat_Iron_2025-05-12.jpg/330px-Flat_Iron_Steak_-_Flat_Iron_2025-05-12.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Flat_Iron_Steak_-_Flat_Iron_2025-05-12.jpg/960px-Flat_Iron_Steak_-_Flat_Iron_2025-05-12.jpg",
+     "w": 960,
+     "h": 647,
+     "credit": "Andy Li · CC0",
+     "url": "https://commons.wikimedia.org/wiki/File:Flat_Iron_Steak_-_Flat_Iron_2025-05-12.jpg"
     }
    ]
   },
@@ -2863,6 +3520,15 @@
      "h": 640,
      "credit": "Bahnfrend · CC BY-SA 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:Nando%27s_Carousel_Westfield,_2025_(01).jpg"
+    },
+    {
+     "src": "wm/PERinaise_Classic_Burger_+_Reg_PERi-PERi_Chips_+_Drink,_Nando's_Karawara,_2026_(01).jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/PERinaise_Classic_Burger_%2B_Reg_PERi-PERi_Chips_%2B_Drink%2C_Nando%27s_Karawara%2C_2026_%2801%29.jpg/330px-PERinaise_Classic_Burger_%2B_Reg_PERi-PERi_Chips_%2B_Drink%2C_Nando%27s_Karawara%2C_2026_%2801%29.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/PERinaise_Classic_Burger_%2B_Reg_PERi-PERi_Chips_%2B_Drink%2C_Nando%27s_Karawara%2C_2026_%2801%29.jpg/960px-PERinaise_Classic_Burger_%2B_Reg_PERi-PERi_Chips_%2B_Drink%2C_Nando%27s_Karawara%2C_2026_%2801%29.jpg",
+     "w": 960,
+     "h": 960,
+     "credit": "Bahnfrend · CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:PERinaise_Classic_Burger_%2B_Reg_PERi-PERi_Chips_%2B_Drink,_Nando%27s_Karawara,_2026_(01).jpg"
     }
    ]
   },
@@ -2889,6 +3555,33 @@
      "h": 1438,
      "credit": "Carrie Kellenberger from Banciao, Taiwan · CC BY 2.0",
      "url": "https://commons.wikimedia.org/wiki/File:The_Faceless_Dog_Statue_at_Sketch_Restaurant_(6249317594).jpg"
+    },
+    {
+     "src": "wm/9,_Conduit_Street_W1.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/9%2C_Conduit_Street_W1.jpg/330px-9%2C_Conduit_Street_W1.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/9%2C_Conduit_Street_W1.jpg/960px-9%2C_Conduit_Street_W1.jpg",
+     "w": 960,
+     "h": 1280,
+     "credit": "Gbear605 · CC BY-SA 3.0",
+     "url": "https://commons.wikimedia.org/wiki/File:9,_Conduit_Street_W1.jpg"
+    },
+    {
+     "src": "wm/Sketch,_Mayfair,_W1_(2711095325).jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Sketch%2C_Mayfair%2C_W1_%282711095325%29.jpg/330px-Sketch%2C_Mayfair%2C_W1_%282711095325%29.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Sketch%2C_Mayfair%2C_W1_%282711095325%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "w": 960,
+     "h": 1280,
+     "credit": "Ewan Munro from London, UK · CC BY-SA 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Sketch,_Mayfair,_W1_(2711095325).jpg"
+    },
+    {
+     "src": "wm/View_of_the_dog_statue_on_the_wall_of_the_Sketch_tea_room-cocktail_bar_on_Conduit_Street_-_geograph.org.uk_-_5200254.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/View_of_the_dog_statue_on_the_wall_of_the_Sketch_tea_room-cocktail_bar_on_Conduit_Street_-_geograph.org.uk_-_5200254.jpg/330px-View_of_the_dog_statue_on_the_wall_of_the_Sketch_tea_room-cocktail_bar_on_Conduit_Street_-_geograph.org.uk_-_5200254.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/View_of_the_dog_statue_on_the_wall_of_the_Sketch_tea_room-cocktail_bar_on_Conduit_Street_-_geograph.org.uk_-_5200254.jpg/960px-View_of_the_dog_statue_on_the_wall_of_the_Sketch_tea_room-cocktail_bar_on_Conduit_Street_-_geograph.org.uk_-_5200254.jpg",
+     "w": 960,
+     "h": 643,
+     "credit": "Robert Lamb · CC BY-SA 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:View_of_the_dog_statue_on_the_wall_of_the_Sketch_tea_room-cocktail_bar_on_Conduit_Street_-_geograph.org.uk_-_5200254.jpg"
     }
    ]
   },
@@ -2924,6 +3617,15 @@
      "h": 896,
      "credit": "Lonpicman · CC BY-SA 3.0",
      "url": "https://commons.wikimedia.org/wiki/File:HeronTower,_Bishopsgate._Construction_May_2008.jpg"
+    },
+    {
+     "src": "wm/Heron_Tower,_London.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Heron_Tower%2C_London.jpg/330px-Heron_Tower%2C_London.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Heron_Tower%2C_London.jpg/960px-Heron_Tower%2C_London.jpg",
+     "w": 960,
+     "h": 1280,
+     "credit": "Javi Vte Rejas · CC BY 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Heron_Tower,_London.jpg"
     }
    ]
   },
@@ -3000,6 +3702,33 @@
      "h": 1280,
      "credit": "No Swan So Fine · CC BY-SA 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:29_Great_Windmill_Street,_Soho,_July_2021.jpg"
+    },
+    {
+     "src": "wm/View_down_Great_Windmill_Street_from_Brewer_Street_-_geograph.org.uk_-_6235558.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/View_down_Great_Windmill_Street_from_Brewer_Street_-_geograph.org.uk_-_6235558.jpg/330px-View_down_Great_Windmill_Street_from_Brewer_Street_-_geograph.org.uk_-_6235558.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/View_down_Great_Windmill_Street_from_Brewer_Street_-_geograph.org.uk_-_6235558.jpg/960px-View_down_Great_Windmill_Street_from_Brewer_Street_-_geograph.org.uk_-_6235558.jpg",
+     "w": 960,
+     "h": 643,
+     "credit": "Robert Lamb · CC BY-SA 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:View_down_Great_Windmill_Street_from_Brewer_Street_-_geograph.org.uk_-_6235558.jpg"
+    },
+    {
+     "src": "wm/View_up_Great_Windmill_Street_from_Coventry_Street_-_geograph.org.uk_-_3981551.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/View_up_Great_Windmill_Street_from_Coventry_Street_-_geograph.org.uk_-_3981551.jpg/330px-View_up_Great_Windmill_Street_from_Coventry_Street_-_geograph.org.uk_-_3981551.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/View_up_Great_Windmill_Street_from_Coventry_Street_-_geograph.org.uk_-_3981551.jpg/960px-View_up_Great_Windmill_Street_from_Coventry_Street_-_geograph.org.uk_-_3981551.jpg",
+     "w": 960,
+     "h": 643,
+     "credit": "Robert Lamb · CC BY-SA 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:View_up_Great_Windmill_Street_from_Coventry_Street_-_geograph.org.uk_-_3981551.jpg"
+    },
+    {
+     "src": "wm/Soho_snowman_Christmas_lights_Great_Windmill_Street_2024-12-03.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Soho_snowman_Christmas_lights_Great_Windmill_Street_2024-12-03.jpg/330px-Soho_snowman_Christmas_lights_Great_Windmill_Street_2024-12-03.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Soho_snowman_Christmas_lights_Great_Windmill_Street_2024-12-03.jpg/960px-Soho_snowman_Christmas_lights_Great_Windmill_Street_2024-12-03.jpg",
+     "w": 960,
+     "h": 720,
+     "credit": "Matt Brown · CC BY 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Soho_snowman_Christmas_lights_Great_Windmill_Street_2024-12-03.jpg"
     }
    ]
   },
@@ -3053,6 +3782,15 @@
      "h": 1280,
      "credit": "Mam16600 for Tripyana (tripyana.com) · CC BY 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:Black_cab_and_a_Mercedes_beside_the_Trafalgar_Square_lions,_London_(Tripyana).jpg"
+    },
+    {
+     "src": "wm/London_,_Westminster_-_Trafalgar_Square_Lion_-_geograph.org.uk_-_2050013.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/London_%2C_Westminster_-_Trafalgar_Square_Lion_-_geograph.org.uk_-_2050013.jpg/330px-London_%2C_Westminster_-_Trafalgar_Square_Lion_-_geograph.org.uk_-_2050013.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/London_%2C_Westminster_-_Trafalgar_Square_Lion_-_geograph.org.uk_-_2050013.jpg/960px-London_%2C_Westminster_-_Trafalgar_Square_Lion_-_geograph.org.uk_-_2050013.jpg",
+     "w": 960,
+     "h": 638,
+     "credit": "Lewis Clarke · CC BY-SA 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:London_,_Westminster_-_Trafalgar_Square_Lion_-_geograph.org.uk_-_2050013.jpg"
     }
    ]
   },
@@ -3088,6 +3826,33 @@
      "h": 720,
      "credit": "Ian Muttoo from Mississauga, Canada · CC BY-SA 2.0",
      "url": "https://commons.wikimedia.org/wiki/File:Leicester_Square,_London.jpg"
+    },
+    {
+     "src": "wm/Empire_Cinema,_Leicester_Square_-_geograph.org.uk_-_3102729.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Empire_Cinema%2C_Leicester_Square_-_geograph.org.uk_-_3102729.jpg/330px-Empire_Cinema%2C_Leicester_Square_-_geograph.org.uk_-_3102729.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Empire_Cinema%2C_Leicester_Square_-_geograph.org.uk_-_3102729.jpg/960px-Empire_Cinema%2C_Leicester_Square_-_geograph.org.uk_-_3102729.jpg",
+     "w": 960,
+     "h": 720,
+     "credit": "Paul Gillett · CC BY-SA 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Empire_Cinema,_Leicester_Square_-_geograph.org.uk_-_3102729.jpg"
+    },
+    {
+     "src": "wm/Empire_Theatre_and_Queens_House,_Leicester_Square_-_geograph.org.uk_-_1732768.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Empire_Theatre_and_Queens_House%2C_Leicester_Square_-_geograph.org.uk_-_1732768.jpg/330px-Empire_Theatre_and_Queens_House%2C_Leicester_Square_-_geograph.org.uk_-_1732768.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Empire_Theatre_and_Queens_House%2C_Leicester_Square_-_geograph.org.uk_-_1732768.jpg/960px-Empire_Theatre_and_Queens_House%2C_Leicester_Square_-_geograph.org.uk_-_1732768.jpg",
+     "w": 960,
+     "h": 720,
+     "credit": "Ruth Sharville · CC BY-SA 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Empire_Theatre_and_Queens_House,_Leicester_Square_-_geograph.org.uk_-_1732768.jpg"
+    },
+    {
+     "src": "wm/Empire_at_Leicester_Square_London.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Empire_at_Leicester_Square_London.jpg/330px-Empire_at_Leicester_Square_London.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Empire_at_Leicester_Square_London.jpg/960px-Empire_at_Leicester_Square_London.jpg",
+     "w": 960,
+     "h": 720,
+     "credit": "Jeff no · Public domain",
+     "url": "https://commons.wikimedia.org/wiki/File:Empire_at_Leicester_Square_London.jpg"
     }
    ]
   },
@@ -3179,6 +3944,24 @@
      "h": 720,
      "credit": "Adesile · CC BY-SA 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:ATP_World_Tour_Final_Tennis_at_The_02_Arena_London.jpg"
+    },
+    {
+     "src": "wm/London,_The_O2,_The_Wall_Live,_2011-05-12_(07).jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/London%2C_The_O2%2C_The_Wall_Live%2C_2011-05-12_%2807%29.jpg/330px-London%2C_The_O2%2C_The_Wall_Live%2C_2011-05-12_%2807%29.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/London%2C_The_O2%2C_The_Wall_Live%2C_2011-05-12_%2807%29.jpg/960px-London%2C_The_O2%2C_The_Wall_Live%2C_2011-05-12_%2807%29.jpg",
+     "w": 960,
+     "h": 720,
+     "credit": "Phil Guest from Bournemouth, UK · CC BY-SA 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:London,_The_O2,_The_Wall_Live,_2011-05-12_(07).jpg"
+    },
+    {
+     "src": "wm/Metallica_Live_at_The_O2_London_22_October_2017.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Metallica_Live_at_The_O2_London_22_October_2017.jpg/330px-Metallica_Live_at_The_O2_London_22_October_2017.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Metallica_Live_at_The_O2_London_22_October_2017.jpg/960px-Metallica_Live_at_The_O2_London_22_October_2017.jpg",
+     "w": 960,
+     "h": 720,
+     "credit": "Kreepin Deth · CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Metallica_Live_at_The_O2_London_22_October_2017.jpg"
     }
    ]
   },
@@ -3232,6 +4015,15 @@
      "h": 1125,
      "credit": "Briantist at English Wikipedia · Public domain",
      "url": "https://commons.wikimedia.org/wiki/File:Broadcasting_House_and_Egton_Wing_II.jpg"
+    },
+    {
+     "src": "wm/Prospero_and_Ariel_(94216050).jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Prospero_and_Ariel_%2894216050%29.jpg/330px-Prospero_and_Ariel_%2894216050%29.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Prospero_and_Ariel_%2894216050%29.jpg/960px-Prospero_and_Ariel_%2894216050%29.jpg",
+     "w": 960,
+     "h": 1463,
+     "credit": "Mike Knell from Zürich, Switzerland · CC BY-SA 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Prospero_and_Ariel_(94216050).jpg"
     }
    ]
   }
@@ -3340,7 +4132,26 @@
    "desc": "Crumble quentinho de frutas com creme (custard) e coberturas — tem barraca aqui e no Borough.",
    "price": "~£7",
    "where": "Humble Crumble",
-   "photos": []
+   "photos": [
+    {
+     "src": "wm/Apple_Crumble_&_Custard.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Apple_Crumble_%26_Custard.jpg/330px-Apple_Crumble_%26_Custard.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Apple_Crumble_%26_Custard.jpg/960px-Apple_Crumble_%26_Custard.jpg",
+     "w": 960,
+     "h": 1280,
+     "credit": "Andy Li · CC0",
+     "url": "https://commons.wikimedia.org/wiki/File:Apple_Crumble_%26_Custard.jpg"
+    },
+    {
+     "src": "wm/Dinner_at_the_Greenbank_Hotel,_Falmouth,_Cornwall_-_Rhubarb_and_Apple_Crumble_with_custard_(42643631792).jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Dinner_at_the_Greenbank_Hotel%2C_Falmouth%2C_Cornwall_-_Rhubarb_and_Apple_Crumble_with_custard_%2842643631792%29.jpg/330px-Dinner_at_the_Greenbank_Hotel%2C_Falmouth%2C_Cornwall_-_Rhubarb_and_Apple_Crumble_with_custard_%2842643631792%29.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Dinner_at_the_Greenbank_Hotel%2C_Falmouth%2C_Cornwall_-_Rhubarb_and_Apple_Crumble_with_custard_%2842643631792%29.jpg/960px-Dinner_at_the_Greenbank_Hotel%2C_Falmouth%2C_Cornwall_-_Rhubarb_and_Apple_Crumble_with_custard_%2842643631792%29.jpg",
+     "w": 960,
+     "h": 720,
+     "credit": "CharmaineZoe's Marvelous Melange from England · CC BY 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Dinner_at_the_Greenbank_Hotel,_Falmouth,_Cornwall_-_Rhubarb_and_Apple_Crumble_with_custard_(42643631792).jpg"
+    }
+   ]
   },
   {
    "id": "food-black-pig",
@@ -3355,6 +4166,15 @@
      "w": 375,
      "h": 393,
      "credit": "Foto do seu PDF"
+    },
+    {
+     "src": "wm/Sanduíche_de_porco_(4246434906).jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Sandu%C3%ADche_de_porco_%284246434906%29.jpg/330px-Sandu%C3%ADche_de_porco_%284246434906%29.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Sandu%C3%ADche_de_porco_%284246434906%29.jpg/960px-Sandu%C3%ADche_de_porco_%284246434906%29.jpg",
+     "w": 960,
+     "h": 720,
+     "credit": "Marcelo Träsel from Porto Alegre, Brasil · CC BY-SA 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Sandu%C3%ADche_de_porco_(4246434906).jpg"
     }
    ]
   },
@@ -3387,6 +4207,15 @@
      "w": 351,
      "h": 252,
      "credit": "Foto do seu PDF"
+    },
+    {
+     "src": "wm/Morangos_com_chocolates.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Morangos_com_chocolates.jpg/330px-Morangos_com_chocolates.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Morangos_com_chocolates.jpg/960px-Morangos_com_chocolates.jpg",
+     "w": 960,
+     "h": 640,
+     "credit": "Márcia Cristina Machado · CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Morangos_com_chocolates.jpg"
     }
    ]
   },
@@ -3419,6 +4248,15 @@
      "w": 378,
      "h": 392,
      "credit": "Foto do seu PDF"
+    },
+    {
+     "src": "wm/Mac_and_cheese_-_Morelli_Zorelli_2024-08-29.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Mac_and_cheese_-_Morelli_Zorelli_2024-08-29.jpg/330px-Mac_and_cheese_-_Morelli_Zorelli_2024-08-29.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Mac_and_cheese_-_Morelli_Zorelli_2024-08-29.jpg/960px-Mac_and_cheese_-_Morelli_Zorelli_2024-08-29.jpg",
+     "w": 960,
+     "h": 1280,
+     "credit": "Andy Li · CC0",
+     "url": "https://commons.wikimedia.org/wiki/File:Mac_and_cheese_-_Morelli_Zorelli_2024-08-29.jpg"
     }
    ]
   },
@@ -3594,6 +4432,15 @@
      "h": 638,
      "credit": "Radhikamprabhu82 · CC BY-SA 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:Punjabi_style_Dal_Makhani.jpg"
+    },
+    {
+     "src": "wm/Dal_Makhani_along_with_Naan.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Dal_Makhani_along_with_Naan.jpg/330px-Dal_Makhani_along_with_Naan.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Dal_Makhani_along_with_Naan.jpg/960px-Dal_Makhani_along_with_Naan.jpg",
+     "w": 960,
+     "h": 720,
+     "credit": "Barry Pousman from New York, NY · CC BY 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Dal_Makhani_along_with_Naan.jpg"
     }
    ]
   },
@@ -3688,7 +4535,26 @@
    "desc": "Bife flat iron grelhado, servido fatiado, com acompanhamentos à parte.",
    "price": "~£14",
    "where": "Flat Iron",
-   "photos": []
+   "photos": [
+    {
+     "src": "wm/Flat_Iron_Steak_-_Flat_Iron_2025-05-12.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Flat_Iron_Steak_-_Flat_Iron_2025-05-12.jpg/330px-Flat_Iron_Steak_-_Flat_Iron_2025-05-12.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Flat_Iron_Steak_-_Flat_Iron_2025-05-12.jpg/960px-Flat_Iron_Steak_-_Flat_Iron_2025-05-12.jpg",
+     "w": 960,
+     "h": 647,
+     "credit": "Andy Li · CC0",
+     "url": "https://commons.wikimedia.org/wiki/File:Flat_Iron_Steak_-_Flat_Iron_2025-05-12.jpg"
+    },
+    {
+     "src": "wm/Flat_Iron_Steak_-_Flat_Iron_2026-02-24.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Flat_Iron_Steak_-_Flat_Iron_2026-02-24.jpg/330px-Flat_Iron_Steak_-_Flat_Iron_2026-02-24.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Flat_Iron_Steak_-_Flat_Iron_2026-02-24.jpg/960px-Flat_Iron_Steak_-_Flat_Iron_2026-02-24.jpg",
+     "w": 960,
+     "h": 723,
+     "credit": "Andy Li · CC0",
+     "url": "https://commons.wikimedia.org/wiki/File:Flat_Iron_Steak_-_Flat_Iron_2026-02-24.jpg"
+    }
+   ]
   },
   {
    "id": "food-peri-peri",
@@ -3762,6 +4628,15 @@
      "h": 405,
      "credit": "Super Nintendo Chalmers · CC0",
      "url": "https://commons.wikimedia.org/wiki/File:Belgian_Waffle_Van.jpg"
+    },
+    {
+     "src": "wm/Essen_Waffeln_01_(RaBoe).jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Essen_Waffeln_01_%28RaBoe%29.jpg/330px-Essen_Waffeln_01_%28RaBoe%29.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/1/15/Essen_Waffeln_01_%28RaBoe%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "w": 800,
+     "h": 600,
+     "credit": "© Ra Boe / Wikipedia · CC BY-SA 3.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Essen_Waffeln_01_(RaBoe).jpg"
     }
    ]
   },
@@ -3847,7 +4722,26 @@
    "desc": "Tortinha de Natal britânica recheada de frutas secas com especiarias (o \"mince\" hoje não leva carne). Melhor quentinha.",
    "price": "~£3–4",
    "where": "Barracas de doces do mercado",
-   "photos": []
+   "photos": [
+    {
+     "src": "wm/Mince_Pie.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Mince_Pie.jpg/330px-Mince_Pie.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Mince_Pie.jpg/960px-Mince_Pie.jpg",
+     "w": 960,
+     "h": 677,
+     "credit": "en:User:Jmb · CC BY 2.5",
+     "url": "https://commons.wikimedia.org/wiki/File:Mince_Pie.jpg"
+    },
+    {
+     "src": "wm/Homemade_Mince_Pies_With_Brandy_Infused_Filling_(184013075).jpeg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Homemade_Mince_Pies_With_Brandy_Infused_Filling_%28184013075%29.jpeg/330px-Homemade_Mince_Pies_With_Brandy_Infused_Filling_%28184013075%29.jpeg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Homemade_Mince_Pies_With_Brandy_Infused_Filling_%28184013075%29.jpeg/960px-Homemade_Mince_Pies_With_Brandy_Infused_Filling_%28184013075%29.jpeg",
+     "w": 960,
+     "h": 720,
+     "credit": "Rad Dougall · CC BY 3.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Homemade_Mince_Pies_With_Brandy_Infused_Filling_(184013075).jpeg"
+    }
+   ]
   },
   {
    "id": "food-trafalgar-bratwurst",
@@ -3865,6 +4759,15 @@
      "h": 720,
      "credit": "JIP · CC BY-SA 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:Bratwurst_and_bread_roll_in_Hohenems.jpg"
+    },
+    {
+     "src": "wm/Drei_im_Weggla.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Drei_im_Weggla.jpg/330px-Drei_im_Weggla.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Drei_im_Weggla.jpg/960px-Drei_im_Weggla.jpg",
+     "w": 960,
+     "h": 945,
+     "credit": "User:Jarlhelm · CC BY-SA 3.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Drei_im_Weggla.jpg"
     }
    ]
   },
@@ -3903,7 +4806,26 @@
    "desc": "Peixe empanado com batata frita servido no cone de papel, comido de frente para a Tower Bridge.",
    "price": "~£14–17",
    "where": "Barracas de comida de rua do Winter by the River",
-   "photos": []
+   "photos": [
+    {
+     "src": "wm/Fish_&_Chip_Routemaster_(2).jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Fish_%26_Chip_Routemaster_%282%29.jpg/330px-Fish_%26_Chip_Routemaster_%282%29.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Fish_%26_Chip_Routemaster_%282%29.jpg/960px-Fish_%26_Chip_Routemaster_%282%29.jpg",
+     "w": 960,
+     "h": 640,
+     "credit": "Garry Knight from London, England · CC BY-SA 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Fish_%26_Chip_Routemaster_(2).jpg"
+    },
+    {
+     "src": "wm/Fish_and_Chips_2.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Fish_and_Chips_2.jpg/330px-Fish_and_Chips_2.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Fish_and_Chips_2.jpg/960px-Fish_and_Chips_2.jpg",
+     "w": 960,
+     "h": 960,
+     "credit": "The Pancake of Heaven! · CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Fish_and_Chips_2.jpg"
+    }
+   ]
   },
   {
    "id": "food-wbtr-cookie",
@@ -3930,6 +4852,15 @@
      "h": 640,
      "credit": "William Neuheisel · CC BY 2.0",
      "url": "https://commons.wikimedia.org/wiki/File:01_Tacos_al_Pastor.jpg"
+    },
+    {
+     "src": "wm/Tacos-al-Pastor.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Tacos-al-Pastor.jpg/330px-Tacos-al-Pastor.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Tacos-al-Pastor.jpg/960px-Tacos-al-Pastor.jpg",
+     "w": 960,
+     "h": 1420,
+     "credit": "Matt Saunders · CC BY-SA 3.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Tacos-al-Pastor.jpg"
     }
    ]
   },
@@ -3949,6 +4880,15 @@
      "h": 1063,
      "credit": "Aitor22 · CC BY-SA 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:%22Fine_de_Claire%22_raw_oysters.jpg"
+    },
+    {
+     "src": "wm/Crassostrea_gigas_p1040848.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Crassostrea_gigas_p1040848.jpg/330px-Crassostrea_gigas_p1040848.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Crassostrea_gigas_p1040848.jpg/960px-Crassostrea_gigas_p1040848.jpg",
+     "w": 960,
+     "h": 668,
+     "credit": "David Monniaux · CC BY-SA 3.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Crassostrea_gigas_p1040848.jpg"
     }
    ]
   },
@@ -3968,6 +4908,15 @@
      "h": 850,
      "credit": "Wikimedia Commons · CC BY-SA 3.0",
      "url": "https://commons.wikimedia.org/wiki/File:Cider_and_apple_juice.jpg"
+    },
+    {
+     "src": "wm/Hot_cider.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Hot_cider.jpg/330px-Hot_cider.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Hot_cider.jpg/960px-Hot_cider.jpg",
+     "w": 960,
+     "h": 670,
+     "credit": "NatalieMaynor from Jackson, Mississippi, USA · CC BY 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Hot_cider.jpg"
     }
    ]
   },
@@ -4025,7 +4974,26 @@
    "desc": "O mercado tem barracas de várias cozinhas — em 2025 havia arroz jollof nigeriano, pato, raclette e cheesecake. Bom para cada um escolher o seu.",
    "price": "~£10–14",
    "where": "Barracas de comida de rua do Old Spitalfields Market",
-   "photos": []
+   "photos": [
+    {
+     "src": "wm/Jollof_Rice_with_Stew.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Jollof_Rice_with_Stew.jpg/330px-Jollof_Rice_with_Stew.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Jollof_Rice_with_Stew.jpg/960px-Jollof_Rice_with_Stew.jpg",
+     "w": 960,
+     "h": 636,
+     "credit": "Noahalorwu · CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Jollof_Rice_with_Stew.jpg"
+    },
+    {
+     "src": "wm/Jollof_Rice_Ghana.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Jollof_Rice_Ghana.jpg/330px-Jollof_Rice_Ghana.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Jollof_Rice_Ghana.jpg/960px-Jollof_Rice_Ghana.jpg",
+     "w": 960,
+     "h": 640,
+     "credit": "Fquasie · CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Jollof_Rice_Ghana.jpg"
+    }
+   ]
   },
   {
    "id": "food-cg-mince-pie",
@@ -4034,7 +5002,26 @@
    "desc": "A tortinha de Natal britânica, de frutas secas com especiarias. Combine com um chocolate quente para passear pela piazza.",
    "price": "~£3–4",
    "where": "Padarias e cafés da Piazza",
-   "photos": []
+   "photos": [
+    {
+     "src": "wm/Mince_Pie_open.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Mince_Pie_open.jpg/330px-Mince_Pie_open.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Mince_Pie_open.jpg/960px-Mince_Pie_open.jpg",
+     "w": 960,
+     "h": 725,
+     "credit": "Kaly99 · Public domain",
+     "url": "https://commons.wikimedia.org/wiki/File:Mince_Pie_open.jpg"
+    },
+    {
+     "src": "wm/Mince_pie_in_baking_tray_being_prepared,_November_2006.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Mince_pie_in_baking_tray_being_prepared%2C_November_2006.jpg/330px-Mince_pie_in_baking_tray_being_prepared%2C_November_2006.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Mince_pie_in_baking_tray_being_prepared%2C_November_2006.jpg/960px-Mince_pie_in_baking_tray_being_prepared%2C_November_2006.jpg",
+     "w": 960,
+     "h": 720,
+     "credit": "Lee Jordan · CC BY-SA 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Mince_pie_in_baking_tray_being_prepared,_November_2006.jpg"
+    }
+   ]
   },
   {
    "id": "food-cg-chocolate",
@@ -4080,6 +5067,15 @@
      "h": 640,
      "credit": "Superbass · CC BY-SA 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:2018-01-11-Raclette_Lokal_K-1449.jpg"
+    },
+    {
+     "src": "wm/Raclette_20040817_140816.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Raclette_20040817_140816.jpg/330px-Raclette_20040817_140816.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Raclette_20040817_140816.jpg/960px-Raclette_20040817_140816.jpg",
+     "w": 960,
+     "h": 641,
+     "credit": "Ka23 13 · CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Raclette_20040817_140816.jpg"
     }
    ]
   },
@@ -4090,7 +5086,17 @@
    "desc": "Waffle belga ou crepe com Nutella, frutas ou doce de leite, feito na hora.",
    "price": "~£6–8",
    "where": "Barracas de doces da feira",
-   "photos": []
+   "photos": [
+    {
+     "src": "wm/Fresh_waffles_still_on_the_iron.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Fresh_waffles_still_on_the_iron.jpg/330px-Fresh_waffles_still_on_the_iron.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Fresh_waffles_still_on_the_iron.jpg/960px-Fresh_waffles_still_on_the_iron.jpg",
+     "w": 960,
+     "h": 638,
+     "credit": "James Starmer · CC BY 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Fresh_waffles_still_on_the_iron.jpg"
+    }
+   ]
   },
   {
    "id": "food-everafter-chocolate",
@@ -4099,7 +5105,26 @@
    "desc": "Um copo de chocolate quente para passear entre as 30 mil rosas iluminadas no fim de tarde.",
    "price": "~£4–5",
    "where": "Cafés da Duke of York Square e da King's Road",
-   "photos": []
+   "photos": [
+    {
+     "src": "wm/Hot_chocolate_(1).jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Hot_chocolate_%281%29.jpg/330px-Hot_chocolate_%281%29.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Hot_chocolate_%281%29.jpg/960px-Hot_chocolate_%281%29.jpg",
+     "w": 960,
+     "h": 720,
+     "credit": "Jo Anslow from Cambridge · CC BY-SA 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Hot_chocolate_(1).jpg"
+    },
+    {
+     "src": "wm/Hot_chocolate_in_Montsalvat_,_Melbourne.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Hot_chocolate_in_Montsalvat_%2C_Melbourne.jpg/330px-Hot_chocolate_in_Montsalvat_%2C_Melbourne.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Hot_chocolate_in_Montsalvat_%2C_Melbourne.jpg/960px-Hot_chocolate_in_Montsalvat_%2C_Melbourne.jpg",
+     "w": 960,
+     "h": 640,
+     "credit": "Nonie from Australia · CC BY 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Hot_chocolate_in_Montsalvat_,_Melbourne.jpg"
+    }
+   ]
   },
   {
    "id": "food-everafter-mercado",
@@ -4108,7 +5133,26 @@
    "desc": "Aos sábados a Duke of York Square recebe um mercado de comida com barracas de várias cozinhas — bom para almoçar antes de ver as rosas à noite.",
    "price": "~£8–12",
    "where": "Duke of York Square Food Market (sábados ~10h–16h)",
-   "photos": []
+   "photos": [
+    {
+     "src": "wm/Frederick_Court,_Duke_of_York_Square_-_geograph.org.uk_-_4269169.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Frederick_Court%2C_Duke_of_York_Square_-_geograph.org.uk_-_4269169.jpg/330px-Frederick_Court%2C_Duke_of_York_Square_-_geograph.org.uk_-_4269169.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Frederick_Court%2C_Duke_of_York_Square_-_geograph.org.uk_-_4269169.jpg/960px-Frederick_Court%2C_Duke_of_York_Square_-_geograph.org.uk_-_4269169.jpg",
+     "w": 960,
+     "h": 720,
+     "credit": "Oast House Archive · CC BY-SA 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Frederick_Court,_Duke_of_York_Square_-_geograph.org.uk_-_4269169.jpg"
+    },
+    {
+     "src": "wm/Duke_of_York_square.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Duke_of_York_square.jpg/330px-Duke_of_York_square.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Duke_of_York_square.jpg/960px-Duke_of_York_square.jpg",
+     "w": 960,
+     "h": 454,
+     "credit": "Isochrone · CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Duke_of_York_square.jpg"
+    }
+   ]
   },
   {
    "id": "food-kew-marshmallow",
@@ -4117,7 +5161,26 @@
    "desc": "Estação de fogueira no meio da trilha de luzes, onde você mesmo tosta o marshmallow no espeto.",
    "price": "~£4–6",
    "where": "Fire pit no meio da trilha",
-   "photos": []
+   "photos": [
+    {
+     "src": "wm/White_Marshmallows.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/White_Marshmallows.jpg/330px-White_Marshmallows.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/White_Marshmallows.jpg/960px-White_Marshmallows.jpg",
+     "w": 960,
+     "h": 640,
+     "credit": "John Morgan · CC BY 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:White_Marshmallows.jpg"
+    },
+    {
+     "src": "wm/Handmade_Marshmallows_by_FatMatt_(4774326832).jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Handmade_Marshmallows_by_FatMatt_%284774326832%29.jpg/330px-Handmade_Marshmallows_by_FatMatt_%284774326832%29.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Handmade_Marshmallows_by_FatMatt_%284774326832%29.jpg/960px-Handmade_Marshmallows_by_FatMatt_%284774326832%29.jpg",
+     "w": 960,
+     "h": 1443,
+     "credit": "THOR · CC BY 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Handmade_Marshmallows_by_FatMatt_(4774326832).jpg"
+    }
+   ]
   },
   {
    "id": "food-kew-hog-roast",
@@ -4126,7 +5189,17 @@
    "desc": "Pão recheado com porco assado lentamente, pururuca e molho de maçã — vendido nas cabanas da trilha.",
    "price": "~£10–12",
    "where": "Cabanas de comida da trilha",
-   "photos": []
+   "photos": [
+    {
+     "src": "wm/Pig_roasting_on_a_spit.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Pig_roasting_on_a_spit.jpg/330px-Pig_roasting_on_a_spit.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Pig_roasting_on_a_spit.jpg/960px-Pig_roasting_on_a_spit.jpg",
+     "w": 960,
+     "h": 584,
+     "credit": "Jbarta · CC0",
+     "url": "https://commons.wikimedia.org/wiki/File:Pig_roasting_on_a_spit.jpg"
+    }
+   ]
   },
   {
    "id": "food-cg-bens-cookies",
@@ -4163,7 +5236,26 @@
    "desc": "Bolos, macarons e chocolates nos salões de comida do térreo — vale ver mesmo se não comprar. Os pães saem fresquinhos várias vezes ao dia.",
    "price": "~£5–10",
    "where": "Harrods Food Halls (térreo)",
-   "photos": []
+   "photos": [
+    {
+     "src": "wm/Harrods_Food_Hall_-_1.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Harrods_Food_Hall_-_1.jpg/330px-Harrods_Food_Hall_-_1.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Harrods_Food_Hall_-_1.jpg/960px-Harrods_Food_Hall_-_1.jpg",
+     "w": 960,
+     "h": 778,
+     "credit": "APK · CC BY 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Harrods_Food_Hall_-_1.jpg"
+    },
+    {
+     "src": "wm/Harrods_Food_Hall_-_2.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Harrods_Food_Hall_-_2.jpg/330px-Harrods_Food_Hall_-_2.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Harrods_Food_Hall_-_2.jpg/960px-Harrods_Food_Hall_-_2.jpg",
+     "w": 960,
+     "h": 690,
+     "credit": "APK · CC BY 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Harrods_Food_Hall_-_2.jpg"
+    }
+   ]
   },
   {
    "id": "food-harrods-coronation",
@@ -4181,6 +5273,15 @@
      "h": 642,
      "credit": "Rosakoalaglitzereinhorn · CC BY-SA 3.0",
      "url": "https://commons.wikimedia.org/wiki/File:Coronation_chicken_sandwich_unwrapped_01.02.2012_15-34-38.JPG"
+    },
+    {
+     "src": "wm/English_Coronation_Chicken.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/English_Coronation_Chicken.jpg/330px-English_Coronation_Chicken.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/English_Coronation_Chicken.jpg/960px-English_Coronation_Chicken.jpg",
+     "w": 960,
+     "h": 723,
+     "credit": "BrigadierG · CC0",
+     "url": "https://commons.wikimedia.org/wiki/File:English_Coronation_Chicken.jpg"
     }
    ]
   },
@@ -4191,7 +5292,26 @@
    "desc": "Curry de lentilha e legumes servido sobre injera (pão esponjoso) — barraca famosa do Greenwich Market.",
    "price": "~£9–11",
    "where": "Greenwich Market (área de comida)",
-   "photos": []
+   "photos": [
+    {
+     "src": "wm/Injera_with_eight_kinds_of_stew.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Injera_with_eight_kinds_of_stew.jpg/330px-Injera_with_eight_kinds_of_stew.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Injera_with_eight_kinds_of_stew.jpg/960px-Injera_with_eight_kinds_of_stew.jpg",
+     "w": 960,
+     "h": 941,
+     "credit": "Artem.G · CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Injera_with_eight_kinds_of_stew.jpg"
+    },
+    {
+     "src": "wm/Ethiopia_Gheralta_WomanCookingInjera.JPG",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Ethiopia_Gheralta_WomanCookingInjera.JPG/330px-Ethiopia_Gheralta_WomanCookingInjera.JPG",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Ethiopia_Gheralta_WomanCookingInjera.JPG/960px-Ethiopia_Gheralta_WomanCookingInjera.JPG",
+     "w": 960,
+     "h": 639,
+     "credit": "Charliefleurene · CC BY 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Ethiopia_Gheralta_WomanCookingInjera.JPG"
+    }
+   ]
   },
   {
    "id": "food-greenwich-pie",
@@ -4200,7 +5320,26 @@
    "desc": "Torta de carne com purê de batata e \"liquor\" (molho verde de salsinha) — comida tradicional do leste de Londres.",
    "price": "~£8–10",
    "where": "Goddards at Greenwich (perto do Cutty Sark)",
-   "photos": []
+   "photos": [
+    {
+     "src": "wm/Goddards_pie_mash_and_liquor.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Goddards_pie_mash_and_liquor.jpg/330px-Goddards_pie_mash_and_liquor.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Goddards_pie_mash_and_liquor.jpg/960px-Goddards_pie_mash_and_liquor.jpg",
+     "w": 960,
+     "h": 639,
+     "credit": "Goddards Pies Limited · CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Goddards_pie_mash_and_liquor.jpg"
+    },
+    {
+     "src": "wm/GKellyEeelPienMash.JPG",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/GKellyEeelPienMash.JPG/330px-GKellyEeelPienMash.JPG",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/GKellyEeelPienMash.JPG/960px-GKellyEeelPienMash.JPG",
+     "w": 960,
+     "h": 1280,
+     "credit": "Thomas Hayes, the uploader · CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:GKellyEeelPienMash.JPG"
+    }
+   ]
   },
   {
    "id": "food-nh-churros",
@@ -4237,7 +5376,26 @@
    "desc": "Wrap de falafel crocante com homus e salada nas barracas de comida do mercado (sex e sáb).",
    "price": "~£8–9",
    "where": "Barracas de comida do Portobello Road Market",
-   "photos": []
+   "photos": [
+    {
+     "src": "wm/Falafels_2.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Falafels_2.jpg/330px-Falafels_2.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Falafels_2.jpg/960px-Falafels_2.jpg",
+     "w": 960,
+     "h": 540,
+     "credit": "Popo le Chien · CC BY-SA 3.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Falafels_2.jpg"
+    },
+    {
+     "src": "wm/Pita_felafel.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Pita_felafel.jpg/330px-Pita_felafel.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Pita_felafel.jpg/960px-Pita_felafel.jpg",
+     "w": 960,
+     "h": 720,
+     "credit": "Gilabrand at English Wikipedia · CC BY 3.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Pita_felafel.jpg"
+    }
+   ]
   },
   {
    "id": "food-leadenhall-pint",
@@ -4246,7 +5404,26 @@
    "desc": "Pub vitoriano dentro do próprio Leadenhall Market — no fim do expediente os executivos da City bebem na calçada.",
    "price": "~£7",
    "where": "The Lamb Tavern, Leadenhall Market",
-   "photos": []
+   "photos": [
+    {
+     "src": "wm/Lamb_Tavern,_Leadenhall_Market,_EC3_(2552161462).jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Lamb_Tavern%2C_Leadenhall_Market%2C_EC3_%282552161462%29.jpg/330px-Lamb_Tavern%2C_Leadenhall_Market%2C_EC3_%282552161462%29.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Lamb_Tavern%2C_Leadenhall_Market%2C_EC3_%282552161462%29.jpg/960px-Lamb_Tavern%2C_Leadenhall_Market%2C_EC3_%282552161462%29.jpg",
+     "w": 960,
+     "h": 720,
+     "credit": "Ewan Munro from London, UK · CC BY-SA 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Lamb_Tavern,_Leadenhall_Market,_EC3_(2552161462).jpg"
+    },
+    {
+     "src": "wm/The_Lamb,_Leadenhall_Market_2009-03-19.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/The_Lamb%2C_Leadenhall_Market_2009-03-19.jpg/330px-The_Lamb%2C_Leadenhall_Market_2009-03-19.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/The_Lamb%2C_Leadenhall_Market_2009-03-19.jpg/960px-The_Lamb%2C_Leadenhall_Market_2009-03-19.jpg",
+     "w": 960,
+     "h": 1280,
+     "credit": "steve_w · CC BY 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:The_Lamb,_Leadenhall_Market_2009-03-19.jpg"
+    }
+   ]
   },
   {
    "id": "food-7d-queijo",
@@ -4264,7 +5441,26 @@
    "desc": "Coquetéis e pratinhos para dividir dentro das estufas de vidro aquecidas do rooftop.",
    "price": "~£14–16",
    "where": "1864 Rooftop (John Lewis, 6º andar)",
-   "photos": []
+   "photos": [
+    {
+     "src": "wm/Gin_and_tonic_with_lemon.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Gin_and_tonic_with_lemon.jpg/330px-Gin_and_tonic_with_lemon.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Gin_and_tonic_with_lemon.jpg/960px-Gin_and_tonic_with_lemon.jpg",
+     "w": 960,
+     "h": 880,
+     "credit": "MuseumNext · CC BY-SA 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Gin_and_tonic_with_lemon.jpg"
+    },
+    {
+     "src": "wm/Glühwein-Zubereitung.JPG",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Gl%C3%BChwein-Zubereitung.JPG/330px-Gl%C3%BChwein-Zubereitung.JPG",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Gl%C3%BChwein-Zubereitung.JPG/960px-Gl%C3%BChwein-Zubereitung.JPG",
+     "w": 960,
+     "h": 720,
+     "credit": "Angela Huster · CC0",
+     "url": "https://commons.wikimedia.org/wiki/File:Gl%C3%BChwein-Zubereitung.JPG"
+    }
+   ]
   }
  ],
  "subs": [
@@ -4314,6 +5510,15 @@
      "h": 640,
      "credit": "Martin Dunst · CC BY-SA 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:Westminster_Bridge_and_Palace_of_Westminster.jpg"
+    },
+    {
+     "src": "wm/London_-_Lanterns_on_Westminster_Bridge.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/London_-_Lanterns_on_Westminster_Bridge.jpg/330px-London_-_Lanterns_on_Westminster_Bridge.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/London_-_Lanterns_on_Westminster_Bridge.jpg/960px-London_-_Lanterns_on_Westminster_Bridge.jpg",
+     "w": 960,
+     "h": 1212,
+     "credit": "Rabe! · CC BY-SA 3.0",
+     "url": "https://commons.wikimedia.org/wiki/File:London_-_Lanterns_on_Westminster_Bridge.jpg"
     }
    ]
   },
@@ -4456,7 +5661,26 @@
    "desc": "Pátio com três andares de restaurantes (Dirty Bones, Señor Ceviche e outros). Bom para almoço no Soho.",
    "address": "Kingly Court, London W1B 5PW",
    "hours": "~11h–23h",
-   "photos": []
+   "photos": [
+    {
+     "src": "wm/Kingly_Court.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Kingly_Court.jpg/330px-Kingly_Court.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Kingly_Court.jpg/960px-Kingly_Court.jpg",
+     "w": 960,
+     "h": 640,
+     "credit": "SisterLondon · CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Kingly_Court.jpg"
+    },
+    {
+     "src": "wm/Kingly_Court_Carnaby_Street_London.JPG",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Kingly_Court_Carnaby_Street_London.JPG/330px-Kingly_Court_Carnaby_Street_London.JPG",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Kingly_Court_Carnaby_Street_London.JPG/960px-Kingly_Court_Carnaby_Street_London.JPG",
+     "w": 960,
+     "h": 1280,
+     "credit": "Philafrenzy · CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Kingly_Court_Carnaby_Street_London.JPG"
+    }
+   ]
   },
   {
    "id": "sub-apple-market",
@@ -4466,7 +5690,26 @@
    "address": "The Piazza, London WC2E 8RF",
    "hours": "10h–18h, dom 11h–17h",
    "price": "Grátis",
-   "photos": []
+   "photos": [
+    {
+     "src": "wm/Apple_Market_within_Covent_Garden_Market.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Apple_Market_within_Covent_Garden_Market.jpg/330px-Apple_Market_within_Covent_Garden_Market.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Apple_Market_within_Covent_Garden_Market.jpg/960px-Apple_Market_within_Covent_Garden_Market.jpg",
+     "w": 960,
+     "h": 960,
+     "credit": "JRennocks · CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Apple_Market_within_Covent_Garden_Market.jpg"
+    },
+    {
+     "src": "wm/The_Apple_Market,_Covent_Garden,_Westminster_-_geograph.org.uk_-_4428259.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/The_Apple_Market%2C_Covent_Garden%2C_Westminster_-_geograph.org.uk_-_4428259.jpg/330px-The_Apple_Market%2C_Covent_Garden%2C_Westminster_-_geograph.org.uk_-_4428259.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/The_Apple_Market%2C_Covent_Garden%2C_Westminster_-_geograph.org.uk_-_4428259.jpg/960px-The_Apple_Market%2C_Covent_Garden%2C_Westminster_-_geograph.org.uk_-_4428259.jpg",
+     "w": 960,
+     "h": 638,
+     "credit": "Mike Pennington · CC BY-SA 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:The_Apple_Market,_Covent_Garden,_Westminster_-_geograph.org.uk_-_4428259.jpg"
+    }
+   ]
   },
   {
    "id": "sub-neals-yard",
@@ -4525,7 +5768,17 @@
    "desc": "Food hall coberto num antigo armazém de bananas, com dezenas de barracas.",
    "address": "35 Earlham St, London WC2H 9LD",
    "hours": "~12h–22h",
-   "photos": []
+   "photos": [
+    {
+     "src": "wm/Plastic_butcher,_Seven_Dials_Market_2025-07-16.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Plastic_butcher%2C_Seven_Dials_Market_2025-07-16.jpg/330px-Plastic_butcher%2C_Seven_Dials_Market_2025-07-16.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Plastic_butcher%2C_Seven_Dials_Market_2025-07-16.jpg/960px-Plastic_butcher%2C_Seven_Dials_Market_2025-07-16.jpg",
+     "w": 960,
+     "h": 720,
+     "credit": "Matt Brown · CC BY 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Plastic_butcher,_Seven_Dials_Market_2025-07-16.jpg"
+    }
+   ]
   },
   {
    "id": "sub-selfridges",
@@ -4630,7 +5883,26 @@
    "address": "87–135 Brompton Rd, London SW1X 7XL",
    "hours": "igual à loja",
    "price": "Grátis",
-   "photos": []
+   "photos": [
+    {
+     "src": "wm/Harrods_food_hall,_SW1_-_geograph.org.uk_-_2013920.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Harrods_food_hall%2C_SW1_-_geograph.org.uk_-_2013920.jpg/330px-Harrods_food_hall%2C_SW1_-_geograph.org.uk_-_2013920.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Harrods_food_hall%2C_SW1_-_geograph.org.uk_-_2013920.jpg/960px-Harrods_food_hall%2C_SW1_-_geograph.org.uk_-_2013920.jpg",
+     "w": 960,
+     "h": 720,
+     "credit": "Phillip Perry · CC BY-SA 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Harrods_food_hall,_SW1_-_geograph.org.uk_-_2013920.jpg"
+    },
+    {
+     "src": "wm/Harrods_Food_Hall,_Brompton_Road,_London_(8487994695).jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Harrods_Food_Hall%2C_Brompton_Road%2C_London_%288487994695%29.jpg/330px-Harrods_Food_Hall%2C_Brompton_Road%2C_London_%288487994695%29.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Harrods_Food_Hall%2C_Brompton_Road%2C_London_%288487994695%29.jpg/960px-Harrods_Food_Hall%2C_Brompton_Road%2C_London_%288487994695%29.jpg",
+     "w": 960,
+     "h": 720,
+     "credit": "Love  Art Nouveau · CC BY 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Harrods_Food_Hall,_Brompton_Road,_London_(8487994695).jpg"
+    }
+   ]
   },
   {
    "id": "sub-portobello",
@@ -4676,7 +5948,26 @@
    "desc": "Café dentro de um barco no canal.",
    "address": "Little Venice, London W9 2PF",
    "hours": "~9h–17h",
-   "photos": []
+   "photos": [
+    {
+     "src": "wm/Waterside_Cafe,_Little_Venice_-_geograph.org.uk_-_7614778.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Waterside_Cafe%2C_Little_Venice_-_geograph.org.uk_-_7614778.jpg/330px-Waterside_Cafe%2C_Little_Venice_-_geograph.org.uk_-_7614778.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Waterside_Cafe%2C_Little_Venice_-_geograph.org.uk_-_7614778.jpg/960px-Waterside_Cafe%2C_Little_Venice_-_geograph.org.uk_-_7614778.jpg",
+     "w": 960,
+     "h": 541,
+     "credit": "Mark Percy · CC BY-SA 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Waterside_Cafe,_Little_Venice_-_geograph.org.uk_-_7614778.jpg"
+    },
+    {
+     "src": "wm/The_Waterside_Cafe,_Little_Venice_-_geograph.org.uk_-_2930729.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/The_Waterside_Cafe%2C_Little_Venice_-_geograph.org.uk_-_2930729.jpg/330px-The_Waterside_Cafe%2C_Little_Venice_-_geograph.org.uk_-_2930729.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/The_Waterside_Cafe%2C_Little_Venice_-_geograph.org.uk_-_2930729.jpg/960px-The_Waterside_Cafe%2C_Little_Venice_-_geograph.org.uk_-_2930729.jpg",
+     "w": 960,
+     "h": 720,
+     "credit": "PAUL FARMER · CC BY-SA 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:The_Waterside_Cafe,_Little_Venice_-_geograph.org.uk_-_2930729.jpg"
+    }
+   ]
   },
   {
    "id": "sub-princes-head",
@@ -4685,7 +5976,26 @@
    "desc": "O \"Crown & Anchor\" da série. Pub de verdade, dá para comer e beber.",
    "address": "28 The Green, Richmond TW9 1LX",
    "hours": "~11h–23h",
-   "photos": []
+   "photos": [
+    {
+     "src": "wm/Prince's_Head,_Richmond,_TW9.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Prince%27s_Head%2C_Richmond%2C_TW9.jpg/330px-Prince%27s_Head%2C_Richmond%2C_TW9.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Prince%27s_Head%2C_Richmond%2C_TW9.jpg/960px-Prince%27s_Head%2C_Richmond%2C_TW9.jpg",
+     "w": 960,
+     "h": 641,
+     "credit": "Ewan-M · CC BY-SA 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Prince%27s_Head,_Richmond,_TW9.jpg"
+    },
+    {
+     "src": "wm/GOC_Richmond_221_The_Prince's_Head,_Richmond_(14731241362).jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/GOC_Richmond_221_The_Prince%27s_Head%2C_Richmond_%2814731241362%29.jpg/330px-GOC_Richmond_221_The_Prince%27s_Head%2C_Richmond_%2814731241362%29.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/GOC_Richmond_221_The_Prince%27s_Head%2C_Richmond_%2814731241362%29.jpg/960px-GOC_Richmond_221_The_Prince%27s_Head%2C_Richmond_%2814731241362%29.jpg",
+     "w": 960,
+     "h": 720,
+     "credit": "Peter O'Connor aka anemoneprojectors · CC BY-SA 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:GOC_Richmond_221_The_Prince%27s_Head,_Richmond_(14731241362).jpg"
+    }
+   ]
   },
   {
    "id": "sub-richmond-park",
@@ -4704,6 +6014,15 @@
      "h": 739,
      "credit": "Stefan Czapski · CC BY-SA 2.0",
      "url": "https://commons.wikimedia.org/wiki/File:Ham_Bottom_in_late_November_-_geograph.org.uk_-_5214113.jpg"
+    },
+    {
+     "src": "wm/Holly_Lodge.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Holly_Lodge.jpg/330px-Holly_Lodge.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Holly_Lodge.jpg/960px-Holly_Lodge.jpg",
+     "w": 960,
+     "h": 746,
+     "credit": "Robert Smith · CC BY-SA 3.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Holly_Lodge.jpg"
     }
    ]
   },
@@ -4714,7 +6033,26 @@
    "desc": "Pub à beira do rio em Strand-on-the-Green, com mesas na calçada do Tâmisa.",
    "address": "11–13 Thames Rd, London W4 3PL",
    "hours": "~11h–23h",
-   "photos": []
+   "photos": [
+    {
+     "src": "wm/The_Bell_and_Crown,_Strand_on_the_Green_-_geograph.org.uk_-_6187513.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/The_Bell_and_Crown%2C_Strand_on_the_Green_-_geograph.org.uk_-_6187513.jpg/330px-The_Bell_and_Crown%2C_Strand_on_the_Green_-_geograph.org.uk_-_6187513.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/The_Bell_and_Crown%2C_Strand_on_the_Green_-_geograph.org.uk_-_6187513.jpg/960px-The_Bell_and_Crown%2C_Strand_on_the_Green_-_geograph.org.uk_-_6187513.jpg",
+     "w": 960,
+     "h": 720,
+     "credit": "Robin Webster · CC BY-SA 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:The_Bell_and_Crown,_Strand_on_the_Green_-_geograph.org.uk_-_6187513.jpg"
+    },
+    {
+     "src": "wm/Bell_and_Crown,_Strand-on-the-Green.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Bell_and_Crown%2C_Strand-on-the-Green.jpg/330px-Bell_and_Crown%2C_Strand-on-the-Green.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Bell_and_Crown%2C_Strand-on-the-Green.jpg/960px-Bell_and_Crown%2C_Strand-on-the-Green.jpg",
+     "w": 960,
+     "h": 640,
+     "credit": "The wub · CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Bell_and_Crown,_Strand-on-the-Green.jpg"
+    }
+   ]
   },
   {
    "id": "sub-crossrail-roof-garden",
@@ -4983,7 +6321,26 @@
    "address": "Battersea Power Station, London SW11 8DD",
    "hours": "~10h–20h",
    "price": "~£15–20",
-   "photos": []
+   "photos": [
+    {
+     "src": "wm/Lift_109_at_Battersea_Power_Station_2024-12-23.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Lift_109_at_Battersea_Power_Station_2024-12-23.jpg/330px-Lift_109_at_Battersea_Power_Station_2024-12-23.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Lift_109_at_Battersea_Power_Station_2024-12-23.jpg/960px-Lift_109_at_Battersea_Power_Station_2024-12-23.jpg",
+     "w": 960,
+     "h": 720,
+     "credit": "Matt Brown · CC BY 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Lift_109_at_Battersea_Power_Station_2024-12-23.jpg"
+    },
+    {
+     "src": "wm/Ascent_of_the_NW_Chimney._Lift_109_Battersea_Power_Station_-_53077581303.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Ascent_of_the_NW_Chimney._Lift_109_Battersea_Power_Station_-_53077581303.jpg/330px-Ascent_of_the_NW_Chimney._Lift_109_Battersea_Power_Station_-_53077581303.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Ascent_of_the_NW_Chimney._Lift_109_Battersea_Power_Station_-_53077581303.jpg/960px-Ascent_of_the_NW_Chimney._Lift_109_Battersea_Power_Station_-_53077581303.jpg",
+     "w": 960,
+     "h": 720,
+     "credit": "amandabhslater · CC BY-SA 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Ascent_of_the_NW_Chimney._Lift_109_Battersea_Power_Station_-_53077581303.jpg"
+    }
+   ]
   },
   {
    "id": "sub-platform-934",
@@ -4993,7 +6350,26 @@
    "address": "King's Cross Station, London N1 9AP",
    "hours": "~8h–22h",
    "price": "Grátis (foto profissional paga)",
-   "photos": []
+   "photos": [
+    {
+     "src": "wm/Platform_9_3-4_(King's_Cross_station,_London,_2014).jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Platform_9_3-4_%28King%27s_Cross_station%2C_London%2C_2014%29.jpg/330px-Platform_9_3-4_%28King%27s_Cross_station%2C_London%2C_2014%29.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Platform_9_3-4_%28King%27s_Cross_station%2C_London%2C_2014%29.jpg/960px-Platform_9_3-4_%28King%27s_Cross_station%2C_London%2C_2014%29.jpg",
+     "w": 960,
+     "h": 1449,
+     "credit": "Bert Seghers · CC0",
+     "url": "https://commons.wikimedia.org/wiki/File:Platform_9_3-4_(King%27s_Cross_station,_London,_2014).jpg"
+    },
+    {
+     "src": "wm/Platform_9_3-4,_King's_Cross_-_panoramio.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Platform_9_3-4%2C_King%27s_Cross_-_panoramio.jpg/330px-Platform_9_3-4%2C_King%27s_Cross_-_panoramio.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Platform_9_3-4%2C_King%27s_Cross_-_panoramio.jpg/960px-Platform_9_3-4%2C_King%27s_Cross_-_panoramio.jpg",
+     "w": 960,
+     "h": 1280,
+     "credit": "Keith Ruffles · CC BY 3.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Platform_9_3-4,_King%27s_Cross_-_panoramio.jpg"
+    }
+   ]
   },
   {
    "id": "sub-coal-drops-yard",
@@ -5040,6 +6416,15 @@
      "h": 803,
      "credit": "Alan Stanton · CC BY-SA 2.0",
      "url": "https://commons.wikimedia.org/wiki/File:Beigel_Bake_front.jpg"
+    },
+    {
+     "src": "wm/\"Beigel_Bake\",_Brick_Lane_-_geograph.org.uk_-_5041648.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/%22Beigel_Bake%22%2C_Brick_Lane_-_geograph.org.uk_-_5041648.jpg/330px-%22Beigel_Bake%22%2C_Brick_Lane_-_geograph.org.uk_-_5041648.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/%22Beigel_Bake%22%2C_Brick_Lane_-_geograph.org.uk_-_5041648.jpg/960px-%22Beigel_Bake%22%2C_Brick_Lane_-_geograph.org.uk_-_5041648.jpg",
+     "w": 960,
+     "h": 1242,
+     "credit": "Jim Osley · CC BY-SA 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:%22Beigel_Bake%22,_Brick_Lane_-_geograph.org.uk_-_5041648.jpg"
     }
    ]
   },
