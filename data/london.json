@@ -10,7 +10,7 @@
    "address": "Parliament Square, London SW1P 3BD",
    "hours": "Vista externa 24h",
    "price": "Grátis (por fora)",
-   "info": "Avenida com as famosas cabines telefônicas vermelhas e o Big Ben (oficialmente Elizabeth Tower), ao lado do Parlamento (Palácio de Westminster).\n• A foto clássica das cabines fica na Great George Street, esquina com a Parliament Street.\n• Atravesse a Westminster Bridge para ver o Parlamento inteiro do outro lado do rio, com a London Eye do lado.\n• A Abadia de Westminster (coroações reais) fica na mesma praça.",
+   "info": "Avenida com as famosas cabines telefônicas vermelhas e o Big Ben (oficialmente Elizabeth Tower), ao lado do Parlamento (Palácio de Westminster).\n• A foto clássica das cabines fica na Great George Street, esquina com a Parliament Street.\n• Atravesse a Westminster Bridge para ver o Parlamento inteiro do outro lado do rio, com a London Eye do lado.\n• A Abadia de Westminster (coroações reais) fica na mesma praça.\n🚇 Metrô: Westminster (Jubilee, District, Circle)\n⏱ Reserve: 30–45 min\n💡 Dica: A foto do Big Ben inteiro com a ponte fica melhor do lado sul do rio, perto da London Eye.",
    "tags": [
     "gratis"
    ],
@@ -34,6 +34,24 @@
      "w": 343,
      "h": 486,
      "credit": "Foto do seu PDF"
+    },
+    {
+     "src": "wm/Big_Ben_2018.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Big_Ben_2018.jpg/330px-Big_Ben_2018.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Big_Ben_2018.jpg/960px-Big_Ben_2018.jpg",
+     "w": 960,
+     "h": 720,
+     "credit": "Miyagi165 · CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Big_Ben_2018.jpg"
+    },
+    {
+     "src": "wm/Big_Ben_Elizabeth_Tower_London_2023_01_Detail.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Big_Ben_Elizabeth_Tower_London_2023_01_Detail.jpg/330px-Big_Ben_Elizabeth_Tower_London_2023_01_Detail.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Big_Ben_Elizabeth_Tower_London_2023_01_Detail.jpg/960px-Big_Ben_Elizabeth_Tower_London_2023_01_Detail.jpg",
+     "w": 960,
+     "h": 806,
+     "credit": "Julian Herzog (Website) · CC BY 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Big_Ben_Elizabeth_Tower_London_2023_01_Detail.jpg"
     }
    ]
   },
@@ -45,7 +63,7 @@
    "address": "Buckingham Palace, London SW1A 1AA",
    "hours": "Troca da guarda ~10h45 (fora do verão costuma ser seg, qua, sex e dom)",
    "price": "Grátis por fora (interior só no verão)",
-   "info": "Residência oficial do rei em Londres.\n• Troca da guarda: segunda, quarta ou sexta (e domingo) às 10h45, dura uns 45 min. Dá para confirmar se vai ter no dia pelo site (Household Division / Royal Family).\n• Chegue 30–40 min antes para pegar lugar no portão ou nos degraus do Victoria Memorial.\n• As State Rooms (interior) só abrem no verão (jul–set), então em novembro é só por fora.\n• Combine com St James's Park, St James's Palace e The Mall.",
+   "info": "Residência oficial do rei em Londres.\n• Troca da guarda: segunda, quarta ou sexta (e domingo) às 10h45, dura uns 45 min. Dá para confirmar se vai ter no dia pelo site (Household Division / Royal Family).\n• Chegue 30–40 min antes para pegar lugar no portão ou nos degraus do Victoria Memorial.\n• As State Rooms (interior) só abrem no verão (jul–set), então em novembro é só por fora.\n• Combine com St James's Park, St James's Palace e The Mall.\n🚇 Metrô: Green Park (Jubilee, Piccadilly, Victoria) ou St James's Park (District, Circle)\n⏱ Reserve: 1h (1h30 com a troca da guarda)\n💡 Dica: Vá pelo The Mall vindo de Trafalgar: a avenida vermelha termina no palácio.",
    "tags": [
     "gratis"
    ],
@@ -69,6 +87,24 @@
      "w": 414,
      "h": 394,
      "credit": "Foto do seu PDF"
+    },
+    {
+     "src": "wm/Buckingham_Palace_London_Morning_2020_01_(cropped).jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Buckingham_Palace_London_Morning_2020_01_%28cropped%29.jpg/330px-Buckingham_Palace_London_Morning_2020_01_%28cropped%29.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Buckingham_Palace_London_Morning_2020_01_%28cropped%29.jpg/960px-Buckingham_Palace_London_Morning_2020_01_%28cropped%29.jpg",
+     "w": 960,
+     "h": 575,
+     "credit": "Julian Herzog (Website) · CC BY 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Buckingham_Palace_London_Morning_2020_01_(cropped).jpg"
+    },
+    {
+     "src": "wm/Buckingham_Palace_Garden_Party_in_2024.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Buckingham_Palace_Garden_Party_in_2024.jpg/330px-Buckingham_Palace_Garden_Party_in_2024.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Buckingham_Palace_Garden_Party_in_2024.jpg/960px-Buckingham_Palace_Garden_Party_in_2024.jpg",
+     "w": 960,
+     "h": 653,
+     "credit": "Tony Hisgett · CC BY 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Buckingham_Palace_Garden_Party_in_2024.jpg"
     }
    ]
   },
@@ -80,7 +116,7 @@
    "address": "Marlborough Rd, London SW1A 1BS",
    "hours": "Não abre ao público — só vista externa",
    "price": "Grátis (por fora)",
-   "info": "Palácio de tijolos vermelhos construído por Henrique VIII nos anos 1530 — um dos mais antigos de Londres e ainda a sede oficial da corte (\"Court of St James's\").\n• Tem guardas de casaco vermelho e chapéu de pele na portaria (Friary Court).\n• Parte da cerimônia da troca da guarda começa aqui: a banda e a guarda saem rumo ao Buckingham pouco antes das 11h.\n• Fica no fim da Pall Mall, ao lado da Clarence House, entre o St James's Park e Piccadilly.",
+   "info": "Palácio de tijolos vermelhos construído por Henrique VIII nos anos 1530 — um dos mais antigos de Londres e ainda a sede oficial da corte (\"Court of St James's\").\n• Tem guardas de casaco vermelho e chapéu de pele na portaria (Friary Court).\n• Parte da cerimônia da troca da guarda começa aqui: a banda e a guarda saem rumo ao Buckingham pouco antes das 11h.\n• Fica no fim da Pall Mall, ao lado da Clarence House, entre o St James's Park e Piccadilly.\n🚇 Metrô: Green Park (Jubilee, Piccadilly, Victoria)\n⏱ Reserve: 15 min\n💡 Dica: Passe aqui no caminho entre Piccadilly e o Buckingham.",
    "tags": [
     "gratis"
    ],
@@ -106,7 +142,7 @@
    "address": "St James's Park, London SW1A 2BJ",
    "hours": "5h–24h",
    "price": "Grátis",
-   "info": "O parque real mais antigo de Londres, entre o Buckingham e o Big Ben.\n• Da Blue Bridge (ponte azul sobre o lago) você vê o Buckingham de um lado e a London Eye do outro.\n• Os pelicanos do parque são alimentados por volta das 14h30.\n• Esquilos bem acostumados com gente.",
+   "info": "O parque real mais antigo de Londres, entre o Buckingham e o Big Ben.\n• Da Blue Bridge (ponte azul sobre o lago) você vê o Buckingham de um lado e a London Eye do outro.\n• Os pelicanos do parque são alimentados por volta das 14h30.\n• Esquilos bem acostumados com gente.\n🚇 Metrô: St James's Park (District, Circle)\n⏱ Reserve: 30–60 min\n💡 Dica: Atravesse o parque a pé entre o Big Ben e o Buckingham — é o caminho mais bonito.",
    "tags": [
     "gratis"
    ],
@@ -150,7 +186,7 @@
    "address": "Tower Bridge Rd, London SE1 2UP",
    "hours": "Ponte 24h · exposição 9h30–18h",
    "price": "Ponte grátis · exposição (passarela de vidro) ~£14",
-   "info": "O cartão-postal de Londres: ponte levadiça de 1894.\n• Atravessar a pé é grátis. A exposição paga leva às passarelas altas com chão de vidro.\n• A ponte abre para navios algumas vezes por semana: os horários (bridge lift times) saem no site — vale a pena ver.\n• Fotos boas: do Butler's Wharf, de St Katharine Docks e do Queen's Walk.",
+   "info": "O cartão-postal de Londres: ponte levadiça de 1894.\n• Atravessar a pé é grátis. A exposição paga leva às passarelas altas com chão de vidro.\n• A ponte abre para navios algumas vezes por semana: os horários (bridge lift times) saem no site — vale a pena ver.\n• Fotos boas: do Butler's Wharf, de St Katharine Docks e do Queen's Walk.\n🚇 Metrô: Tower Hill (District, Circle) ou London Bridge (Jubilee, Northern)\n⏱ Reserve: 30 min (1h30 com a exposição)\n💡 Dica: A Torre de Londres (joias da coroa) fica colada — dá para juntar no mesmo passeio.",
    "tags": [
     "gratis"
    ],
@@ -185,7 +221,7 @@
    "address": "Trafalgar Square, London WC2N 5DS",
    "hours": "24h",
    "price": "Grátis",
-   "info": "Praça central com a Coluna de Nelson e os quatro leões de bronze.\n• A National Gallery (grátis) fica no alto da praça, com vista para o Big Ben pela Whitehall.\n• Árvore de Natal presente da Noruega, acesa no início de dezembro, e feira de Natal (ver Mercados).\n• O One Direction gravou cenas do clipe de \"One Thing\" em Londres — a praça é parada obrigatória para fã.",
+   "info": "Praça central com a Coluna de Nelson e os quatro leões de bronze.\n• A National Gallery (grátis) fica no alto da praça, com vista para o Big Ben pela Whitehall.\n• Árvore de Natal presente da Noruega, acesa no início de dezembro, e feira de Natal (ver Mercados).\n• O One Direction gravou cenas do clipe de \"One Thing\" em Londres — a praça é parada obrigatória para fã.\n🚇 Metrô: Charing Cross (Bakerloo, Northern) ou Embankment\n⏱ Reserve: 30 min (+1–2h se entrar na National Gallery)\n💡 Dica: A escadaria da National Gallery tem a melhor vista da praça e da árvore de Natal.",
    "tags": [
     "gratis",
     "natal"
@@ -233,7 +269,7 @@
    "address": "Piccadilly Circus, London W1J 9HS",
    "hours": "24h (lojas ~10h–22h)",
    "price": "Grátis",
-   "info": "Cruzamento famoso pelos telões luminosos e pela estátua de Eros.\n• Porta de entrada para Soho, Chinatown, Regent Street e Leicester Square.\n• À noite os telões ficam mais bonitos.\n• Na rua Piccadilly ficam a Fortnum & Mason e a Burlington Arcade.",
+   "info": "Cruzamento famoso pelos telões luminosos e pela estátua de Eros.\n• Porta de entrada para Soho, Chinatown, Regent Street e Leicester Square.\n• À noite os telões ficam mais bonitos.\n• Na rua Piccadilly ficam a Fortnum & Mason e a Burlington Arcade.\n🚇 Metrô: Piccadilly Circus (Bakerloo, Piccadilly)\n⏱ Reserve: 20–30 min\n💡 Dica: Volte à noite: os telões e as luzes de Natal da Regent Street ficam muito mais bonitos.",
    "tags": [
     "gratis"
    ],
@@ -257,6 +293,15 @@
      "h": 865,
      "credit": "Jim Osley · CC BY-SA 2.0",
      "url": "https://commons.wikimedia.org/wiki/File:Canopy,_Criterion_Theatre_-_geograph.org.uk_-_4367006.jpg"
+    },
+    {
+     "src": "wm/County_Fire_Office_attic_storey,_Piccadilly_Circus.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/County_Fire_Office_attic_storey%2C_Piccadilly_Circus.jpg/330px-County_Fire_Office_attic_storey%2C_Piccadilly_Circus.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/County_Fire_Office_attic_storey%2C_Piccadilly_Circus.jpg/960px-County_Fire_Office_attic_storey%2C_Piccadilly_Circus.jpg",
+     "w": 960,
+     "h": 720,
+     "credit": "Cristian Bortes from Cluj-Napoca, Romania · CC BY 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:County_Fire_Office_attic_storey,_Piccadilly_Circus.jpg"
     }
    ]
   },
@@ -268,7 +313,7 @@
    "address": "Gerrard Street, London W1D 6JA",
    "hours": "~11h–23h (média das lojas e restaurantes)",
    "price": "£0,00 (entrada livre)",
-   "info": "Bairro chinês no meio do Soho, com portões chineses, lanternas vermelhas e até cabine telefônica em estilo oriental.\n• Cheio de padarias, casas de chá, bubble tea e restaurantes baratos.\n• Fica a 2 min de Leicester Square (feira de Natal) e de Piccadilly.\n• Estações: Leicester Square (Northern/Piccadilly) ou Piccadilly Circus (Bakerloo/Piccadilly).",
+   "info": "Bairro chinês no meio do Soho, com portões chineses, lanternas vermelhas e até cabine telefônica em estilo oriental.\n• Cheio de padarias, casas de chá, bubble tea e restaurantes baratos.\n• Fica a 2 min de Leicester Square (feira de Natal) e de Piccadilly.\n🚇 Metrô: Leicester Square (Northern, Piccadilly) ou Piccadilly Circus (Bakerloo, Piccadilly)\n⏱ Reserve: 30–60 min (mais se for comer)\n💡 Dica: Bom lugar para um jantar barato antes de ver as luzes do Soho.",
    "tags": [
     "gratis"
    ],
@@ -292,6 +337,15 @@
      "w": 400,
      "h": 589,
      "credit": "Foto do seu PDF"
+    },
+    {
+     "src": "wm/Bilingual_StreetSign_in_LondonChinaTown.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Bilingual_StreetSign_in_LondonChinaTown.jpg/330px-Bilingual_StreetSign_in_LondonChinaTown.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Bilingual_StreetSign_in_LondonChinaTown.jpg/960px-Bilingual_StreetSign_in_LondonChinaTown.jpg",
+     "w": 960,
+     "h": 638,
+     "credit": "The original uploader was SElephant at Chinese Wikipedia. · CC BY-SA 3.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Bilingual_StreetSign_in_LondonChinaTown.jpg"
     }
    ]
   },
@@ -303,7 +357,7 @@
    "address": "Carnaby Street, Soho, London W1B 5PW",
    "hours": "Lojas seg–sáb 10h–20h, dom 12h–18h (média)",
    "price": "Grátis",
-   "info": "Rua para compras, conhecer restaurantes e ver as luzes de Natal (corrigi: o nome certo é Carnaby Street).\n• A decoração de Natal é temática e muda todo ano; costuma acender no começo de novembro.\n• Ícone dos anos 60 (Swinging London); só pedestres.\n• Kingly Court, do lado, é um pátio de 3 andares só de restaurantes.",
+   "info": "Rua para compras, conhecer restaurantes e ver as luzes de Natal (corrigi: o nome certo é Carnaby Street).\n• A decoração de Natal é temática e muda todo ano; costuma acender no começo de novembro.\n• Ícone dos anos 60 (Swinging London); só pedestres.\n• Kingly Court, do lado, é um pátio de 3 andares só de restaurantes.\n🚇 Metrô: Oxford Circus (Bakerloo, Central, Victoria)\n⏱ Reserve: 1h\n💡 Dica: A decoração de Natal fica melhor depois que escurece (~16h30 em novembro).",
    "tags": [
     "gratis",
     "natal"
@@ -334,6 +388,15 @@
      "w": 354,
      "h": 474,
      "credit": "Foto do seu PDF"
+    },
+    {
+     "src": "wm/Carnaby_Street_London_-_September_2006.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Carnaby_Street_London_-_September_2006.jpg/330px-Carnaby_Street_London_-_September_2006.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Carnaby_Street_London_-_September_2006.jpg/960px-Carnaby_Street_London_-_September_2006.jpg",
+     "w": 960,
+     "h": 1440,
+     "credit": "Diliff · CC BY 2.5",
+     "url": "https://commons.wikimedia.org/wiki/File:Carnaby_Street_London_-_September_2006.jpg"
     }
    ]
   },
@@ -345,7 +408,7 @@
    "address": "41 The Piazza, London WC2E 8RF",
    "hours": "Lojas 10h–20h, dom 11h–18h",
    "price": "Grátis",
-   "info": "Bairro turístico com mercados, artistas de rua, luzes e lojas.\n• No Natal: árvore gigante na piazza, sinos dourados enormes no Market Building e neve artificial de hora em hora em dezembro (2026).\n• Ao redor: Neal's Yard, Seven Dials, The Yards e o Royal Opera House.\n• Estação Covent Garden (Piccadilly) — às vezes é mais rápido descer em Leicester Square e andar.",
+   "info": "Bairro turístico com mercados, artistas de rua, luzes e lojas.\n• No Natal: árvore gigante na piazza, sinos dourados enormes no Market Building e neve artificial de hora em hora em dezembro (2026).\n• Ao redor: Neal's Yard, Seven Dials, The Yards e o Royal Opera House.\n🚇 Metrô: Covent Garden (Piccadilly)\n⏱ Reserve: 1–2h\n💡 Dica: A estação Covent Garden funciona com elevadores e lota; Leicester Square fica a 5 min a pé e costuma ser mais rápido.",
    "tags": [
     "gratis",
     "natal"
@@ -371,6 +434,24 @@
      "w": 422,
      "h": 353,
      "credit": "Foto do seu PDF"
+    },
+    {
+     "src": "wm/Covent_Garden_Interior_May_2006_crop.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Covent_Garden_Interior_May_2006_crop.jpg/330px-Covent_Garden_Interior_May_2006_crop.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Covent_Garden_Interior_May_2006_crop.jpg/960px-Covent_Garden_Interior_May_2006_crop.jpg",
+     "w": 960,
+     "h": 745,
+     "credit": "Covent_Garden_Interior_May_2006.jpg: Diliff\nderivative work: SilkTork (talk) · CC BY 2.5",
+     "url": "https://commons.wikimedia.org/wiki/File:Covent_Garden_Interior_May_2006_crop.jpg"
+    },
+    {
+     "src": "wm/2005-04-09_-_United_Kingdom_-_England_-_London_-_Covent_Garden_Performer_4887800166.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/2005-04-09_-_United_Kingdom_-_England_-_London_-_Covent_Garden_Performer_4887800166.jpg/330px-2005-04-09_-_United_Kingdom_-_England_-_London_-_Covent_Garden_Performer_4887800166.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/2005-04-09_-_United_Kingdom_-_England_-_London_-_Covent_Garden_Performer_4887800166.jpg/960px-2005-04-09_-_United_Kingdom_-_England_-_London_-_Covent_Garden_Performer_4887800166.jpg",
+     "w": 960,
+     "h": 640,
+     "credit": "CGP Grey · CC BY 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:2005-04-09_-_United_Kingdom_-_England_-_London_-_Covent_Garden_Performer_4887800166.jpg"
     }
    ]
   },
@@ -382,7 +463,7 @@
    "address": "Seven Dials, London WC2H 9HD",
    "hours": "Lojas ~10h–19h (média)",
    "price": "Grátis",
-   "info": "Cruzamento de sete ruas com uma coluna de relógios de sol no meio, cheio de lojas independentes.\n• Seven Dials Market: food hall coberto (Earlham St) com várias barracas.\n• Decoração de Natal nas ruas em volta.\n• Colado em Neal's Yard e Covent Garden.",
+   "info": "Cruzamento de sete ruas com uma coluna de relógios de sol no meio, cheio de lojas independentes.\n• Seven Dials Market: food hall coberto (Earlham St) com várias barracas.\n• Decoração de Natal nas ruas em volta.\n• Colado em Neal's Yard e Covent Garden.\n🚇 Metrô: Covent Garden (Piccadilly) ou Tottenham Court Road (Central, Northern, Elizabeth)\n⏱ Reserve: 30–60 min\n💡 Dica: Junte com Neal's Yard (o pátio colorido) — fica a 2 min.",
    "tags": [
     "gratis",
     "natal"
@@ -418,7 +499,7 @@
    "address": "St Martin's Courtyard, 17 Slingsby Pl, London WC2E 9AB",
    "hours": "Lojas ~10h–19h; restaurantes até ~23h",
    "price": "Grátis",
-   "info": "Conjunto de pátios e ruazinhas de Covent Garden com boutiques, lojas de marca e restaurantes.\n• Tem colmeias nos telhados e decoração própria no Natal.\n• Estação mais próxima: Leicester Square (~200 m).",
+   "info": "Conjunto de pátios e ruazinhas de Covent Garden com boutiques, lojas de marca e restaurantes.\n• Tem colmeias nos telhados e decoração própria no Natal.\n🚇 Metrô: Leicester Square (Northern, Piccadilly)\n⏱ Reserve: 30 min\n💡 Dica: Passe aqui entre Covent Garden e Leicester Square.",
    "tags": [
     "gratis",
     "natal"
@@ -445,7 +526,7 @@
    "address": "Oxford Street, London W1C 1DX",
    "hours": "Lojas seg–sáb 10h–21h, dom 12h–18h",
    "price": "Grátis",
-   "info": "A rua de compras mais famosa de Londres (Primark, Zara, Nike, lojas de departamento).\n• Luzes de Natal a rua inteira — acendem no começo de novembro.\n• Selfridges e John Lewis (com o 1864 Rooftop) ficam aqui.\n• Estações: Marble Arch, Bond Street, Oxford Circus e Tottenham Court Road.",
+   "info": "A rua de compras mais famosa de Londres (Primark, Zara, Nike, lojas de departamento).\n• Luzes de Natal a rua inteira — acendem no começo de novembro.\n• Selfridges e John Lewis (com o 1864 Rooftop) ficam aqui.\n🚇 Metrô: Oxford Circus (Bakerloo, Central, Victoria), Bond Street (Central, Jubilee, Elizabeth), Marble Arch (Central) ou Tottenham Court Road\n⏱ Reserve: 2–3h\n💡 Dica: Sábado é muito cheio; prefira dia de semana de manhã para fazer compras.",
    "tags": [
     "gratis",
     "natal"
@@ -479,6 +560,24 @@
      "h": 806,
      "credit": "Tony Hisgett from Birmingham, UK · CC BY 2.0",
      "url": "https://commons.wikimedia.org/wiki/File:164-182_Oxford_Street_2_(8307476982).jpg"
+    },
+    {
+     "src": "wm/219_Oxford_Street,_W1_(geograph_4159851).jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/219_Oxford_Street%2C_W1_%28geograph_4159851%29.jpg/330px-219_Oxford_Street%2C_W1_%28geograph_4159851%29.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/219_Oxford_Street%2C_W1_%28geograph_4159851%29.jpg/960px-219_Oxford_Street%2C_W1_%28geograph_4159851%29.jpg",
+     "w": 960,
+     "h": 1329,
+     "credit": "Julian Osley · CC BY-SA 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:219_Oxford_Street,_W1_(geograph_4159851).jpg"
+    },
+    {
+     "src": "wm/Building_on_Oxford_Street_in_the_City_of_Westminster,_London_in_spring_2013_(11).JPG",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Building_on_Oxford_Street_in_the_City_of_Westminster%2C_London_in_spring_2013_%2811%29.JPG/330px-Building_on_Oxford_Street_in_the_City_of_Westminster%2C_London_in_spring_2013_%2811%29.JPG",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Building_on_Oxford_Street_in_the_City_of_Westminster%2C_London_in_spring_2013_%2811%29.JPG/960px-Building_on_Oxford_Street_in_the_City_of_Westminster%2C_London_in_spring_2013_%2811%29.JPG",
+     "w": 960,
+     "h": 640,
+     "credit": "Chmee2 · CC BY-SA 3.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Building_on_Oxford_Street_in_the_City_of_Westminster,_London_in_spring_2013_(11).JPG"
     }
    ]
   },
@@ -490,7 +589,7 @@
    "address": "Regent Street, London W1B 4JN",
    "hours": "Lojas ~10h–21h (média)",
    "price": "Grátis",
-   "info": "Rua curva de prédios brancos entre Piccadilly e Oxford Circus.\n• As luzes de Natal com anjos (\"Spirits of Christmas\") são das mais famosas da cidade.\n• Hamleys (loja de brinquedos de 7 andares) e Liberty (prédio Tudor) ficam aqui.",
+   "info": "Rua curva de prédios brancos entre Piccadilly e Oxford Circus.\n• As luzes de Natal com anjos (\"Spirits of Christmas\") são das mais famosas da cidade.\n• Hamleys (loja de brinquedos de 7 andares) e Liberty (prédio Tudor) ficam aqui.\n🚇 Metrô: Oxford Circus (Bakerloo, Central, Victoria) ou Piccadilly Circus (Bakerloo, Piccadilly)\n⏱ Reserve: 1h\n💡 Dica: Desça a rua de Oxford Circus até Piccadilly à noite para ver os anjos iluminados.",
    "tags": [
     "gratis",
     "natal"
@@ -526,7 +625,7 @@
    "address": "New Bond Street, London W1S 1RL",
    "hours": "Lojas seg–sáb 10h–19h, dom 12h–18h",
    "price": "Grátis",
-   "info": "Rua com marcas de luxo — Chanel, Dior, Polo, Cartier…\n• Cheia de luzes e decoração de Natal: as fachadas inteiras das grifes viram decoração (Dior, Cartier).\n• Old Bond Street (lado de Piccadilly) e New Bond Street (lado de Oxford St) são a mesma rua — juntei as duas.",
+   "info": "Rua com marcas de luxo — Chanel, Dior, Polo, Cartier…\n• Cheia de luzes e decoração de Natal: as fachadas inteiras das grifes viram decoração (Dior, Cartier).\n• Old Bond Street (lado de Piccadilly) e New Bond Street (lado de Oxford St) são a mesma rua — juntei as duas.\n🚇 Metrô: Bond Street (Central, Jubilee, Elizabeth) ou Green Park (Jubilee, Piccadilly, Victoria)\n⏱ Reserve: 30–60 min\n💡 Dica: Faça à noite, quando as fachadas das grifes ficam acesas.",
    "tags": [
     "gratis",
     "natal"
@@ -568,7 +667,7 @@
    "address": "51 Piccadilly, London W1J 0QJ",
    "hours": "seg–sáb 10h–19h, dom 11h–17h",
    "price": "Grátis",
-   "info": "Galeria de luxo e a mais antiga de Londres (1819).\n• Bem decorada para o Natal, com guirlandas gigantes.\n• Os \"Beadles\" de cartola cuidam da galeria desde o século XIX.",
+   "info": "Galeria de luxo e a mais antiga de Londres (1819).\n• Bem decorada para o Natal, com guirlandas gigantes.\n• Os \"Beadles\" de cartola cuidam da galeria desde o século XIX.\n• Lojas de joias antigas, relógios, cashmere e perfumes.\n• Regras de 1819 que os Beadles ainda cobram: não pode correr, assobiar nem abrir guarda-chuva lá dentro.\n🚇 Metrô: Green Park (Jubilee, Piccadilly, Victoria) ou Piccadilly Circus\n⏱ Reserve: 20 min\n💡 Dica: A Ladurée (macarons) fica na entrada da galeria.",
    "tags": [
     "gratis",
     "natal"
@@ -587,6 +686,33 @@
      "w": 483,
      "h": 866,
      "credit": "Foto do seu PDF"
+    },
+    {
+     "src": "wm/Burlington_Arcade,_north_entrance.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Burlington_Arcade%2C_north_entrance.jpg/330px-Burlington_Arcade%2C_north_entrance.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Burlington_Arcade%2C_north_entrance.jpg/960px-Burlington_Arcade%2C_north_entrance.jpg",
+     "w": 960,
+     "h": 673,
+     "credit": "Wikimedia Commons · CC BY-SA 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Burlington_Arcade,_north_entrance.jpg"
+    },
+    {
+     "src": "wm/Beadles_New_Uniform_2.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Beadles_New_Uniform_2.jpg/330px-Beadles_New_Uniform_2.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Beadles_New_Uniform_2.jpg/960px-Beadles_New_Uniform_2.jpg",
+     "w": 960,
+     "h": 639,
+     "credit": "Prash2000 · CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Beadles_New_Uniform_2.jpg"
+    },
+    {
+     "src": "wm/Burlington-arcade.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Burlington-arcade.jpg/330px-Burlington-arcade.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Burlington-arcade.jpg/960px-Burlington-arcade.jpg",
+     "w": 960,
+     "h": 494,
+     "credit": "Prash2000 · CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Burlington-arcade.jpg"
     }
    ]
   },
@@ -598,7 +724,7 @@
    "address": "87–135 Brompton Road, London SW1X 7XL",
    "hours": "seg–sáb 10h–21h, dom 12h–18h",
    "price": "Grátis",
-   "info": "Um conjunto de lojas de grife, restaurantes e decoração de Natal!\n• A fachada inteira acende à noite com milhares de luzes.\n• Food Halls (térreo) e a loja de Natal \"Christmas World\" valem a visita.\n• Estação Knightsbridge (Piccadilly).",
+   "info": "Um conjunto de lojas de grife, restaurantes e decoração de Natal!\n• A fachada inteira acende à noite com milhares de luzes.\n• Food Halls (térreo) e a loja de Natal \"Christmas World\" valem a visita.\n🚇 Metrô: Knightsbridge (Piccadilly)\n⏱ Reserve: 1–2h\n💡 Dica: Veja as vitrines de Natal da Brompton Road, que mudam de tema todo ano.",
    "tags": [
     "gratis",
     "natal"
@@ -634,7 +760,7 @@
    "address": "Gracechurch Street, London EC3V 1LT",
    "hours": "Lojas ~10h–17h (seg–sex); passagem aberta 24h",
    "price": "Grátis",
-   "info": "Um dos mercados mais antigos de Londres (século XIV), com teto vitoriano colorido.\n• Decorado para o Natal, com árvore e bolas gigantes.\n• Foi cenário do Beco Diagonal em Harry Potter e a Pedra Filosofal.\n• Fim de semana fica vazio (bom para foto, mas as lojas fecham).",
+   "info": "Um dos mercados mais antigos de Londres (século XIV), com teto vitoriano colorido.\n• Decorado para o Natal, com árvore e bolas gigantes.\n• Foi cenário do Beco Diagonal em Harry Potter e a Pedra Filosofal.\n• Fim de semana fica vazio (bom para foto, mas as lojas fecham).\n🚇 Metrô: Bank (Central, Northern, Waterloo & City, DLR) ou Monument (District, Circle)\n⏱ Reserve: 20–30 min\n💡 Dica: Vá num dia de semana, no horário de almoço, para ver o mercado vivo.",
    "tags": [
     "gratis",
     "natal"
@@ -676,7 +802,7 @@
    "address": "Royal Exchange, London EC3V 3DG",
    "hours": "Pátio e lojas seg–sex ~8h–18h",
    "price": "Grátis",
-   "info": "Antiga bolsa de valores (1844), hoje um pátio coberto com lojas de luxo e bar.\n• Na frente: o Bank of England e a estação Bank.\n• Pertinho de Leadenhall, Sky Garden, Horizon 22 e Garden at 120 — dá para fazer tudo a pé.",
+   "info": "Antiga bolsa de valores (1844), hoje um pátio coberto com lojas de luxo e bar.\n• Na frente: o Bank of England e a estação Bank.\n• Pertinho de Leadenhall, Sky Garden, Horizon 22 e Garden at 120 — dá para fazer tudo a pé.\n🚇 Metrô: Bank (Central, Northern, Waterloo & City, DLR)\n⏱ Reserve: 20 min\n💡 Dica: O Fortnum & Mason Bar, no pátio, é bom para um café ou uma taça de espumante.",
    "tags": [
     "gratis"
    ],
@@ -711,7 +837,7 @@
    "address": "25 Cannon Street, London EC4M 5TA",
    "hours": "Aberto ao público em horário comercial (confirmar)",
    "price": "Grátis",
-   "info": "Jardim escondido com um espelho d'água que reflete a cúpula da Catedral de St Paul.\n• Inaugurado em 2022, projeto do paisagista Tom Stuart-Smith.\n• Fica bem em frente à St Paul's — combine com a Millennium Bridge.",
+   "info": "Jardim escondido com um espelho d'água que reflete a cúpula da Catedral de St Paul.\n• Inaugurado em 2022, projeto do paisagista Tom Stuart-Smith.\n• Fica bem em frente à St Paul's — combine com a Millennium Bridge.\n🚇 Metrô: Mansion House (District, Circle) ou St Paul's (Central)\n⏱ Reserve: 15 min\n💡 Dica: Vá depois de atravessar a Millennium Bridge vindo da Tate Modern.",
    "tags": [
     "gratis"
    ],
@@ -737,7 +863,7 @@
    "address": "Portobello Road, London W11 2DY",
    "hours": "Portobello Market: sáb 9h–18h (dia principal); lojas seg–sáb ~9h–18h",
    "price": "Grátis",
-   "info": "Bairro das casas coloridas e da Portobello Road.\n• Sábado é o dia do mercado de antiguidades completo.\n• A loja de livros do filme \"Um Lugar Chamado Notting Hill\" inspirou-se na The Notting Hill Bookshop (13 Blenheim Crescent).\n• As casas coloridas ficam na própria Portobello Rd, em Lancaster Rd e em St Luke's Mews.\n• O pub Churchill Arms (decorado no Natal) fica perto, em Kensington.",
+   "info": "Bairro das casas coloridas e da Portobello Road.\n• Sábado é o dia do mercado de antiguidades completo.\n• A loja de livros do filme \"Um Lugar Chamado Notting Hill\" inspirou-se na The Notting Hill Bookshop (13 Blenheim Crescent).\n• As casas coloridas ficam na própria Portobello Rd, em Lancaster Rd e em St Luke's Mews.\n• O pub Churchill Arms (decorado no Natal) fica perto, em Kensington.\n🚇 Metrô: Notting Hill Gate (Central, District, Circle) ou Ladbroke Grove (Hammersmith & City, Circle)\n⏱ Reserve: 2–3h\n💡 Dica: Vá no sábado de manhã para pegar o mercado completo, mas chegue cedo (lota depois das 11h).",
    "tags": [
     "gratis"
    ],
@@ -761,6 +887,15 @@
      "h": 720,
      "credit": "Fernando Losada Rodríguez · CC BY-SA 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:Notting_Hill.001_-_London.JPG"
+    },
+    {
+     "src": "wm/Portobello_Road,_Notting_Hill.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Portobello_Road%2C_Notting_Hill.jpg/330px-Portobello_Road%2C_Notting_Hill.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Portobello_Road%2C_Notting_Hill.jpg/960px-Portobello_Road%2C_Notting_Hill.jpg",
+     "w": 960,
+     "h": 720,
+     "credit": "Papertree at English Wikipedia · CC BY-SA 3.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Portobello_Road,_Notting_Hill.jpg"
     }
    ]
   },
@@ -772,7 +907,7 @@
    "address": "Little Venice, Blomfield Road, London W9 2PF",
    "hours": "Livre",
    "price": "Grátis",
-   "info": "Encontro de canais com barquinhos coloridos (narrowboats) e casas brancas — clima bem tranquilo.\n• Waterside Café fica dentro de um barco.\n• Dá para seguir pelo canal até Camden a pé (~50 min) ou de barco (London Waterbus — confirmar se opera em novembro).",
+   "info": "Encontro de canais com barquinhos coloridos (narrowboats) e casas brancas — clima bem tranquilo.\n• Waterside Café fica dentro de um barco.\n• Dá para seguir pelo canal até Camden a pé (~50 min) ou de barco (London Waterbus — confirmar se opera em novembro).\n🚇 Metrô: Warwick Avenue (Bakerloo)\n⏱ Reserve: 1h\n💡 Dica: Dá para emendar com Camden andando pelo Regent's Canal.",
    "tags": [
     "gratis"
    ],
@@ -796,6 +931,24 @@
      "w": 401,
      "h": 808,
      "credit": "Foto do seu PDF"
+    },
+    {
+     "src": "wm/19_Park_Place_Villas.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/19_Park_Place_Villas.jpg/330px-19_Park_Place_Villas.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/19_Park_Place_Villas.jpg/960px-19_Park_Place_Villas.jpg",
+     "w": 960,
+     "h": 720,
+     "credit": "No Swan So Fine · CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:19_Park_Place_Villas.jpg"
+    },
+    {
+     "src": "wm/Calvalcade_2005.JPG",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Calvalcade_2005.JPG/330px-Calvalcade_2005.JPG",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Calvalcade_2005.JPG/960px-Calvalcade_2005.JPG",
+     "w": 960,
+     "h": 640,
+     "credit": "Chris55 (talk). · CC BY 3.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Calvalcade_2005.JPG"
     }
    ]
   },
@@ -807,7 +960,7 @@
    "address": "Primrose Hill, London NW1 4NR",
    "hours": "Aberto 24h",
    "price": "Grátis",
-   "info": "Colina no norte do Regent's Park com uma das melhores vistas do skyline de Londres (dá para ver o The Shard e o BT Tower).\n• Melhor no fim de tarde / pôr do sol.\n• Do lado: a rua Regent's Park Road, com casinhas coloridas e cafés, e Camden a 15 min a pé.",
+   "info": "Colina no norte do Regent's Park com uma das melhores vistas do skyline de Londres (dá para ver o The Shard e o BT Tower).\n• Melhor no fim de tarde / pôr do sol.\n• Do lado: a rua Regent's Park Road, com casinhas coloridas e cafés, e Camden a 15 min a pé.\n🚇 Metrô: Chalk Farm (Northern)\n⏱ Reserve: 1h\n💡 Dica: Suba uns 30 min antes do pôr do sol (~16h em novembro).",
    "tags": [
     "gratis"
    ],
@@ -842,7 +995,7 @@
    "address": "Richmond Green, Richmond TW9 1LX",
    "hours": "Livre",
    "price": "Grátis",
-   "info": "Bairro às margens do Tâmisa onde gravaram a série Ted Lasso.\n• O pub \"Crown & Anchor\" da série é o The Prince's Head, no Richmond Green.\n• Richmond Hill tem uma vista do rio protegida por lei.\n• Richmond Park tem cervos soltos.\n• Fica perto de Kew (Christmas at Kew) — dá para juntar no mesmo dia. Chegue pela District line ou Overground.",
+   "info": "Bairro às margens do Tâmisa onde gravaram a série Ted Lasso.\n• O pub \"Crown & Anchor\" da série é o The Prince's Head, no Richmond Green.\n• Richmond Hill tem uma vista do rio protegida por lei.\n• Richmond Park tem cervos soltos.\n• Fica perto de Kew (Christmas at Kew) — dá para juntar no mesmo dia. Chegue pela District line ou Overground.\n🚇 Metrô: Richmond (District, Overground e trem)\n⏱ Reserve: Meio dia\n💡 Dica: Junte com o Christmas at Kew à noite — Kew Gardens fica a uma estação.",
    "tags": [
     "gratis"
    ],
@@ -857,6 +1010,15 @@
      "h": 549,
      "credit": "Stevekeiretsu · CC BY-SA 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:1-6_Old_Palace_Terrace.jpg"
+    },
+    {
+     "src": "wm/Cmglee_London_Richmond_aerial.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Cmglee_London_Richmond_aerial.jpg/330px-Cmglee_London_Richmond_aerial.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Cmglee_London_Richmond_aerial.jpg/960px-Cmglee_London_Richmond_aerial.jpg",
+     "w": 960,
+     "h": 1280,
+     "credit": "Cmglee · CC BY-SA 3.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Cmglee_London_Richmond_aerial.jpg"
     }
    ]
   },
@@ -868,7 +1030,7 @@
    "address": "Chiswick High Road, London W4",
    "hours": "Lojas ~9h–18h (média)",
    "price": "Grátis",
-   "info": "Bairro elegante, com cafeterias, lojas e casas chiques.\n• Mais vazio, sem muitos turistas.\n• Pubs à margem do rio Tâmisa (Strand-on-the-Green).",
+   "info": "Bairro elegante, com cafeterias, lojas e casas chiques.\n• Mais vazio, sem muitos turistas.\n• Pubs à margem do rio Tâmisa (Strand-on-the-Green).\n• Chiswick House & Gardens: casa de campo palladiana do século XVIII com jardim aberto e grátis.\n• Bom para ver uma Londres mais \"de morador\", sem turistas.\n🚇 Metrô: Turnham Green (District) — para a beira do rio, Kew Bridge (trem)\n⏱ Reserve: 2h\n💡 Dica: Faça a caminhada pela beira do Tâmisa até Strand-on-the-Green e pare num pub.",
    "tags": [
     "gratis"
    ],
@@ -892,6 +1054,24 @@
      "w": 455,
      "h": 471,
      "credit": "Foto do seu PDF"
+    },
+    {
+     "src": "wm/20210602_123430_Looking_east_along_Chiswick_Mall_from_Church_Street.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/20210602_123430_Looking_east_along_Chiswick_Mall_from_Church_Street.jpg/330px-20210602_123430_Looking_east_along_Chiswick_Mall_from_Church_Street.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/20210602_123430_Looking_east_along_Chiswick_Mall_from_Church_Street.jpg/960px-20210602_123430_Looking_east_along_Chiswick_Mall_from_Church_Street.jpg",
+     "w": 960,
+     "h": 515,
+     "credit": "Chiswick Chap · CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:20210602_123430_Looking_east_along_Chiswick_Mall_from_Church_Street.jpg"
+    },
+    {
+     "src": "wm/Boat_Race_Finish_post.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Boat_Race_Finish_post.jpg/330px-Boat_Race_Finish_post.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Boat_Race_Finish_post.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "w": 800,
+     "h": 624,
+     "credit": "Pointillist at English Wikipedia · CC BY-SA 3.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Boat_Race_Finish_post.jpg"
     }
    ]
   },
@@ -903,7 +1083,7 @@
    "address": "Canary Wharf Underground Station, London E14 5AH",
    "hours": "Lojas seg–sáb 10h–20h, dom 12h–18h",
    "price": "Grátis",
-   "info": "Parte rica, a \"Manhattan inglesa\" — distrito financeiro de arranha-céus.\n• Local ótimo para pegar o Uber Boat (passa pela Tower Bridge).\n• Crossrail Place Roof Garden fica aqui (jardim suspenso grátis).\n• Elizabeth line e Jubilee line chegam aqui rápido.",
+   "info": "Parte rica, a \"Manhattan inglesa\" — distrito financeiro de arranha-céus.\n• Local ótimo para pegar o Uber Boat (passa pela Tower Bridge).\n• Crossrail Place Roof Garden fica aqui (jardim suspenso grátis).\n• Elizabeth line e Jubilee line chegam aqui rápido.\n🚇 Metrô: Canary Wharf (Jubilee, Elizabeth, DLR)\n⏱ Reserve: 1–2h\n💡 Dica: Os prédios ficam mais bonitos à noite, refletidos nas docas.",
    "tags": [
     "gratis"
    ],
@@ -956,7 +1136,7 @@
    "address": "Butler's Wharf, Shad Thames, London SE1 2YE",
    "hours": "Livre (restaurantes ~12h–23h)",
    "price": "Grátis",
-   "info": "Um local mais tranquilo e com uma vista linda para a ponte.\n• Restaurantes e cafeterias mais intimistas.\n• A rua Shad Thames, atrás, tem passarelas de ferro entre antigos armazéns.",
+   "info": "Um local mais tranquilo e com uma vista linda para a ponte.\n• Restaurantes e cafeterias mais intimistas.\n• A rua Shad Thames, atrás, tem passarelas de ferro entre antigos armazéns.\n• Os prédios eram armazéns de chá, café e especiarias do século XIX — hoje são apartamentos e restaurantes.\n• Junte com Hay's Galleria e o Winter by the River, que ficam no mesmo calçadão.\n🚇 Metrô: London Bridge (Jubilee, Northern) ou Tower Hill + travessia da Tower Bridge\n⏱ Reserve: 30 min\n💡 Dica: É o melhor lugar para fotografar a Tower Bridge acesa à noite.",
    "tags": [
     "gratis"
    ],
@@ -974,6 +1154,24 @@
      "w": 501,
      "h": 339,
      "credit": "Foto do seu PDF"
+    },
+    {
+     "src": "wm/Butlers_Wharf_from_Tower_Bridge.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Butlers_Wharf_from_Tower_Bridge.jpg/330px-Butlers_Wharf_from_Tower_Bridge.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Butlers_Wharf_from_Tower_Bridge.jpg/960px-Butlers_Wharf_from_Tower_Bridge.jpg",
+     "w": 960,
+     "h": 524,
+     "credit": "Oosoom · CC BY-SA 3.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Butlers_Wharf_from_Tower_Bridge.jpg"
+    },
+    {
+     "src": "wm/Butlers_Wharf.JPG",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Butlers_Wharf.JPG/330px-Butlers_Wharf.JPG",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Butlers_Wharf.JPG/960px-Butlers_Wharf.JPG",
+     "w": 960,
+     "h": 720,
+     "credit": "C. G. P. Grey · CC BY 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Butlers_Wharf.JPG"
     }
    ]
   },
@@ -985,7 +1183,7 @@
    "address": "1 Battle Bridge Lane, London SE1 2HD",
    "hours": "Lojas e bares ~10h–22h (média)",
    "price": "Grátis",
-   "info": "Galeria histórica, com lojas — um antigo cais coberto com teto de vidro.\n• Perto da Tower Bridge.\n• No Natal faz parte do Winter by the River: vinho quente e cantos de Natal.\n• A escultura \"The Navigators\" (barco-robô) fica no meio.",
+   "info": "Galeria histórica, com lojas — um antigo cais coberto com teto de vidro.\n• Perto da Tower Bridge.\n• No Natal faz parte do Winter by the River: vinho quente e cantos de Natal.\n• A escultura \"The Navigators\" (barco-robô) fica no meio.\n🚇 Metrô: London Bridge (Jubilee, Northern)\n⏱ Reserve: 20–30 min\n💡 Dica: Siga pelo calçadão até a Tower Bridge (10 min).",
    "tags": [
     "gratis",
     "natal"
@@ -1021,7 +1219,7 @@
    "address": "50 St Katharine's Way, London E1W 1LA",
    "hours": "Livre",
    "price": "Grátis",
-   "info": "Marina escondida ao lado da Torre de Londres, com iates e restaurantes.\n• Dickens Inn: pub de madeira com flores na fachada.\n• Recebe o Victorian Christmas Market no Natal.",
+   "info": "Marina escondida ao lado da Torre de Londres, com iates e restaurantes.\n• Dickens Inn: pub de madeira com flores na fachada.\n• Recebe o Victorian Christmas Market no Natal.\n• Bom lugar para um café ou almoço tranquilo, longe da multidão da Tower Bridge.\n• Os iates e barcos antigos ficam bem iluminados no Natal.\n🚇 Metrô: Tower Hill (District, Circle) ou Tower Gateway (DLR)\n⏱ Reserve: 30–45 min\n💡 Dica: Fica a 5 min da Torre de Londres e da Tower Bridge — junte os três.",
    "tags": [
     "gratis",
     "natal"
@@ -1057,7 +1255,7 @@
    "address": "Thames Embankment, London SE1 9JE",
    "hours": "24h",
    "price": "Grátis",
-   "info": "Ponte de pedestres entre a Catedral de St Paul e a Tate Modern.\n• Aparece destruída em Harry Potter e o Enigma do Príncipe.\n• Vista da St Paul's de um lado e do The Shard/Tower Bridge do outro.",
+   "info": "Ponte de pedestres entre a Catedral de St Paul e a Tate Modern.\n• Aparece destruída em Harry Potter e o Enigma do Príncipe.\n• Vista da St Paul's de um lado e do The Shard/Tower Bridge do outro.\n• Inaugurada em 2000, balançou tanto que fechou dois dias depois — ganhou o apelido de \"Wobbly Bridge\" e só reabriu em 2002.\n• No lado sul: Tate Modern (grátis) e o Shakespeare's Globe.\n🚇 Metrô: St Paul's (Central) ou Blackfriars (District, Circle)\n⏱ Reserve: 20–30 min\n💡 Dica: Atravesse olhando para a cúpula da St Paul's — a foto clássica é do meio da ponte.",
    "tags": [
     "gratis"
    ],
@@ -1092,7 +1290,7 @@
    "address": "Queen's Walk, London SE1 7PB",
    "hours": "Livre",
    "price": "Grátis",
-   "info": "Calçadão à beira do Tâmisa que vai da London Eye até a Tower Bridge (corrigi o nome: Queen's Walk).\n• Artistas de rua, feira de livros usados sob a Waterloo Bridge e skate park.\n• No Natal: Southbank Centre Winter Market.",
+   "info": "Calçadão à beira do Tâmisa que vai da London Eye até a Tower Bridge (corrigi o nome: Queen's Walk).\n• Artistas de rua, feira de livros usados sob a Waterloo Bridge e skate park.\n• No Natal: Southbank Centre Winter Market.\n🚇 Metrô: Waterloo (Bakerloo, Jubilee, Northern, Waterloo & City) ou Westminster\n⏱ Reserve: 1–2h a pé\n💡 Dica: Caminhe da London Eye até a Tower Bridge no fim da tarde: as luzes acendem pelo caminho.",
    "tags": [
     "gratis",
     "natal"
@@ -1137,7 +1335,7 @@
    "address": "Cutty Sark Gardens, Greenwich, London SE10",
    "hours": "Livre (Greenwich Market 10h–17h30)",
    "price": "Grátis",
-   "info": "Bairro mais histórico, na margem do rio Tâmisa.\n• Linha do meridiano (Royal Observatory).\n• Navio Cutty Sark, Greenwich Market (feira coberta com comida) e Greenwich Park com vista do skyline.\n• Chegue pelo Uber Boat (passeio bonito) ou DLR.",
+   "info": "Bairro mais histórico, na margem do rio Tâmisa.\n• Linha do meridiano (Royal Observatory).\n• Navio Cutty Sark, Greenwich Market (feira coberta com comida) e Greenwich Park com vista do skyline.\n• Chegue pelo Uber Boat (passeio bonito) ou DLR.\n🚇 Metrô: Cutty Sark (DLR) ou Greenwich Pier (Uber Boat)\n⏱ Reserve: Meio dia\n💡 Dica: Suba o Greenwich Park até o Royal Observatory para a vista do skyline de Canary Wharf.",
    "tags": [
     "gratis"
    ],
@@ -1173,7 +1371,7 @@
    "address": "Strand, London WC2R 1LA",
    "hours": "Pátio 8h–23h; galerias 10h–18h",
    "price": "Grátis · patinação £11–28,50",
-   "info": "Palácio neoclássico à beira do rio com um pátio enorme.\n• No inverno o pátio vira rinque de patinação ao lado de uma árvore de Natal gigante (2026: 11/nov a 10/jan).\n• Courtauld Gallery (Van Gogh, Manet) no mesmo prédio.",
+   "info": "Palácio neoclássico à beira do rio com um pátio enorme.\n• No inverno o pátio vira rinque de patinação ao lado de uma árvore de Natal gigante (2026: 11/nov a 10/jan).\n• Courtauld Gallery (Van Gogh, Manet) no mesmo prédio.\n🚇 Metrô: Temple (District, Circle) ou Covent Garden\n⏱ Reserve: 1h (1h30 com patinação)\n💡 Dica: As sessões de patinação no fim de tarde esgotam — compre antes.",
    "tags": [
     "natal"
    ],
@@ -1213,7 +1411,7 @@
    "address": "Cromwell Road, London SW7 5BD",
    "hours": "10h–17h50 todos os dias",
    "price": "Grátis (rinque de patinação no inverno é pago)",
-   "info": "Museu de história natural num prédio que parece uma catedral.\n• Hintze Hall com o esqueleto da baleia-azul \"Hope\", galeria dos dinossauros e o terremoto simulado.\n• No inverno tem rinque de patinação no jardim (2026: de ~19/nov a 3/jan).\n• Do lado: Victoria & Albert Museum e Science Museum (também grátis). Estação South Kensington.",
+   "info": "Museu de história natural num prédio que parece uma catedral.\n• Hintze Hall com o esqueleto da baleia-azul \"Hope\", galeria dos dinossauros e o terremoto simulado.\n• No inverno tem rinque de patinação no jardim (2026: de ~19/nov a 3/jan).\n• Do lado: Victoria & Albert Museum e Science Museum (também grátis). Estação South Kensington.\n🚇 Metrô: South Kensington (District, Circle, Piccadilly)\n⏱ Reserve: 2–3h\n💡 Dica: Chegue na abertura (10h): a fila da entrada da Cromwell Road cresce rápido.",
    "tags": [
     "gratis",
     "natal"
@@ -1258,7 +1456,7 @@
    "address": "Now Building, Denmark Street, London WC2H 8LH",
    "hours": "~8h–24h",
    "price": "Grátis",
-   "info": "Espaço com telões imersivos do chão ao teto (The Now Building) que exibem obras e vídeos que mudam o tempo todo.\n• Fica na saída da estação Tottenham Court Road (Elizabeth/Central/Northern).\n• Denmark Street, ao lado, é a \"Tin Pan Alley\" — rua das lojas de guitarra.",
+   "info": "Espaço com telões imersivos do chão ao teto (The Now Building) que exibem obras e vídeos que mudam o tempo todo.\n• Fica na saída da estação Tottenham Court Road (Elizabeth/Central/Northern).\n• Denmark Street, ao lado, é a \"Tin Pan Alley\" — rua das lojas de guitarra.\n🚇 Metrô: Tottenham Court Road (Central, Northern, Elizabeth)\n⏱ Reserve: 20–30 min\n💡 Dica: Passe aqui no caminho entre Oxford Street e Covent Garden.",
    "tags": [
     "gratis"
    ],
@@ -1284,7 +1482,7 @@
    "address": "Camden Market, 54–56 Camden Lock Place, London NW1 8AF",
    "hours": "10h–18h (comidas até mais tarde)",
    "price": "Grátis",
-   "info": "Bairro alternativo e bem lotado, turístico (Camden Town).\n• Centenas de barracas de comida de rua do mundo todo, lojas de roupa vintage e o canal.\n• Placa do Camden Lock na ponte — foto clássica.\n• Estação Camden Town (Northern) — no domingo à tarde ela pode ficar só de saída.",
+   "info": "Bairro alternativo e bem lotado, turístico (Camden Town).\n• Centenas de barracas de comida de rua do mundo todo, lojas de roupa vintage e o canal.\n• Placa do Camden Lock na ponte — foto clássica.\n🚇 Metrô: Camden Town (Northern) ou Chalk Farm (Northern)\n⏱ Reserve: 2–3h\n💡 Dica: No domingo à tarde a estação Camden Town pode ficar só de saída — volte por Chalk Farm.",
    "tags": [
     "gratis"
    ],
@@ -1308,6 +1506,24 @@
      "w": 174,
      "h": 494,
      "credit": "Foto do seu PDF"
+    },
+    {
+     "src": "wm/Camden_markets_entrance.JPG",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Camden_markets_entrance.JPG/330px-Camden_markets_entrance.JPG",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Camden_markets_entrance.JPG/960px-Camden_markets_entrance.JPG",
+     "w": 960,
+     "h": 720,
+     "credit": "en:User:Grim23 · CC BY-SA 3.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Camden_markets_entrance.JPG"
+    },
+    {
+     "src": "wm/Camden_Lock_Market.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Camden_Lock_Market.jpg/330px-Camden_Lock_Market.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Camden_Lock_Market.jpg/960px-Camden_Lock_Market.jpg",
+     "w": 960,
+     "h": 417,
+     "credit": "Julian vernot · CC BY-SA 3.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Camden_Lock_Market.jpg"
     }
    ]
   },
@@ -1319,7 +1535,7 @@
    "address": "8 Southwark Street, London SE1 1TL",
    "hours": "seg–sex 10h–17h, sáb 9h–17h, dom 10h–16h",
    "price": "Grátis",
-   "info": "Mercadão mais antigo e famoso de Londres (mais de mil anos!).\n• Comidas típicas e famosas, obrigatório experimentar.\n• Lojinhas de lembrancinha (ímã, bolsas…).\n• Vá com fome e cedo — perto do meio-dia lota. Estação London Bridge.",
+   "info": "Mercadão mais antigo e famoso de Londres (mais de mil anos!).\n• Comidas típicas e famosas, obrigatório experimentar.\n• Lojinhas de lembrancinha (ímã, bolsas…).\n• Vá com fome e cedo — perto do meio-dia lota. Estação London Bridge.\n🚇 Metrô: London Bridge (Jubilee, Northern)\n⏱ Reserve: 1–2h\n💡 Dica: Vá cedo, de preferência de quarta a sexta, e prove de várias barracas dividindo.",
    "tags": [
     "gratis"
    ],
@@ -1352,6 +1568,24 @@
      "h": 639,
      "credit": "Jack Gavigan · CC BY-SA 3.0",
      "url": "https://commons.wikimedia.org/wiki/File:BoroughMarketVegetableStall.jpg"
+    },
+    {
+     "src": "wm/Borough_Market_Sign.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Borough_Market_Sign.jpg/330px-Borough_Market_Sign.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Borough_Market_Sign.jpg/960px-Borough_Market_Sign.jpg",
+     "w": 960,
+     "h": 810,
+     "credit": "Netherzone · CC0",
+     "url": "https://commons.wikimedia.org/wiki/File:Borough_Market_Sign.jpg"
+    },
+    {
+     "src": "wm/Borough_Market_Viaduct.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Borough_Market_Viaduct.jpg/330px-Borough_Market_Viaduct.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Borough_Market_Viaduct.jpg/960px-Borough_Market_Viaduct.jpg",
+     "w": 960,
+     "h": 541,
+     "credit": "Ivor the driver · CC BY 3.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Borough_Market_Viaduct.jpg"
     }
    ]
   },
@@ -1363,7 +1597,7 @@
    "address": "Riverside Building, County Hall, London SE1 7PB",
    "hours": "seg–sex 11h–18h; sáb–dom 10h–20h30 (varia)",
    "price": "~£29–35 online (Fast Track ~£45)",
-   "info": "Roda-gigante de 135 m à beira do Tâmisa; uma volta leva uns 30 min.\n• Compre online com horário marcado (mais barato que na hora).\n• O pôr do sol (~16h em novembro) é o horário mais disputado.\n• Em frente ao Big Ben — do outro lado da Westminster Bridge.",
+   "info": "Roda-gigante de 135 m à beira do Tâmisa; uma volta leva uns 30 min.\n• Compre online com horário marcado (mais barato que na hora).\n• O pôr do sol (~16h em novembro) é o horário mais disputado.\n• Em frente ao Big Ben — do outro lado da Westminster Bridge.\n🚇 Metrô: Waterloo (Bakerloo, Jubilee, Northern, Waterloo & City) ou Westminster\n⏱ Reserve: 1h (30 min de volta + fila)\n💡 Dica: Compre online para um horário perto do pôr do sol.",
    "tags": [
     "reserva"
    ],
@@ -1396,6 +1630,15 @@
      "h": 640,
      "credit": "LA(PHOT) PAUL A'BARROW · OGL v1.0",
      "url": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_the_London_Eye._MOD_45146076.jpg"
+    },
+    {
+     "src": "wm/Eye_Pod_1.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Eye_Pod_1.jpg/330px-Eye_Pod_1.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Eye_Pod_1.jpg/960px-Eye_Pod_1.jpg",
+     "w": 960,
+     "h": 720,
+     "credit": "Misterweiss at English Wikipedia · Public domain",
+     "url": "https://commons.wikimedia.org/wiki/File:Eye_Pod_1.jpg"
     }
    ]
   },
@@ -1407,7 +1650,7 @@
    "address": "22 Bishopsgate, London EC2N 4BQ",
    "hours": "seg–sex 10h–18h, sáb 10h–17h, dom 10h–16h",
    "price": "Grátis (reserva obrigatória)",
-   "info": "Mirante mais alto da Europa (254 m, 58º andar) e de graça.\n• Tem que fazer reserva, mas é gratuito: os ingressos saem com até ~60 dias de antecedência (às 10h).\n• Leve documento com foto (o nome tem que bater com a reserva) — tem segurança tipo aeroporto.\n• Do lado: Sky Garden, Garden at 120 e Leadenhall.",
+   "info": "Mirante mais alto da Europa (254 m, 58º andar) e de graça.\n• Tem que fazer reserva, mas é gratuito: os ingressos saem com até ~60 dias de antecedência (às 10h).\n• Leve documento com foto (o nome tem que bater com a reserva) — tem segurança tipo aeroporto.\n• Do lado: Sky Garden, Garden at 120 e Leadenhall.\n🚇 Metrô: Liverpool Street (Central, Circle, Elizabeth, Metropolitan, Hammersmith & City) ou Bank\n⏱ Reserve: 45–60 min\n💡 Dica: Os horários do fim da tarde somem primeiro — marque um lembrete para o dia em que abrem.",
    "tags": [
     "gratis",
     "reserva"
@@ -1432,6 +1675,24 @@
      "w": 321,
      "h": 701,
      "credit": "Foto do seu PDF"
+    },
+    {
+     "src": "wm/22_Bishopsgate.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/22_Bishopsgate.jpg/330px-22_Bishopsgate.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/22_Bishopsgate.jpg/960px-22_Bishopsgate.jpg",
+     "w": 960,
+     "h": 1138,
+     "credit": "Thecanaryfan · CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:22_Bishopsgate.jpg"
+    },
+    {
+     "src": "wm/22_Bishopsgate_-_Oct_16.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/22_Bishopsgate_-_Oct_16.jpg/330px-22_Bishopsgate_-_Oct_16.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/22_Bishopsgate_-_Oct_16.jpg/960px-22_Bishopsgate_-_Oct_16.jpg",
+     "w": 960,
+     "h": 720,
+     "credit": "Thecanaryfan · CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:22_Bishopsgate_-_Oct_16.jpg"
     }
    ]
   },
@@ -1443,7 +1704,7 @@
    "address": "1 Sky Garden Walk, London EC3M 8AF",
    "hours": "seg–sex 10h–18h; sáb–dom 11h–21h",
    "price": "Grátis (reserva com até 3 semanas)",
-   "info": "Jardim tropical no topo do prédio \"Walkie-Talkie\" (35º andar), com bares e restaurantes.\n• Grátis, mas precisa reservar: os horários saem semanalmente, com até 3 semanas de antecedência.\n• Quem reserva restaurante lá em cima não precisa de ingresso.\n• Fecha para manutenção em alguns dias — veja a página de \"closure dates\".",
+   "info": "Jardim tropical no topo do prédio \"Walkie-Talkie\" (35º andar), com bares e restaurantes.\n• Grátis, mas precisa reservar: os horários saem semanalmente, com até 3 semanas de antecedência.\n• Quem reserva restaurante lá em cima não precisa de ingresso.\n• Fecha para manutenção em alguns dias — veja a página de \"closure dates\".\n🚇 Metrô: Monument (District, Circle) ou Bank\n⏱ Reserve: 1h\n💡 Dica: Sem ingresso? Reserve uma mesa no bar ou restaurante lá em cima.",
    "tags": [
     "gratis",
     "reserva"
@@ -1477,6 +1738,24 @@
      "h": 1444,
      "credit": "File:20 Fenchurch Street.JPG: Artybrad at en.wikipedia\nderivative work: Pko · CC BY 2.5",
      "url": "https://commons.wikimedia.org/wiki/File:20_Fenchurch_Street_retouched.jpg"
+    },
+    {
+     "src": "wm/20_Fenchurch_street,_January_2014.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/20_Fenchurch_street%2C_January_2014.jpg/330px-20_Fenchurch_street%2C_January_2014.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/20_Fenchurch_street%2C_January_2014.jpg/960px-20_Fenchurch_street%2C_January_2014.jpg",
+     "w": 960,
+     "h": 1280,
+     "credit": "Keith Edkins · CC BY-SA 3.0",
+     "url": "https://commons.wikimedia.org/wiki/File:20_Fenchurch_street,_January_2014.jpg"
+    },
+    {
+     "src": "wm/Cmglee_London_20_Fenchurch_Street_sunset.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Cmglee_London_20_Fenchurch_Street_sunset.jpg/330px-Cmglee_London_20_Fenchurch_Street_sunset.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Cmglee_London_20_Fenchurch_Street_sunset.jpg/960px-Cmglee_London_20_Fenchurch_Street_sunset.jpg",
+     "w": 960,
+     "h": 960,
+     "credit": "cmglee · CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Cmglee_London_20_Fenchurch_Street_sunset.jpg"
     }
    ]
   },
@@ -1488,7 +1767,7 @@
    "address": "120 Fenchurch Street, London EC3M 5BA",
    "hours": "Inverno: seg–sex 10h–18h30, sáb–dom 10h–17h (fecha feriados)",
    "price": "Grátis, sem reserva",
-   "info": "O maior jardim suspenso público de Londres (15º andar), ao ar livre, com vista para o Gherkin.\n• Não precisa reservar — ótimo plano B se o Sky Garden estiver esgotado.\n• Perto: St Dunstan in the East, ruínas de uma igreja bombardeada que viraram jardim.",
+   "info": "O maior jardim suspenso público de Londres (15º andar), ao ar livre, com vista para o Gherkin.\n• Não precisa reservar — ótimo plano B se o Sky Garden estiver esgotado.\n• Perto: St Dunstan in the East, ruínas de uma igreja bombardeada que viraram jardim.\n🚇 Metrô: Tower Hill (District, Circle), Monument ou Aldgate\n⏱ Reserve: 30–45 min\n💡 Dica: Junte com o Sky Garden e o Horizon 22, que ficam a poucos minutos.",
    "tags": [
     "gratis"
    ],
@@ -1521,6 +1800,15 @@
      "h": 723,
      "credit": "Andy Li · CC0",
      "url": "https://commons.wikimedia.org/wiki/File:20_Fenchurch_Street_viewed_from_The_Garden_at_120_(2).jpg"
+    },
+    {
+     "src": "wm/20_Fenchurch_Street_viewed_from_The_Garden_at_120_2026-09-22_(1).jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/20_Fenchurch_Street_viewed_from_The_Garden_at_120_2026-09-22_%281%29.jpg/330px-20_Fenchurch_Street_viewed_from_The_Garden_at_120_2026-09-22_%281%29.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/20_Fenchurch_Street_viewed_from_The_Garden_at_120_2026-09-22_%281%29.jpg/960px-20_Fenchurch_Street_viewed_from_The_Garden_at_120_2026-09-22_%281%29.jpg",
+     "w": 960,
+     "h": 723,
+     "credit": "Andy Li · CC0",
+     "url": "https://commons.wikimedia.org/wiki/File:20_Fenchurch_Street_viewed_from_The_Garden_at_120_2026-09-22_(1).jpg"
     }
    ]
   },
@@ -1532,7 +1820,7 @@
    "address": "Greenwich Peninsula Terminal, Edmund Halley Way, London SE10 0FR",
    "hours": "~7h–21h (fins de semana a partir das 9h; varia)",
    "price": "£6 adulto (só ida) · £12 ida e volta",
-   "info": "Teleférico sobre o Tâmisa entre Greenwich Peninsula (ao lado da O2) e Royal Docks — 10 min de viagem.\n• Paga com contactless/Oyster na catraca.\n• Combine com a The O2 (shows da 1D) e com o Uber Boat até North Greenwich.",
+   "info": "Teleférico sobre o Tâmisa entre Greenwich Peninsula (ao lado da O2) e Royal Docks — 10 min de viagem.\n• Paga com contactless/Oyster na catraca.\n• Combine com a The O2 (shows da 1D) e com o Uber Boat até North Greenwich.\n🚇 Metrô: North Greenwich (Jubilee) ↔ Royal Victoria (DLR)\n⏱ Reserve: 30 min\n💡 Dica: Vá no fim da tarde: a vista das luzes de Canary Wharf e da O2 é a melhor parte.",
    "lat": 51.503611,
    "lng": 0.013056,
    "photos": [
@@ -1573,7 +1861,7 @@
    "address": "Westminster Pier, London SW1A 2JH",
    "hours": "~6h30–22h (frequência de 20 min)",
    "price": "~£9–12 por trecho (contactless)",
-   "info": "Barco do transporte público (Thames Clippers). É o jeito mais bonito de ir de Westminster até Greenwich, passando por baixo da Tower Bridge.\n• Rota RB1: Westminster → London Eye → Bankside → London Bridge → Tower → Canary Wharf → Greenwich.\n• Sugestão minha: ir de barco e voltar de DLR.",
+   "info": "Barco do transporte público (Thames Clippers). É o jeito mais bonito de ir de Westminster até Greenwich, passando por baixo da Tower Bridge.\n• Rota RB1: Westminster → London Eye → Bankside → London Bridge → Tower → Canary Wharf → Greenwich.\n• Sugestão minha: ir de barco e voltar de DLR.\n🚇 Metrô: Westminster (Jubilee, District, Circle) — píer ao lado do Big Ben\n⏱ Reserve: ~1h até Greenwich\n💡 Dica: Sente do lado de fora na popa para fotografar a Tower Bridge passando por cima.",
    "lat": 51.502254,
    "lng": -0.123174,
    "photos": [
@@ -1603,6 +1891,15 @@
      "h": 720,
      "credit": "JimmyD2009 · CC BY-SA 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:23._Mars_Clipper.jpg"
+    },
+    {
+     "src": "wm/Chelsea_Bridge_to_Waterloo_-_Uber_Boat_Passing_Palace_Of_Westminster-0808_copy_(52028989777).jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Chelsea_Bridge_to_Waterloo_-_Uber_Boat_Passing_Palace_Of_Westminster-0808_copy_%2852028989777%29.jpg/330px-Chelsea_Bridge_to_Waterloo_-_Uber_Boat_Passing_Palace_Of_Westminster-0808_copy_%2852028989777%29.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Chelsea_Bridge_to_Waterloo_-_Uber_Boat_Passing_Palace_Of_Westminster-0808_copy_%2852028989777%29.jpg/960px-Chelsea_Bridge_to_Waterloo_-_Uber_Boat_Passing_Palace_Of_Westminster-0808_copy_%2852028989777%29.jpg",
+     "w": 960,
+     "h": 639,
+     "credit": "Michael Gaylard from Horsham, UK · CC BY 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Chelsea_Bridge_to_Waterloo_-_Uber_Boat_Passing_Palace_Of_Westminster-0808_copy_(52028989777).jpg"
     }
    ]
   },
@@ -1614,7 +1911,7 @@
    "address": "Hyde Park, London W2 2UH",
    "hours": "~10h–22h (dias úteis a partir das 11h; última entrada 21h30)",
    "price": "Entrada £1 (seg–qui em nov., off-peak) a ~£8,50 (pico) · brinquedos £6–10",
-   "info": "O maior evento de Natal de Londres, no Hyde Park.\n• Muitas comidas típicas e deliciosas, muitas luzes e tudo decorado, com clima natalino.\n• 7 a 10 £ de entrada (compre antes, com horário marcado) e 6 a 10 £ cada brinquedo.\n• Em 2026: de 19/nov a 3/jan, fechado no dia 25/dez. Ir num dia de semana de novembro sai mais barato.",
+   "info": "O maior evento de Natal de Londres, no Hyde Park.\n• Muitas comidas típicas e deliciosas, muitas luzes e tudo decorado, com clima natalino.\n• 7 a 10 £ de entrada (compre antes, com horário marcado) e 6 a 10 £ cada brinquedo.\n• Em 2026: de 19/nov a 3/jan, fechado no dia 25/dez. Ir num dia de semana de novembro sai mais barato.\n🚇 Metrô: Marble Arch (Central) ou Hyde Park Corner (Piccadilly)\n⏱ Reserve: 3–4h\n💡 Dica: Entre pelo portão de Marble Arch e vá num dia de semana à tarde; à noite lota.",
    "tags": [
     "natal",
     "reserva"
@@ -1655,7 +1952,7 @@
    "address": "Leicester Square, London WC2H 7LU",
    "hours": "10h–22h · patinação 10h15–21h15",
    "price": "Entrada gratuita · comida £5–20 · patinação ~£15–16",
-   "info": "Leicester Square, no Soho.\n• Entrada gratuita. A alimentação custa 5 a 20 £ (valor alto, porém perto tem muitos restaurantes com valores bons).\n• 16 £ a patinação no gelo (rinque ao redor da estátua de Shakespeare, sessões de 45 min).\n• Tudo decorado e clima natalino; bem rústico, feirinha de rua.\n• Em 2026: de 31/out a 3/jan (fechado no dia 25/dez).",
+   "info": "Leicester Square, no Soho.\n• Entrada gratuita. A alimentação custa 5 a 20 £ (valor alto, porém perto tem muitos restaurantes com valores bons).\n• 16 £ a patinação no gelo (rinque ao redor da estátua de Shakespeare, sessões de 45 min).\n• Tudo decorado e clima natalino; bem rústico, feirinha de rua.\n• Em 2026: de 31/out a 3/jan (fechado no dia 25/dez).\n🚇 Metrô: Leicester Square (Northern, Piccadilly)\n⏱ Reserve: 1h\n💡 Dica: Junte com Chinatown, Covent Garden e as luzes do Soho no mesmo fim de tarde.",
    "tags": [
     "natal",
     "gratis"
@@ -1691,6 +1988,15 @@
      "w": 849,
      "h": 1076,
      "credit": "Foto do seu PDF"
+    },
+    {
+     "src": "wm/Charlie_Chaplin-Leicester_Square-London.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Charlie_Chaplin-Leicester_Square-London.jpg/330px-Charlie_Chaplin-Leicester_Square-London.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Charlie_Chaplin-Leicester_Square-London.jpg/960px-Charlie_Chaplin-Leicester_Square-London.jpg",
+     "w": 960,
+     "h": 1280,
+     "credit": "Yair Haklai · CC BY-SA 3.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Charlie_Chaplin-Leicester_Square-London.jpg"
     }
    ]
   },
@@ -1702,7 +2008,7 @@
    "address": "Marble Quay, St Katharine Docks, London E1W 1AT",
    "hours": "11h–20h",
    "price": "Entrada gratuita",
-   "info": "Em St Katharine Docks, do lado da Tower Bridge.\n• Mais simples, apenas barraquinhas, em frente ao pub Dickens Inn.\n• Tudo decorado e clima natalino; bem rústico, feirinha de rua.\n• Em 2026: de 7/nov a 3/jan (fechado no dia 25/dez).",
+   "info": "Em St Katharine Docks, do lado da Tower Bridge.\n• Mais simples, apenas barraquinhas, em frente ao pub Dickens Inn.\n• Tudo decorado e clima natalino; bem rústico, feirinha de rua.\n• Em 2026: de 7/nov a 3/jan (fechado no dia 25/dez).\n🚇 Metrô: Tower Hill (District, Circle) ou Tower Gateway (DLR)\n⏱ Reserve: 30–45 min\n💡 Dica: Vá depois da Tower Bridge, no fim da tarde, quando as luzes acendem.",
    "tags": [
     "natal",
     "gratis"
@@ -1752,7 +2058,7 @@
    "address": "Trafalgar Square, London WC2N 5DN",
    "hours": "11h–21h (estimado)",
    "price": "Entrada gratuita",
-   "info": "Na Trafalgar Square, a praça de \"One Thing\".\n• Mais voltado à gastronomia.\n• Tudo decorado e clima natalino; bem rústico, feirinha de rua.\n• A árvore da Noruega costuma ser acesa na primeira quinta de dezembro (2026: 3/dez).\n• As datas de 2026 não tinham saído oficialmente: a abertura foi estimada entre 6 e 15/nov.",
+   "info": "Na Trafalgar Square, a praça de \"One Thing\".\n• Mais voltado à gastronomia.\n• Tudo decorado e clima natalino; bem rústico, feirinha de rua.\n• A árvore da Noruega costuma ser acesa na primeira quinta de dezembro (2026: 3/dez).\n• As datas de 2026 não tinham saído oficialmente: a abertura foi estimada entre 6 e 15/nov.\n🚇 Metrô: Charing Cross (Bakerloo, Northern) ou Embankment\n⏱ Reserve: 30–45 min\n💡 Dica: Depois da primeira semana de dezembro a árvore da Noruega já está acesa.",
    "tags": [
     "natal",
     "gratis"
@@ -1791,6 +2097,24 @@
      "h": 1280,
      "credit": "PAUL FARMER · CC BY-SA 2.0",
      "url": "https://commons.wikimedia.org/wiki/File:Christmas_Tree_in_Trafalgar_Square_-_geograph.org.uk_-_3786684.jpg"
+    },
+    {
+     "src": "wm/Christmas_tree_in_Trafalgar_Square_-_geograph.org.uk_-_4784371.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Christmas_tree_in_Trafalgar_Square_-_geograph.org.uk_-_4784371.jpg/330px-Christmas_tree_in_Trafalgar_Square_-_geograph.org.uk_-_4784371.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Christmas_tree_in_Trafalgar_Square_-_geograph.org.uk_-_4784371.jpg/960px-Christmas_tree_in_Trafalgar_Square_-_geograph.org.uk_-_4784371.jpg",
+     "w": 960,
+     "h": 1707,
+     "credit": "PAUL FARMER · CC BY-SA 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Christmas_tree_in_Trafalgar_Square_-_geograph.org.uk_-_4784371.jpg"
+    },
+    {
+     "src": "wm/Christmas_Tree_in_Trafalgar_Square_-_geograph.org.uk_-_2197843.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Christmas_Tree_in_Trafalgar_Square_-_geograph.org.uk_-_2197843.jpg/330px-Christmas_Tree_in_Trafalgar_Square_-_geograph.org.uk_-_2197843.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Christmas_Tree_in_Trafalgar_Square_-_geograph.org.uk_-_2197843.jpg/960px-Christmas_Tree_in_Trafalgar_Square_-_geograph.org.uk_-_2197843.jpg",
+     "w": 960,
+     "h": 720,
+     "credit": "Paul Gillett · CC BY-SA 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Christmas_Tree_in_Trafalgar_Square_-_geograph.org.uk_-_2197843.jpg"
     }
    ]
   },
@@ -1802,7 +2126,7 @@
    "address": "London Bridge City, Riverside, London SE1 2DB",
    "hours": "~11h–22h",
    "price": "Entrada gratuita",
-   "info": "Na margem do rio, entre a London Bridge e a Tower Bridge.\n• Mais voltado à gastronomia.\n• Tudo decorado e clima natalino; bem chique, a \"Faria Lima\" de Londres.\n• Chalés de madeira, rooftop bar aquecido, curling no píer e cantos de Natal no Hay's Galleria.\n• Em 2026: de 10/nov a 3/jan (fechado no dia 25/dez).",
+   "info": "Na margem do rio, entre a London Bridge e a Tower Bridge.\n• Mais voltado à gastronomia.\n• Tudo decorado e clima natalino; bem chique, a \"Faria Lima\" de Londres.\n• Chalés de madeira, rooftop bar aquecido, curling no píer e cantos de Natal no Hay's Galleria.\n• Em 2026: de 10/nov a 3/jan (fechado no dia 25/dez).\n🚇 Metrô: London Bridge (Jubilee, Northern)\n⏱ Reserve: 1–2h\n💡 Dica: Siga a pé até a Tower Bridge acesa pelo calçadão (10 min).",
    "tags": [
     "natal",
     "gratis"
@@ -1834,7 +2158,7 @@
    "address": "Battersea Power Station, Circus Rd W, London SW11 8DD",
    "hours": "Glide (patinação): 11h–22h; fins de semana 10h–23h",
    "price": "Entrada gratuita · patinação Glide desde ~£19–21",
-   "info": "A antiga usina, que hoje é shopping.\n• Entrada gratuita; a feira fica meio dentro do shopping, meio fora.\n• Mais voltado a brincadeiras.\n• Muitas luzes; tudo decorado e clima natalino.\n• Tem a patinação mais famosa (Glide, à beira do rio). Em 2026: 6/nov a 3/jan, sessões de 45 min.\n• Lift 109: elevador até o topo de uma das chaminés (pago).",
+   "info": "A antiga usina, que hoje é shopping.\n• Entrada gratuita; a feira fica meio dentro do shopping, meio fora.\n• Mais voltado a brincadeiras.\n• Muitas luzes; tudo decorado e clima natalino.\n• Tem a patinação mais famosa (Glide, à beira do rio). Em 2026: 6/nov a 3/jan, sessões de 45 min.\n• Lift 109: elevador até o topo de uma das chaminés (pago).\n🚇 Metrô: Battersea Power Station (Northern)\n⏱ Reserve: 2–3h\n💡 Dica: Compre o Glide e o Lift 109 antes — os horários do fim de tarde esgotam.",
    "tags": [
     "natal",
     "gratis"
@@ -1873,6 +2197,24 @@
      "h": 424,
      "credit": "Keith Evans · CC BY-SA 2.0",
      "url": "https://commons.wikimedia.org/wiki/File:Battersea_Power_Station_-_geograph.org.uk_-_794104.jpg"
+    },
+    {
+     "src": "wm/Battersea_Power_Station_Tube_Station.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Battersea_Power_Station_Tube_Station.jpg/330px-Battersea_Power_Station_Tube_Station.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Battersea_Power_Station_Tube_Station.jpg/960px-Battersea_Power_Station_Tube_Station.jpg",
+     "w": 960,
+     "h": 447,
+     "credit": "Jack Soley · CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Battersea_Power_Station_Tube_Station.jpg"
+    },
+    {
+     "src": "wm/Battersea_Power_Station_in_London.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Battersea_Power_Station_in_London.jpg/330px-Battersea_Power_Station_in_London.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Battersea_Power_Station_in_London.jpg/960px-Battersea_Power_Station_in_London.jpg",
+     "w": 960,
+     "h": 646,
+     "credit": "Gaetan Lee from London, UK · CC BY 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Battersea_Power_Station_in_London.jpg"
     }
    ]
   },
@@ -1884,7 +2226,7 @@
    "address": "Granary Square, London N1C 4AA",
    "hours": "~11h–22h",
    "price": "Entrada gratuita · patinação ~£13",
-   "info": "Granary Square, em King's Cross.\n• Um pouco mais simples, mais feira de rua, porém com muita decoração.\n• Comidas caseiras.\n• 13 £ a patinação \"balada\" (pista de patins com DJ).\n• Tudo decorado e clima natalino.\n• Em 2026: de 26/nov a 3/jan (fechado nos dias 25 e 26/dez e 1/jan).\n• A Plataforma 9¾ de Harry Potter fica na estação, do lado.",
+   "info": "Granary Square, em King's Cross.\n• Um pouco mais simples, mais feira de rua, porém com muita decoração.\n• Comidas caseiras.\n• 13 £ a patinação \"balada\" (pista de patins com DJ).\n• Tudo decorado e clima natalino.\n• Em 2026: de 26/nov a 3/jan (fechado nos dias 25 e 26/dez e 1/jan).\n• A Plataforma 9¾ de Harry Potter fica na estação, do lado.\n🚇 Metrô: King's Cross St Pancras (Northern, Piccadilly, Victoria, Circle, Metropolitan, Hammersmith & City)\n⏱ Reserve: 1–2h\n💡 Dica: Passe na Plataforma 9¾ (estação de King's Cross) antes ou depois.",
    "tags": [
     "natal",
     "gratis"
@@ -1934,7 +2276,7 @@
    "address": "16 Horner Square, London E1 6EW",
    "hours": "Bancas ~10h–18h; o mercado fica aberto até mais tarde",
    "price": "Entrada gratuita",
-   "info": "O Old Spitalfields Market (mercadão).\n• É um mercadão da cidade, porém nessa época deixam mais voltado para feira natalina.\n• Comidas típicas.\n• Luzes acesas por volta de 11–12/nov.\n• Ao lado: Brick Lane (bagels 24h) e o Poppies (fish & chips).",
+   "info": "O Old Spitalfields Market (mercadão).\n• É um mercadão da cidade, porém nessa época deixam mais voltado para feira natalina.\n• Comidas típicas.\n• Luzes acesas por volta de 11–12/nov.\n• Ao lado: Brick Lane (bagels 24h) e o Poppies (fish & chips).\n🚇 Metrô: Liverpool Street (Central, Circle, Elizabeth, Metropolitan, Hammersmith & City) ou Shoreditch High Street (Overground)\n⏱ Reserve: 1–2h\n💡 Dica: Emende com a Brick Lane e o Poppies para jantar.",
    "tags": [
     "natal",
     "gratis"
@@ -1973,6 +2315,24 @@
      "h": 409,
      "credit": "GrindtXX · CC BY-SA 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:Spitalfields_Mkt_2020.jpg"
+    },
+    {
+     "src": "wm/Spitalfields_market_01.JPG",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Spitalfields_market_01.JPG/330px-Spitalfields_market_01.JPG",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Spitalfields_market_01.JPG/960px-Spitalfields_market_01.JPG",
+     "w": 960,
+     "h": 720,
+     "credit": "Jonathan Cardy · CC BY-SA 3.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Spitalfields_market_01.JPG"
+    },
+    {
+     "src": "wm/Old_Spitalfields_Market_(3)_2024-12-21.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Old_Spitalfields_Market_%283%29_2024-12-21.jpg/330px-Old_Spitalfields_Market_%283%29_2024-12-21.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Old_Spitalfields_Market_%283%29_2024-12-21.jpg/960px-Old_Spitalfields_Market_%283%29_2024-12-21.jpg",
+     "w": 960,
+     "h": 723,
+     "credit": "Andy Li · CC0",
+     "url": "https://commons.wikimedia.org/wiki/File:Old_Spitalfields_Market_(3)_2024-12-21.jpg"
     }
    ]
   },
@@ -1984,7 +2344,7 @@
    "address": "Covent Garden Piazza, London WC2E 8RF",
    "hours": "seg–sáb 10h–21h, dom 12h–17h",
    "price": "Entrada gratuita",
-   "info": "Covent Garden.\n• Shopping que expande para o Natal: shows e atrações, tudo decorado e clima natalino.\n• Árvore gigante na West Piazza, sinos dourados e guirlandas no Market Building.\n• Em 2026 as luzes acenderam em 12/nov, e houve neve artificial de hora em hora de 4 a 31/dez.",
+   "info": "Covent Garden.\n• Shopping que expande para o Natal: shows e atrações, tudo decorado e clima natalino.\n• Árvore gigante na West Piazza, sinos dourados e guirlandas no Market Building.\n• Em 2026 as luzes acenderam em 12/nov, e houve neve artificial de hora em hora de 4 a 31/dez.\n🚇 Metrô: Covent Garden (Piccadilly) ou Leicester Square (Northern, Piccadilly)\n⏱ Reserve: 1–2h\n💡 Dica: Fique até escurecer para ver os sinos e a árvore acesos.",
    "tags": [
     "natal",
     "gratis"
@@ -2023,6 +2383,24 @@
      "h": 720,
      "credit": "The wub · CC BY-SA 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:Christmas_decorations_in_Covent_Garden_Market,_London.jpg"
+    },
+    {
+     "src": "wm/Christmas_decorations_in_Apple_Market,_Covent_Garden.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Christmas_decorations_in_Apple_Market%2C_Covent_Garden.jpg/330px-Christmas_decorations_in_Apple_Market%2C_Covent_Garden.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Christmas_decorations_in_Apple_Market%2C_Covent_Garden.jpg/960px-Christmas_decorations_in_Apple_Market%2C_Covent_Garden.jpg",
+     "w": 960,
+     "h": 960,
+     "credit": "JRennocks · CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Christmas_decorations_in_Apple_Market,_Covent_Garden.jpg"
+    },
+    {
+     "src": "wm/Christmas_Decorations_in_Covent_Garden_London_-_geograph.org.uk_-_8232554.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Christmas_Decorations_in_Covent_Garden_London_-_geograph.org.uk_-_8232554.jpg/330px-Christmas_Decorations_in_Covent_Garden_London_-_geograph.org.uk_-_8232554.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Christmas_Decorations_in_Covent_Garden_London_-_geograph.org.uk_-_8232554.jpg/960px-Christmas_Decorations_in_Covent_Garden_London_-_geograph.org.uk_-_8232554.jpg",
+     "w": 960,
+     "h": 720,
+     "credit": "Jennifer Petrie · CC BY-SA 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Christmas_Decorations_in_Covent_Garden_London_-_geograph.org.uk_-_8232554.jpg"
     }
    ]
   },
@@ -2034,7 +2412,7 @@
    "address": "Belvedere Rd, London SE1 8XX",
    "hours": "~12h–22h (fins de semana a partir das 10h)",
    "price": "Entrada gratuita",
-   "info": "Chalés de madeira ao longo do Tâmisa, ao lado da London Eye, com comida de rua, vinho quente e presentes.\n• Fica no caminho do Queen's Walk, então dá para juntar com a London Eye e o Big Ben.\n• Datas aproximadas: início de nov a início de jan.",
+   "info": "Chalés de madeira ao longo do Tâmisa, ao lado da London Eye, com comida de rua, vinho quente e presentes.\n• Fica no caminho do Queen's Walk, então dá para juntar com a London Eye e o Big Ben.\n• Datas aproximadas: início de nov a início de jan.\n🚇 Metrô: Waterloo (Bakerloo, Jubilee, Northern, Waterloo & City) ou Embankment + Hungerford Bridge\n⏱ Reserve: 1h\n💡 Dica: Atravesse a Hungerford Bridge vindo de Embankment: a vista do rio à noite é linda.",
    "tags": [
     "natal",
     "gratis"
@@ -2073,6 +2451,15 @@
      "h": 640,
      "credit": "Aurelien Guichard from London, United Kingdom · CC BY-SA 2.0",
      "url": "https://commons.wikimedia.org/wiki/File:Southbank_Centre.jpg"
+    },
+    {
+     "src": "wm/The_South_Bank,_London_-_Queen_Elizabeth_Hall_-_Undercroft_graffiti.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/The_South_Bank%2C_London_-_Queen_Elizabeth_Hall_-_Undercroft_graffiti.jpg/330px-The_South_Bank%2C_London_-_Queen_Elizabeth_Hall_-_Undercroft_graffiti.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/The_South_Bank%2C_London_-_Queen_Elizabeth_Hall_-_Undercroft_graffiti.jpg/960px-The_South_Bank%2C_London_-_Queen_Elizabeth_Hall_-_Undercroft_graffiti.jpg",
+     "w": 960,
+     "h": 720,
+     "credit": "Elliott Brown · CC BY-SA 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:The_South_Bank,_London_-_Queen_Elizabeth_Hall_-_Undercroft_graffiti.jpg"
     }
    ]
   },
@@ -2084,7 +2471,7 @@
    "address": "Duke of York Square, King's Road, London SW3 4LY",
    "hours": "das 15h às 21h",
    "price": "Entrada gratuita (doação opcional)",
-   "info": "Um campo de 30 mil rosas brancas iluminadas, com entrada gratuita.\n• Cada rosa pode ser dedicada a alguém que já se foi; a renda vai para o hospital The Royal Marsden.\n• O local muda de vez em quando (até 2024 foi em Grosvenor Square). Em 2026: 5/nov a 21/dez em Chelsea.\n• Estação Sloane Square.",
+   "info": "Um campo de 30 mil rosas brancas iluminadas, com entrada gratuita.\n• Cada rosa pode ser dedicada a alguém que já se foi; a renda vai para o hospital The Royal Marsden.\n• O local muda de vez em quando (até 2024 foi em Grosvenor Square). Em 2026: 5/nov a 21/dez em Chelsea.\n🚇 Metrô: Sloane Square (District, Circle)\n⏱ Reserve: 30–45 min\n💡 Dica: Vá logo que escurece, quando as rosas acendem.",
    "tags": [
     "natal",
     "gratis"
@@ -2119,7 +2506,7 @@
    "address": "Royal Botanic Gardens, Kew, Richmond TW9 3AE",
    "hours": "Entradas com horário marcado ~16h20–22h",
    "price": "~£25–37 adulto (fora de pico / pico)",
-   "info": "Trilha de luzes de Natal dentro dos jardins botânicos de Kew — um dos passeios de Natal mais bonitos de Londres.\n• Compre antes: os horários mais disputados esgotam. O ingresso é separado da visita de dia aos jardins.\n• Em 2026: de 13/nov a 3/jan, fechado em alguns dias (16, 23 e 28/nov e 25/dez).\n• Dá para juntar com Richmond (Ted Lasso) no mesmo dia. Estação Kew Gardens (District/Overground).",
+   "info": "Trilha de luzes de Natal dentro dos jardins botânicos de Kew — um dos passeios de Natal mais bonitos de Londres.\n• Compre antes: os horários mais disputados esgotam. O ingresso é separado da visita de dia aos jardins.\n• Em 2026: de 13/nov a 3/jan, fechado em alguns dias (16, 23 e 28/nov e 25/dez).\n• Dá para juntar com Richmond (Ted Lasso) no mesmo dia. Estação Kew Gardens (District/Overground).\n🚇 Metrô: Kew Gardens (District, Overground)\n⏱ Reserve: 2h\n💡 Dica: Leve casaco e sapato confortável: a trilha tem uns 3 km ao ar livre.",
    "tags": [
     "natal",
     "reserva"
@@ -2169,7 +2556,7 @@
    "address": "Bunsik, Charing Cross Road, London WC2H",
    "hours": "~11h–22h",
    "price": "£",
-   "info": "Lanchonete coreana famosa pelo corn dog (o \"enroladinho de salsicha\" empanado com batata).\n• Escolha salsicha, mussarela ou meio a meio, com açúcar e molhos por cima.\n• Pertinho de Chinatown e Leicester Square.",
+   "info": "Lanchonete coreana famosa pelo corn dog (o \"enroladinho de salsicha\" empanado com batata).\n• Escolha salsicha, mussarela ou meio a meio, com açúcar e molhos por cima.\n• Pertinho de Chinatown e Leicester Square.\n🚇 Metrô: Leicester Square (Northern, Piccadilly) ou Tottenham Court Road\n⏱ Reserve: 30 min\n💡 Dica: Lanche rápido para comer andando por Chinatown.",
    "lat": 51.512322,
    "lng": -0.128391,
    "photos": [
@@ -2181,6 +2568,42 @@
      "h": 1280,
      "credit": "Andy Li · CC0",
      "url": "https://commons.wikimedia.org/wiki/File:Korean_corn_dog_%26_fried_dumplings_-_KOGI_to-go_Korean_kitchen.jpg"
+    },
+    {
+     "src": "wm/Corn_dog_1.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Corn_dog_1.jpg/330px-Corn_dog_1.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Corn_dog_1.jpg/960px-Corn_dog_1.jpg",
+     "w": 960,
+     "h": 1657,
+     "credit": "anokarina · CC BY-SA 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Corn_dog_1.jpg"
+    },
+    {
+     "src": "wm/Corn_dog.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Corn_dog.jpg/330px-Corn_dog.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Corn_dog.jpg/960px-Corn_dog.jpg",
+     "w": 960,
+     "h": 640,
+     "credit": "Tasy Hong · CC0",
+     "url": "https://commons.wikimedia.org/wiki/File:Corn_dog.jpg"
+    },
+    {
+     "src": "wm/Corn_Dog_with_Corn.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Corn_Dog_with_Corn.jpg/330px-Corn_Dog_with_Corn.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Corn_Dog_with_Corn.jpg/960px-Corn_Dog_with_Corn.jpg",
+     "w": 960,
+     "h": 720,
+     "credit": "Ceeseven · CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Corn_Dog_with_Corn.jpg"
+    },
+    {
+     "src": "wm/Corn_dog,_Poznan.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Corn_dog%2C_Poznan.jpg/330px-Corn_dog%2C_Poznan.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Corn_dog%2C_Poznan.jpg/960px-Corn_dog%2C_Poznan.jpg",
+     "w": 960,
+     "h": 517,
+     "credit": "MOs810 · CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Corn_dog,_Poznan.jpg"
     }
    ]
   },
@@ -2192,7 +2615,7 @@
    "address": "150 Old Park Lane, London W1K 1QZ",
    "hours": "~11h30–23h",
    "price": "££",
-   "info": "O primeiro Hard Rock Cafe do mundo (1971), em frente ao Hyde Park Corner.\n• \"The Vault\": cofre com memorabilia do rock (guitarras dos Beatles, Hendrix).\n• Loja de camisetas do lado.\n• Perto do Winter Wonderland — dá para ir depois.",
+   "info": "O primeiro Hard Rock Cafe do mundo (1971), em frente ao Hyde Park Corner.\n• \"The Vault\": cofre com memorabilia do rock (guitarras dos Beatles, Hendrix).\n• Loja de camisetas do lado.\n• Perto do Winter Wonderland — dá para ir depois.\n🚇 Metrô: Hyde Park Corner (Piccadilly)\n⏱ Reserve: 1–1h30\n💡 Dica: Peça para ver o \"Vault\" (cofre com relíquias) — a entrada é pela loja.",
    "lat": 51.503872,
    "lng": -0.149046,
    "photos": [
@@ -2224,7 +2647,7 @@
    "address": "John Lewis, 300 Oxford Street (6º andar), London W1C 1DX",
    "hours": "seg–sáb 12h–22h, dom 12h–21h",
    "price": "££",
-   "info": "Rooftop no topo da loja John Lewis (fundada em 1864), com estufas de vidro privativas, drinks e pratinhos.\n• Ótimo para uma pausa nas compras da Oxford Street.\n• Vale reservar uma estufa (greenhouse) — no inverno é o lugar mais disputado.",
+   "info": "Rooftop no topo da loja John Lewis (fundada em 1864), com estufas de vidro privativas, drinks e pratinhos.\n• Ótimo para uma pausa nas compras da Oxford Street.\n• Vale reservar uma estufa (greenhouse) — no inverno é o lugar mais disputado.\n🚇 Metrô: Oxford Circus (Bakerloo, Central, Victoria) ou Bond Street (Central, Jubilee, Elizabeth)\n⏱ Reserve: 1–2h\n💡 Dica: Reserve uma estufa para o fim da tarde e veja as luzes da Oxford Street lá de cima.",
    "lat": 51.515436,
    "lng": -0.145223,
    "photos": [
@@ -2265,7 +2688,7 @@
    "address": "12 Upper St Martin's Lane, London WC2H 9FB",
    "hours": "seg–sex 8h–23h, sáb–dom 9h–23h",
    "price": "££",
-   "info": "Restaurante indiano inspirado nos cafés iranianos de Bombaim — um dos mais amados de Londres.\n• Fila quase sempre: chegue cedo ou entre na lista de espera pelo celular.\n• O café da manhã é famoso (bacon naan roll).",
+   "info": "Restaurante indiano inspirado nos cafés iranianos de Bombaim — um dos mais amados de Londres.\n• Fila quase sempre: chegue cedo ou entre na lista de espera pelo celular.\n• O café da manhã é famoso (bacon naan roll).\n🚇 Metrô: Leicester Square (Northern, Piccadilly) ou Covent Garden (Piccadilly)\n⏱ Reserve: 1h30 (com fila)\n💡 Dica: Para o café da manhã é mais fácil conseguir mesa.",
    "lat": 51.512427,
    "lng": -0.126856,
    "photos": [
@@ -2288,7 +2711,7 @@
    "address": "6–8 Hanbury Street, London E1 6QR",
    "hours": "~11h–22h",
    "price": "££",
-   "info": "Fish & chips tradicional, com decoração de lanchonete anos 50 — servido no papel de jornal.\n• Ao lado de Spitalfields e da Brick Lane (também tem unidade em Camden).",
+   "info": "Fish & chips tradicional, com decoração de lanchonete anos 50 — servido no papel de jornal.\n• Ao lado de Spitalfields e da Brick Lane (também tem unidade em Camden).\n• Peixe empanado na hora, batata grossa e molho tártaro.\n• Também tem unidade no Soho.\n🚇 Metrô: Liverpool Street ou Shoreditch High Street (Overground)\n⏱ Reserve: 1h\n💡 Dica: Peça bacalhau (cod) ou haddock com mushy peas (purê de ervilha).",
    "lat": 51.520192,
    "lng": -0.074026,
    "photos": [
@@ -2329,7 +2752,7 @@
    "address": "119 Kensington Church Street, London W8 7LN",
    "hours": "~11h–23h",
    "price": "££",
-   "info": "Pub de 1750 coberto de flores — e, no Natal, de dezenas de árvores de Natal e luzes na fachada.\n• Curiosidade: serve comida tailandesa num salão cheio de plantas.\n• Entre Notting Hill e Kensington.",
+   "info": "Pub de 1750 coberto de flores — e, no Natal, de dezenas de árvores de Natal e luzes na fachada.\n• Curiosidade: serve comida tailandesa num salão cheio de plantas.\n• Entre Notting Hill e Kensington.\n• A decoração de Natal (dezenas de árvores na fachada) costuma ficar pronta em novembro.\n• Um pint numa das salas de madeira antiga já vale a visita.\n🚇 Metrô: Notting Hill Gate (Central, District, Circle)\n⏱ Reserve: 1h\n💡 Dica: Para a foto da fachada, vá à tarde; à noite o pub lota.",
    "tags": [
     "natal"
    ],
@@ -2352,7 +2775,7 @@
    "address": "6 Southwark Street, London SE1 1TQ",
    "hours": "seg–sáb 12h–22h, dom 12h–21h",
    "price": "£",
-   "info": "Massa fresca feita na hora, barata e muito famosa, na entrada do Borough Market.\n• Não aceita reserva: entre na fila virtual pelo app/QR na porta e vá passear no mercado.",
+   "info": "Massa fresca feita na hora, barata e muito famosa, na entrada do Borough Market.\n• Não aceita reserva: entre na fila virtual pelo app/QR na porta e vá passear no mercado.\n• O prato mais famoso é o pici cacio e pepe (massa grossa com queijo e pimenta-do-reino).\n• Massas por ~£8–14 — barato para Londres.\n🚇 Metrô: London Bridge (Jubilee, Northern)\n⏱ Reserve: 1h (+ fila)\n💡 Dica: Entre na fila virtual e passeie pelo Borough Market enquanto espera.",
    "lat": 51.505134,
    "lng": -0.089909,
    "photos": [
@@ -2364,6 +2787,15 @@
      "h": 415,
      "credit": "Andy F · CC BY-SA 2.0",
      "url": "https://commons.wikimedia.org/wiki/File:South_facade_of_Borough_market_on_Southwark_Street_-_geograph.org.uk_-_1522143.jpg"
+    },
+    {
+     "src": "wm/Cacio_e_pepe.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Cacio_e_pepe.jpg/330px-Cacio_e_pepe.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Cacio_e_pepe.jpg/960px-Cacio_e_pepe.jpg",
+     "w": 960,
+     "h": 540,
+     "credit": "Popo le Chien · CC BY-SA 3.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Cacio_e_pepe.jpg"
     }
    ]
   },
@@ -2375,7 +2807,7 @@
    "address": "17 Henrietta Street, London WC2E 8QH",
    "hours": "~12h–23h",
    "price": "£",
-   "info": "Steak barato e muito bom, com sorvete de graça na saída.\n• Rede com várias unidades no centro (Soho, Covent Garden, London Bridge).",
+   "info": "Steak barato e muito bom, com sorvete de graça na saída.\n• Rede com várias unidades no centro (Soho, Covent Garden, London Bridge).\n• O steak vem fatiado com uma saladinha; os acompanhamentos são pedidos à parte.\n🚇 Metrô: Covent Garden (Piccadilly) ou Leicester Square\n⏱ Reserve: 1h\n💡 Dica: Vá cedo para o jantar — depois das 19h costuma ter espera.",
    "lat": 51.510807,
    "lng": -0.123989,
    "photos": [
@@ -2416,7 +2848,7 @@
    "address": "66–68 Chandos Place, London WC2N 4HG",
    "hours": "~11h30–23h",
    "price": "£",
-   "info": "Rede de frango peri-peri — famosa entre os fãs porque o Niall Horan sempre disse que é o restaurante favorito dele.\n• Tem unidades por toda Londres; esta fica entre Covent Garden e Trafalgar Square.",
+   "info": "Rede de frango peri-peri — famosa entre os fãs porque o Niall Horan sempre disse que é o restaurante favorito dele.\n• Tem unidades por toda Londres; esta fica entre Covent Garden e Trafalgar Square.\n• Escolha o nível de pimenta: de Lemon & Herb (sem picância) até Extra Hot.\n• Peça no caixa ou pelo app na mesa.\n🚇 Metrô: Charing Cross (Bakerloo, Northern) ou Leicester Square\n⏱ Reserve: 1h\n💡 Dica: Refrigerante com refil liberado.",
    "also": [
     "onedirection"
    ],
@@ -2442,7 +2874,7 @@
    "address": "9 Conduit Street, London W1S 2XG",
    "hours": "Afternoon tea ~11h30–16h",
    "price": "£££ (afternoon tea ~£90)",
-   "info": "O salão rosa (The Gallery) mais fotografado de Londres e os banheiros em forma de ovo.\n• Afternoon tea completo com sanduichinhos, scones e doces — reserve com bastante antecedência.",
+   "info": "O salão rosa (The Gallery) mais fotografado de Londres e os banheiros em forma de ovo.\n• Afternoon tea completo com sanduichinhos, scones e doces — reserve com bastante antecedência.\n• Casa com vários ambientes, cada um com um estilo — o salão rosa é o do afternoon tea.\n• Fica a 5 min de Regent Street e de Oxford Circus.\n🚇 Metrô: Oxford Circus (Bakerloo, Central, Victoria)\n⏱ Reserve: 1h30–2h\n💡 Dica: Reserve com semanas de antecedência e vá ao banheiro \"ovo\" no andar de cima (é atração).",
    "tags": [
     "reserva"
    ],
@@ -2468,7 +2900,7 @@
    "address": "110 Bishopsgate (40º andar), London EC2N 4AY",
    "hours": "todos os dias até tarde",
    "price": "£££",
-   "info": "Restaurante no 40º andar com vista da City — do lado do Horizon 22.\n• O prato que dá nome à casa: waffle com coxa de pato confitada, ovo frito e xarope de bordo.",
+   "info": "Restaurante no 40º andar com vista da City — do lado do Horizon 22.\n• O prato que dá nome à casa: waffle com coxa de pato confitada, ovo frito e xarope de bordo.\n• O elevador de vidro sobe pela fachada até o 40º andar.\n• Bom também para brunch com vista.\n🚇 Metrô: Liverpool Street (Central, Circle, Elizabeth, Metropolitan, Hammersmith & City)\n⏱ Reserve: 1h30\n💡 Dica: Peça mesa na janela — a vista da City à noite é o ponto alto.",
    "tags": [
     "reserva"
    ],
@@ -2503,7 +2935,7 @@
    "address": "53 Lexington Street, London W1F 9AS",
    "hours": "~12h–22h",
    "price": "£",
-   "info": "Pãozinho taiwanês no vapor recheado — pequeno, rápido e barato.\n• Costuma ter fila; o balcão gira rápido.",
+   "info": "Pãozinho taiwanês no vapor recheado — pequeno, rápido e barato.\n• Costuma ter fila; o balcão gira rápido.\n• Pãozinho fofo cozido no vapor, recheado — cada um custa ~£5–7.\n• Tem várias unidades em Londres (Soho, Borough, King's Cross).\n🚇 Metrô: Oxford Circus (Bakerloo, Central, Victoria) ou Piccadilly Circus\n⏱ Reserve: 45 min\n💡 Dica: Peça o \"Classic\" (porco) e o de frango frito.",
    "lat": 51.513216,
    "lng": -0.13653,
    "photos": [
@@ -2524,6 +2956,15 @@
      "h": 1280,
      "credit": "No Swan So Fine · CC BY-SA 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:46_Lexington_Street,_Soho,_August_2021.jpg"
+    },
+    {
+     "src": "wm/Bao_Buns_(28180915740).jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Bao_Buns_%2828180915740%29.jpg/330px-Bao_Buns_%2828180915740%29.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Bao_Buns_%2828180915740%29.jpg/960px-Bao_Buns_%2828180915740%29.jpg",
+     "w": 960,
+     "h": 638,
+     "credit": "Lauren Topor from Phoenix · CC BY 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Bao_Buns_(28180915740).jpg"
     }
    ]
   },
@@ -2535,7 +2976,7 @@
    "address": "24 Great Windmill Street, London W1D 7LG",
    "hours": "~12h–23h; Sunday roast aos domingos",
    "price": "££",
-   "info": "Lugar ótimo para provar o Sunday roast, o almoço de domingo britânico.\n• Reserve o domingo com antecedência.",
+   "info": "Lugar ótimo para provar o Sunday roast, o almoço de domingo britânico.\n• Reserve o domingo com antecedência.\n• Fica num porão com clima de pub antigo, no meio do Soho.\n• Tem outras unidades (City, Shoreditch).\n🚇 Metrô: Piccadilly Circus (Bakerloo, Piccadilly)\n⏱ Reserve: 1h30\n💡 Dica: Reserve o Sunday roast; nos outros dias peça as costeletas \"All In\" para dividir.",
    "tags": [
     "reserva"
    ],
@@ -2570,7 +3011,7 @@
    "address": "Trafalgar Square, London WC2N 5DN",
    "hours": "24h",
    "price": "Grátis",
-   "info": "O clipe de \"One Thing\" foi dirigido por Declan Whitebloom e gravado em Londres em 28/11/2011. Nele a banda passeia pelos cartões-postais da cidade — Trafalgar Square, ônibus vermelho de dois andares, Big Ben e a região de Westminster.\n• Roteiro de fã: Trafalgar Square (fotos nos leões) → Whitehall → Big Ben/Westminster Bridge, de preferência de ônibus de dois andares (as linhas 11, 24 e 88 passam por ali).\n• Dá para fazer o trajeto na mesma época do ano em que o clipe foi gravado (fim de novembro)!",
+   "info": "O clipe de \"One Thing\" foi dirigido por Declan Whitebloom e gravado em Londres em 28/11/2011. Nele a banda passeia pelos cartões-postais da cidade — Trafalgar Square, ônibus vermelho de dois andares, Big Ben e a região de Westminster.\n• Roteiro de fã: Trafalgar Square (fotos nos leões) → Whitehall → Big Ben/Westminster Bridge, de preferência de ônibus de dois andares (as linhas 11, 24 e 88 passam por ali).\n• Dá para fazer o trajeto na mesma época do ano em que o clipe foi gravado (fim de novembro)!\n🚇 Metrô: Charing Cross (Bakerloo, Northern) → Westminster (Jubilee, District, Circle)\n⏱ Reserve: 1–2h\n💡 Dica: Faça o trajeto no ônibus de dois andares, sentado no andar de cima, na frente.",
    "tags": [
     "gratis"
    ],
@@ -2603,6 +3044,15 @@
      "h": 720,
      "credit": "Jennifer Petrie · CC BY-SA 2.0",
      "url": "https://commons.wikimedia.org/wiki/File:One_of_the_Four_Lions_in_Trafalgar_Square_London_-_geograph.org.uk_-_8233002.jpg"
+    },
+    {
+     "src": "wm/Black_cab_and_a_Mercedes_beside_the_Trafalgar_Square_lions,_London_(Tripyana).jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Black_cab_and_a_Mercedes_beside_the_Trafalgar_Square_lions%2C_London_%28Tripyana%29.jpg/330px-Black_cab_and_a_Mercedes_beside_the_Trafalgar_Square_lions%2C_London_%28Tripyana%29.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Black_cab_and_a_Mercedes_beside_the_Trafalgar_Square_lions%2C_London_%28Tripyana%29.jpg/960px-Black_cab_and_a_Mercedes_beside_the_Trafalgar_Square_lions%2C_London_%28Tripyana%29.jpg",
+     "w": 960,
+     "h": 1280,
+     "credit": "Mam16600 for Tripyana (tripyana.com) · CC BY 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Black_cab_and_a_Mercedes_beside_the_Trafalgar_Square_lions,_London_(Tripyana).jpg"
     }
    ]
   },
@@ -2614,7 +3064,7 @@
    "address": "Leicester Square, London WC2H 7LU",
    "hours": "24h",
    "price": "Grátis",
-   "info": "A estreia mundial do filme \"One Direction: This Is Us\" foi aqui em 20/08/2013, no cinema Empire, com milhares de fãs ocupando a praça.\n• Na mesma praça fica a sede da rádio Capital FM (Global, nº 30), onde a banda deu muitas entrevistas.\n• Em novembro a praça tem feira de Natal e patinação.",
+   "info": "A estreia mundial do filme \"One Direction: This Is Us\" foi aqui em 20/08/2013, no cinema Empire, com milhares de fãs ocupando a praça.\n• Na mesma praça fica a sede da rádio Capital FM (Global, nº 30), onde a banda deu muitas entrevistas.\n• Em novembro a praça tem feira de Natal e patinação.\n🚇 Metrô: Leicester Square (Northern, Piccadilly)\n⏱ Reserve: 20 min\n💡 Dica: Junte com a feira de Natal da praça.",
    "tags": [
     "gratis"
    ],
@@ -2649,7 +3099,7 @@
    "address": "Wembley Stadium, London HA9 0WS",
    "hours": "Tour do estádio ~10h–16h (dias sem evento)",
    "price": "Tour ~£25",
-   "info": "O 1D lotou o Wembley Stadium em três noites seguidas na Where We Are Tour (junho de 2014).\n• O Harry Styles voltou em junho de 2023 com a Love On Tour, também com várias noites.\n• O tour do estádio passa pelos vestiários, pelo túnel e pela tribuna. Estação Wembley Park (Jubilee/Metropolitan).",
+   "info": "O 1D lotou o Wembley Stadium em três noites seguidas na Where We Are Tour (junho de 2014).\n• O Harry Styles voltou em junho de 2023 com a Love On Tour, também com várias noites.\n• O tour do estádio passa pelos vestiários, pelo túnel e pela tribuna. Estação Wembley Park (Jubilee/Metropolitan).\n🚇 Metrô: Wembley Park (Jubilee, Metropolitan)\n⏱ Reserve: Meio dia (tour ~1h30)\n💡 Dica: Saindo da estação, siga pela Olympic Way: a foto com o arco do estádio é ali.",
    "lat": 51.5556,
    "lng": -0.2794,
    "photos": [
@@ -2679,6 +3129,24 @@
      "h": 720,
      "credit": "Ian Hughes · CC BY 2.0",
      "url": "https://commons.wikimedia.org/wiki/File:Adele_Live_2017_-_The_FINALE_-_WEMBLEY_Stadium_-_LONDON_-_Make_You_Feel_My_Love_(night_2,_June_29th).jpg"
+    },
+    {
+     "src": "wm/All_In_2024_at_Wembley_Stadium.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/All_In_2024_at_Wembley_Stadium.jpg/330px-All_In_2024_at_Wembley_Stadium.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/All_In_2024_at_Wembley_Stadium.jpg/960px-All_In_2024_at_Wembley_Stadium.jpg",
+     "w": 960,
+     "h": 720,
+     "credit": "McPhail · CC0",
+     "url": "https://commons.wikimedia.org/wiki/File:All_In_2024_at_Wembley_Stadium.jpg"
+    },
+    {
+     "src": "wm/Cmglee_London_Wembley_aerial.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Cmglee_London_Wembley_aerial.jpg/330px-Cmglee_London_Wembley_aerial.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Cmglee_London_Wembley_aerial.jpg/960px-Cmglee_London_Wembley_aerial.jpg",
+     "w": 960,
+     "h": 640,
+     "credit": "Cmglee · CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Cmglee_London_Wembley_aerial.jpg"
     }
    ]
   },
@@ -2690,7 +3158,7 @@
    "address": "Peninsula Square, London SE10 0DX",
    "hours": "Área de lojas/restaurantes ~10h–23h",
    "price": "Grátis (shows pagos)",
-   "info": "Arena onde o 1D fez a sequência de shows da Take Me Home Tour em Londres (2013), que aparece no filme \"This Is Us\".\n• Também recebe o BRIT Awards: a banda ganhou \"British Single\" com \"What Makes You Beautiful\" em 2012 e \"Global Success\" em 2013 e 2014.\n• Dá para subir no teto da arena (Up at The O2, pago) e emendar no teleférico.",
+   "info": "Arena onde o 1D fez a sequência de shows da Take Me Home Tour em Londres (2013), que aparece no filme \"This Is Us\".\n• Também recebe o BRIT Awards: a banda ganhou \"British Single\" com \"What Makes You Beautiful\" em 2012 e \"Global Success\" em 2013 e 2014.\n• Dá para subir no teto da arena (Up at The O2, pago) e emendar no teleférico.\n🚇 Metrô: North Greenwich (Jubilee)\n⏱ Reserve: 1–2h\n💡 Dica: Emende com o teleférico, que sai do lado da arena.",
    "lat": 51.5029,
    "lng": 0.0032,
    "photos": [
@@ -2722,7 +3190,7 @@
    "address": "Portland Place, London W1A 1AA",
    "hours": "Só por fora",
    "price": "Grátis",
-   "info": "Sede da BBC e da Radio 1, onde o 1D participou muitas vezes de entrevistas e programas ao vivo; os fãs costumavam esperar a banda na porta.\n• Prédio art déco bonito; fica a 5 min de Oxford Circus.",
+   "info": "Sede da BBC e da Radio 1, onde o 1D participou muitas vezes de entrevistas e programas ao vivo; os fãs costumavam esperar a banda na porta.\n• Prédio art déco bonito; fica a 5 min de Oxford Circus.\n• Sobre a entrada fica a escultura \"Próspero e Ariel\", de Eric Gill (1933).\n• Ao lado está a igreja All Souls, de fachada redonda.\n🚇 Metrô: Oxford Circus (Bakerloo, Central, Victoria)\n⏱ Reserve: 15 min\n💡 Dica: Passe aqui no caminho entre Oxford Street e o Regent's Park.",
    "tags": [
     "gratis"
    ],
@@ -2755,6 +3223,15 @@
      "h": 733,
      "credit": "Zizzu02 · CC BY-SA 3.0",
      "url": "https://commons.wikimedia.org/wiki/File:BBCBroadcastingHouse.JPG"
+    },
+    {
+     "src": "wm/Broadcasting_House_and_Egton_Wing_II.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Broadcasting_House_and_Egton_Wing_II.jpg/330px-Broadcasting_House_and_Egton_Wing_II.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Broadcasting_House_and_Egton_Wing_II.jpg/960px-Broadcasting_House_and_Egton_Wing_II.jpg",
+     "w": 960,
+     "h": 1125,
+     "credit": "Briantist at English Wikipedia · Public domain",
+     "url": "https://commons.wikimedia.org/wiki/File:Broadcasting_House_and_Egton_Wing_II.jpg"
     }
    ]
   }
@@ -2935,6 +3412,7 @@
    "name": "Mac and Cheese",
    "desc": "Macarrão com muito queijo derretido e farofa crocante por cima.",
    "price": "£11",
+   "where": "Barracas do Borough Market",
    "photos": [
     {
      "src": "img/food-mac-cheese/pdf1",
@@ -2995,6 +3473,15 @@
      "h": 650,
      "credit": "Gerbis · CC BY-SA 3.0",
      "url": "https://commons.wikimedia.org/wiki/File:German_Bratw%C3%BCrste.jpg"
+    },
+    {
+     "src": "wm/2010.08.22.143425_Nürnberger_Rostbratwurst_Kirwa_Sulzbach-Rosenberg.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/2010.08.22.143425_N%C3%BCrnberger_Rostbratwurst_Kirwa_Sulzbach-Rosenberg.jpg/330px-2010.08.22.143425_N%C3%BCrnberger_Rostbratwurst_Kirwa_Sulzbach-Rosenberg.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/2010.08.22.143425_N%C3%BCrnberger_Rostbratwurst_Kirwa_Sulzbach-Rosenberg.jpg/960px-2010.08.22.143425_N%C3%BCrnberger_Rostbratwurst_Kirwa_Sulzbach-Rosenberg.jpg",
+     "w": 960,
+     "h": 640,
+     "credit": "Hermann Luyken · Public domain",
+     "url": "https://commons.wikimedia.org/wiki/File:2010.08.22.143425_N%C3%BCrnberger_Rostbratwurst_Kirwa_Sulzbach-Rosenberg.jpg"
     }
    ]
   },
@@ -3014,6 +3501,15 @@
      "h": 854,
      "credit": "Basotxerri · CC BY-SA 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:Gl%C3%BChwein_Weinnachtsmarkt_OS.JPG"
+    },
+    {
+     "src": "wm/British_Mulled_Wine_and_Cider.jpeg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/British_Mulled_Wine_and_Cider.jpeg/330px-British_Mulled_Wine_and_Cider.jpeg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/British_Mulled_Wine_and_Cider.jpeg/960px-British_Mulled_Wine_and_Cider.jpeg",
+     "w": 960,
+     "h": 720,
+     "credit": "Kyral · CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:British_Mulled_Wine_and_Cider.jpeg"
     }
    ]
   },
@@ -3042,6 +3538,15 @@
      "h": 640,
      "credit": "Hongreddotbrewhouse · CC BY-SA 3.0",
      "url": "https://commons.wikimedia.org/wiki/File:RedDot_Burger.jpg"
+    },
+    {
+     "src": "wm/Beef_Burger_In_Kota_Kinabalu,_Malaysia.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Beef_Burger_In_Kota_Kinabalu%2C_Malaysia.jpg/330px-Beef_Burger_In_Kota_Kinabalu%2C_Malaysia.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Beef_Burger_In_Kota_Kinabalu%2C_Malaysia.jpg/960px-Beef_Burger_In_Kota_Kinabalu%2C_Malaysia.jpg",
+     "w": 960,
+     "h": 720,
+     "credit": "thienzieyung · CC BY 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Beef_Burger_In_Kota_Kinabalu,_Malaysia.jpg"
     }
    ]
   },
@@ -3061,6 +3566,15 @@
      "h": 637,
      "credit": "snowpea&bokchoi · CC BY 2.0",
      "url": "https://commons.wikimedia.org/wiki/File:Annapurna_Naan.jpg"
+    },
+    {
+     "src": "wm/Butter_Garlic_Naan.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Butter_Garlic_Naan.jpg/330px-Butter_Garlic_Naan.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Butter_Garlic_Naan.jpg/960px-Butter_Garlic_Naan.jpg",
+     "w": 960,
+     "h": 720,
+     "credit": "Fatfoodie · CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Butter_Garlic_Naan.jpg"
     }
    ]
   },
@@ -3099,6 +3613,15 @@
      "h": 636,
      "credit": "Matthias Meckel · CC BY-SA 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:Fish_and_chips_blackpool.jpg"
+    },
+    {
+     "src": "wm/Fish-and-chips-horseshoe-bay.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Fish-and-chips-horseshoe-bay.jpg/330px-Fish-and-chips-horseshoe-bay.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Fish-and-chips-horseshoe-bay.jpg/960px-Fish-and-chips-horseshoe-bay.jpg",
+     "w": 960,
+     "h": 641,
+     "credit": "RobinMiller · CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Fish-and-chips-horseshoe-bay.jpg"
     }
    ]
   },
@@ -3118,6 +3641,15 @@
      "h": 720,
      "credit": "Shaggy359 · CC BY-SA 3.0",
      "url": "https://commons.wikimedia.org/wiki/File:2010_Cambridge_Beer_Festival.jpg"
+    },
+    {
+     "src": "wm/British_dimpled_glass_pint_jug_with_ale.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/British_dimpled_glass_pint_jug_with_ale.jpg/330px-British_dimpled_glass_pint_jug_with_ale.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/British_dimpled_glass_pint_jug_with_ale.jpg/960px-British_dimpled_glass_pint_jug_with_ale.jpg",
+     "w": 960,
+     "h": 1280,
+     "credit": "Jongleur100 · Public domain",
+     "url": "https://commons.wikimedia.org/wiki/File:British_dimpled_glass_pint_jug_with_ale.jpg"
     }
    ]
   },
@@ -3137,6 +3669,15 @@
      "h": 540,
      "credit": "Popo le Chien · CC BY-SA 3.0",
      "url": "https://commons.wikimedia.org/wiki/File:Cacio_e_pepe.jpg"
+    },
+    {
+     "src": "wm/Spaghetti_cacio_e_pepe,_2017-08-04,_Triplecaña.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Spaghetti_cacio_e_pepe%2C_2017-08-04%2C_Tripleca%C3%B1a.jpg/330px-Spaghetti_cacio_e_pepe%2C_2017-08-04%2C_Tripleca%C3%B1a.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Spaghetti_cacio_e_pepe%2C_2017-08-04%2C_Tripleca%C3%B1a.jpg/960px-Spaghetti_cacio_e_pepe%2C_2017-08-04%2C_Tripleca%C3%B1a.jpg",
+     "w": 960,
+     "h": 720,
+     "credit": "Triplecaña · CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Spaghetti_cacio_e_pepe,_2017-08-04,_Tripleca%C3%B1a.jpg"
     }
    ]
   },
@@ -3165,6 +3706,15 @@
      "h": 720,
      "credit": "Bovineone at English Wikipedia · Public domain",
      "url": "https://commons.wikimedia.org/wiki/File:African_red_devil_peppers.jpg"
+    },
+    {
+     "src": "wm/Flame-grilled_PERi-PERi_chicken.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Flame-grilled_PERi-PERi_chicken.jpg/330px-Flame-grilled_PERi-PERi_chicken.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Flame-grilled_PERi-PERi_chicken.jpg/960px-Flame-grilled_PERi-PERi_chicken.jpg",
+     "w": 960,
+     "h": 720,
+     "credit": "Banej · CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Flame-grilled_PERi-PERi_chicken.jpg"
     }
    ]
   },
@@ -3175,7 +3725,26 @@
    "desc": "Chá servido com sanduichinhos, scones com geleia e clotted cream e docinhos.",
    "price": "~£90",
    "where": "Sketch",
-   "photos": []
+   "photos": [
+    {
+     "src": "wm/Canapes_and_finger_sandwiches._High_Tea_at_the_Savoy_Hotel.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Canapes_and_finger_sandwiches._High_Tea_at_the_Savoy_Hotel.jpg/330px-Canapes_and_finger_sandwiches._High_Tea_at_the_Savoy_Hotel.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Canapes_and_finger_sandwiches._High_Tea_at_the_Savoy_Hotel.jpg/960px-Canapes_and_finger_sandwiches._High_Tea_at_the_Savoy_Hotel.jpg",
+     "w": 960,
+     "h": 1019,
+     "credit": "Payton Walton · CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Canapes_and_finger_sandwiches._High_Tea_at_the_Savoy_Hotel.jpg"
+    },
+    {
+     "src": "wm/Cornish_cream_tea_2.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Cornish_cream_tea_2.jpg/330px-Cornish_cream_tea_2.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Cornish_cream_tea_2.jpg/960px-Cornish_cream_tea_2.jpg",
+     "w": 960,
+     "h": 720,
+     "credit": "Tuxraider reloaded at English Wikipedia · CC BY-SA 3.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Cornish_cream_tea_2.jpg"
+    }
+   ]
   },
   {
    "id": "food-duck-waffle",
@@ -3212,6 +3781,15 @@
      "h": 612,
      "credit": "LeoAlmighty · CC BY 2.0",
      "url": "https://commons.wikimedia.org/wiki/File:Steamed_Sandwich,taken_by_LeoAlmighty.jpg"
+    },
+    {
+     "src": "wm/Bao_Buns_(28180915740).jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Bao_Buns_%2828180915740%29.jpg/330px-Bao_Buns_%2828180915740%29.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Bao_Buns_%2828180915740%29.jpg/960px-Bao_Buns_%2828180915740%29.jpg",
+     "w": 960,
+     "h": 638,
+     "credit": "Lauren Topor from Phoenix · CC BY 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Bao_Buns_(28180915740).jpg"
     }
    ]
   },
@@ -3231,8 +3809,462 @@
      "h": 960,
      "credit": "Acabashi · CC BY-SA 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:Sunday_roast_lamb_Cock_Inn_Henham_Essex_England_01.jpg"
+    },
+    {
+     "src": "wm/A_roast_lamb_dinner_at_Black_Horse_Inn,_Nuthurst,_West_Sussex_England.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/A_roast_lamb_dinner_at_Black_Horse_Inn%2C_Nuthurst%2C_West_Sussex_England.jpg/330px-A_roast_lamb_dinner_at_Black_Horse_Inn%2C_Nuthurst%2C_West_Sussex_England.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/A_roast_lamb_dinner_at_Black_Horse_Inn%2C_Nuthurst%2C_West_Sussex_England.jpg/960px-A_roast_lamb_dinner_at_Black_Horse_Inn%2C_Nuthurst%2C_West_Sussex_England.jpg",
+     "w": 960,
+     "h": 721,
+     "credit": "Acabashi · CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:A_roast_lamb_dinner_at_Black_Horse_Inn,_Nuthurst,_West_Sussex_England.jpg"
     }
    ]
+  },
+  {
+   "id": "food-victorian-castanhas",
+   "placeId": "ldn-victorian-market",
+   "name": "Castanhas assadas",
+   "desc": "Castanhas assadas na hora, servidas num saquinho de papel bem quente — cheiro clássico do Natal inglês.",
+   "price": "~£4–5",
+   "where": "Barracas do mercado, em frente ao Dickens Inn",
+   "photos": [
+    {
+     "src": "wm/Avignon_marchand_de_marrons_chauds_à_la_Porte_Saint-Michel_Foire_Saint-André.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Avignon_marchand_de_marrons_chauds_%C3%A0_la_Porte_Saint-Michel_Foire_Saint-Andr%C3%A9.jpg/330px-Avignon_marchand_de_marrons_chauds_%C3%A0_la_Porte_Saint-Michel_Foire_Saint-Andr%C3%A9.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Avignon_marchand_de_marrons_chauds_%C3%A0_la_Porte_Saint-Michel_Foire_Saint-Andr%C3%A9.jpg/960px-Avignon_marchand_de_marrons_chauds_%C3%A0_la_Porte_Saint-Michel_Foire_Saint-Andr%C3%A9.jpg",
+     "w": 960,
+     "h": 779,
+     "credit": "Unknown 1936 · Public domain",
+     "url": "https://commons.wikimedia.org/wiki/File:Avignon_marchand_de_marrons_chauds_%C3%A0_la_Porte_Saint-Michel_Foire_Saint-Andr%C3%A9.jpg"
+    }
+   ]
+  },
+  {
+   "id": "food-victorian-mince-pie",
+   "placeId": "ldn-victorian-market",
+   "name": "Mince pie",
+   "desc": "Tortinha de Natal britânica recheada de frutas secas com especiarias (o \"mince\" hoje não leva carne). Melhor quentinha.",
+   "price": "~£3–4",
+   "where": "Barracas de doces do mercado",
+   "photos": []
+  },
+  {
+   "id": "food-trafalgar-bratwurst",
+   "placeId": "ldn-trafalgar-market",
+   "name": "Bratwurst no pão",
+   "desc": "Salsichão alemão grelhado no pão, com mostarda e cebola frita — a comida de feira de Natal mais clássica.",
+   "price": "~£8–10",
+   "where": "Barracas de comida da feira",
+   "photos": [
+    {
+     "src": "wm/Bratwurst_and_bread_roll_in_Hohenems.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Bratwurst_and_bread_roll_in_Hohenems.jpg/330px-Bratwurst_and_bread_roll_in_Hohenems.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Bratwurst_and_bread_roll_in_Hohenems.jpg/960px-Bratwurst_and_bread_roll_in_Hohenems.jpg",
+     "w": 960,
+     "h": 720,
+     "credit": "JIP · CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Bratwurst_and_bread_roll_in_Hohenems.jpg"
+    }
+   ]
+  },
+  {
+   "id": "food-trafalgar-churros",
+   "placeId": "ldn-trafalgar-market",
+   "name": "Churros com chocolate",
+   "desc": "Churros fritos na hora com açúcar e canela, para molhar no chocolate ou no doce de leite.",
+   "price": "~£6–8",
+   "where": "Barracas de doces da feira",
+   "photos": [
+    {
+     "src": "wm/Chocolate_con_churros_(27343655726).jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Chocolate_con_churros_%2827343655726%29.jpg/330px-Chocolate_con_churros_%2827343655726%29.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Chocolate_con_churros_%2827343655726%29.jpg/960px-Chocolate_con_churros_%2827343655726%29.jpg",
+     "w": 960,
+     "h": 767,
+     "credit": "Joy · CC BY 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Chocolate_con_churros_(27343655726).jpg"
+    },
+    {
+     "src": "wm/Churros_Guatemala.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Churros_Guatemala.jpg/330px-Churros_Guatemala.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Churros_Guatemala.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "w": 800,
+     "h": 775,
+     "credit": "Marina Kuperman Villatoro · CC BY 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Churros_Guatemala.jpg"
+    }
+   ]
+  },
+  {
+   "id": "food-wbtr-fish-chips",
+   "placeId": "ldn-winter-by-the-river",
+   "name": "Fish & chips de feira",
+   "desc": "Peixe empanado com batata frita servido no cone de papel, comido de frente para a Tower Bridge.",
+   "price": "~£14–17",
+   "where": "Barracas de comida de rua do Winter by the River",
+   "photos": []
+  },
+  {
+   "id": "food-wbtr-cookie",
+   "placeId": "ldn-winter-by-the-river",
+   "name": "Cookie gourmet quentinho",
+   "desc": "Cookie grosso e mole por dentro, recém-saído do forno — perfeito com um chocolate quente.",
+   "price": "~£4–5",
+   "where": "Barraca de cookies do mercado",
+   "photos": []
+  },
+  {
+   "id": "food-battersea-tacos",
+   "placeId": "ldn-battersea-xmas",
+   "name": "Tacos al pastor",
+   "desc": "Tacos de porco marinado com abacaxi, do El Pastor — um dos lugares mais populares da Battersea Power Station.",
+   "price": "~£5–7 cada",
+   "where": "El Pastor (Battersea Power Station)",
+   "photos": [
+    {
+     "src": "wm/01_Tacos_al_Pastor.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/01_Tacos_al_Pastor.jpg/330px-01_Tacos_al_Pastor.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/01_Tacos_al_Pastor.jpg/960px-01_Tacos_al_Pastor.jpg",
+     "w": 960,
+     "h": 640,
+     "credit": "William Neuheisel · CC BY 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:01_Tacos_al_Pastor.jpg"
+    }
+   ]
+  },
+  {
+   "id": "food-battersea-ostras",
+   "placeId": "ldn-battersea-xmas",
+   "name": "Ostras frescas",
+   "desc": "Ostras abertas na hora com limão, no bar de frutos do mar Wright Brothers, à beira do rio.",
+   "price": "~£3–4 cada",
+   "where": "Wright Brothers (Battersea Power Station)",
+   "photos": [
+    {
+     "src": "wm/\"Fine_de_Claire\"_raw_oysters.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/%22Fine_de_Claire%22_raw_oysters.jpg/330px-%22Fine_de_Claire%22_raw_oysters.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/%22Fine_de_Claire%22_raw_oysters.jpg/960px-%22Fine_de_Claire%22_raw_oysters.jpg",
+     "w": 960,
+     "h": 1063,
+     "credit": "Aitor22 · CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:%22Fine_de_Claire%22_raw_oysters.jpg"
+    }
+   ]
+  },
+  {
+   "id": "food-kx-cidra-quente",
+   "placeId": "ldn-kings-cross-xmas",
+   "name": "Cidra quente (mulled cider)",
+   "desc": "Cidra de maçã aquecida com canela, cravo e laranja — a versão inglesa do vinho quente.",
+   "price": "~£6–7",
+   "where": "Barracas da Coal Drops Yard e da Granary Square",
+   "photos": [
+    {
+     "src": "wm/Cider_and_apple_juice.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Cider_and_apple_juice.jpg/330px-Cider_and_apple_juice.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Cider_and_apple_juice.jpg/960px-Cider_and_apple_juice.jpg",
+     "w": 960,
+     "h": 850,
+     "credit": "Wikimedia Commons · CC BY-SA 3.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Cider_and_apple_juice.jpg"
+    }
+   ]
+  },
+  {
+   "id": "food-kx-cardamomo",
+   "placeId": "ldn-kings-cross-xmas",
+   "name": "Pão de cardamomo (cardamom bun)",
+   "desc": "Pãozinho nórdico enrolado com cardamomo e açúcar, das padarias escandinavas que aparecem nas feirinhas de King's Cross.",
+   "price": "~£4",
+   "where": "Padarias e barracas da Coal Drops Yard",
+   "photos": [
+    {
+     "src": "wm/Cardamom_bread.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Cardamom_bread.jpg/330px-Cardamom_bread.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Cardamom_bread.jpg/960px-Cardamom_bread.jpg",
+     "w": 960,
+     "h": 1444,
+     "credit": "Julia · CC BY 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Cardamom_bread.jpg"
+    },
+    {
+     "src": "wm/Cardamom_buns.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Cardamom_buns.jpg/330px-Cardamom_buns.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Cardamom_buns.jpg/960px-Cardamom_buns.jpg",
+     "w": 960,
+     "h": 661,
+     "credit": "W.carter · CC0",
+     "url": "https://commons.wikimedia.org/wiki/File:Cardamom_buns.jpg"
+    }
+   ]
+  },
+  {
+   "id": "food-spitalfields-bagel",
+   "placeId": "ldn-spitalfields-xmas",
+   "name": "Bagel de salt beef",
+   "desc": "Bagel recheado de carne salgada (tipo pastrami) com mostarda inglesa — clássico da Brick Lane, aberto 24 horas.",
+   "price": "~£8–9",
+   "where": "Beigel Bake, 159 Brick Lane (5 min a pé)",
+   "photos": [
+    {
+     "src": "wm/Beigel_Bake_front.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Beigel_Bake_front.jpg/330px-Beigel_Bake_front.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/1/19/Beigel_Bake_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "w": 881,
+     "h": 803,
+     "credit": "Alan Stanton · CC BY-SA 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Beigel_Bake_front.jpg"
+    }
+   ]
+  },
+  {
+   "id": "food-spitalfields-jollof",
+   "placeId": "ldn-spitalfields-xmas",
+   "name": "Comida de rua do mundo",
+   "desc": "O mercado tem barracas de várias cozinhas — em 2025 havia arroz jollof nigeriano, pato, raclette e cheesecake. Bom para cada um escolher o seu.",
+   "price": "~£10–14",
+   "where": "Barracas de comida de rua do Old Spitalfields Market",
+   "photos": []
+  },
+  {
+   "id": "food-cg-mince-pie",
+   "placeId": "ldn-covent-garden-xmas",
+   "name": "Mince pie quentinha",
+   "desc": "A tortinha de Natal britânica, de frutas secas com especiarias. Combine com um chocolate quente para passear pela piazza.",
+   "price": "~£3–4",
+   "where": "Padarias e cafés da Piazza",
+   "photos": []
+  },
+  {
+   "id": "food-cg-chocolate",
+   "placeId": "ldn-covent-garden-xmas",
+   "name": "Chocolate quente",
+   "desc": "Chocolate quente cremoso (com chantilly ou marshmallow) para andar debaixo das guirlandas do Market Building.",
+   "price": "~£4–6",
+   "where": "Cafés e chocolaterias da Piazza",
+   "photos": [
+    {
+     "src": "wm/Chocolademelk.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Chocolademelk.jpg/330px-Chocolademelk.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Chocolademelk.jpg/960px-Chocolademelk.jpg",
+     "w": 960,
+     "h": 718,
+     "credit": "Pipo at Dutch Wikipedia · CC BY-SA 3.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Chocolademelk.jpg"
+    },
+    {
+     "src": "wm/Chocolate_with_churros.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Chocolate_with_churros.jpg/330px-Chocolate_with_churros.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Chocolate_with_churros.jpg/960px-Chocolate_with_churros.jpg",
+     "w": 960,
+     "h": 720,
+     "credit": "User:Dominik · CC BY-SA 3.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Chocolate_with_churros.jpg"
+    }
+   ]
+  },
+  {
+   "id": "food-southbank-raclette",
+   "placeId": "ldn-southbank-winter",
+   "name": "Raclette",
+   "desc": "Queijo suíço derretido raspado na hora sobre batatas ou pão — a barraca mais fotografada da feira.",
+   "price": "~£10–14",
+   "where": "Barracas de raclette (ex.: Fire & Fromage)",
+   "photos": [
+    {
+     "src": "wm/2018-01-11-Raclette_Lokal_K-1449.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/2018-01-11-Raclette_Lokal_K-1449.jpg/330px-2018-01-11-Raclette_Lokal_K-1449.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/2018-01-11-Raclette_Lokal_K-1449.jpg/960px-2018-01-11-Raclette_Lokal_K-1449.jpg",
+     "w": 960,
+     "h": 640,
+     "credit": "Superbass · CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:2018-01-11-Raclette_Lokal_K-1449.jpg"
+    }
+   ]
+  },
+  {
+   "id": "food-southbank-waffle",
+   "placeId": "ldn-southbank-winter",
+   "name": "Waffle ou panqueca",
+   "desc": "Waffle belga ou crepe com Nutella, frutas ou doce de leite, feito na hora.",
+   "price": "~£6–8",
+   "where": "Barracas de doces da feira",
+   "photos": []
+  },
+  {
+   "id": "food-everafter-chocolate",
+   "placeId": "ldn-ever-after",
+   "name": "Chocolate quente para ver as rosas",
+   "desc": "Um copo de chocolate quente para passear entre as 30 mil rosas iluminadas no fim de tarde.",
+   "price": "~£4–5",
+   "where": "Cafés da Duke of York Square e da King's Road",
+   "photos": []
+  },
+  {
+   "id": "food-everafter-mercado",
+   "placeId": "ldn-ever-after",
+   "name": "Comida do mercado de sábado",
+   "desc": "Aos sábados a Duke of York Square recebe um mercado de comida com barracas de várias cozinhas — bom para almoçar antes de ver as rosas à noite.",
+   "price": "~£8–12",
+   "where": "Duke of York Square Food Market (sábados ~10h–16h)",
+   "photos": []
+  },
+  {
+   "id": "food-kew-marshmallow",
+   "placeId": "ldn-kew",
+   "name": "Marshmallow na fogueira",
+   "desc": "Estação de fogueira no meio da trilha de luzes, onde você mesmo tosta o marshmallow no espeto.",
+   "price": "~£4–6",
+   "where": "Fire pit no meio da trilha",
+   "photos": []
+  },
+  {
+   "id": "food-kew-hog-roast",
+   "placeId": "ldn-kew",
+   "name": "Sanduíche de hog roast",
+   "desc": "Pão recheado com porco assado lentamente, pururuca e molho de maçã — vendido nas cabanas da trilha.",
+   "price": "~£10–12",
+   "where": "Cabanas de comida da trilha",
+   "photos": []
+  },
+  {
+   "id": "food-cg-bens-cookies",
+   "placeId": "ldn-covent-garden",
+   "name": "Cookie do Ben's Cookies",
+   "desc": "Cookies enormes, servidos quentes e moles, de uma casa que está no Apple Market há décadas.",
+   "price": "~£3",
+   "where": "Ben's Cookies, Apple Market (Covent Garden)",
+   "photos": [
+    {
+     "src": "wm/Ben's_Cookies_in_Oxford_Covered_Market.JPG",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Ben%27s_Cookies_in_Oxford_Covered_Market.JPG/330px-Ben%27s_Cookies_in_Oxford_Covered_Market.JPG",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Ben%27s_Cookies_in_Oxford_Covered_Market.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "w": 867,
+     "h": 702,
+     "credit": "User:M stone at English Wikipedia. · CC BY-SA 3.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Ben%27s_Cookies_in_Oxford_Covered_Market.JPG"
+    },
+    {
+     "src": "wm/Cookie_display_2021.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Cookie_display_2021.jpg/330px-Cookie_display_2021.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Cookie_display_2021.jpg/960px-Cookie_display_2021.jpg",
+     "w": 960,
+     "h": 1280,
+     "credit": "Cookie3132 · CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Cookie_display_2021.jpg"
+    }
+   ]
+  },
+  {
+   "id": "food-harrods-doces",
+   "placeId": "ldn-harrods",
+   "name": "Doces da pâtisserie dos Food Halls",
+   "desc": "Bolos, macarons e chocolates nos salões de comida do térreo — vale ver mesmo se não comprar. Os pães saem fresquinhos várias vezes ao dia.",
+   "price": "~£5–10",
+   "where": "Harrods Food Halls (térreo)",
+   "photos": []
+  },
+  {
+   "id": "food-harrods-coronation",
+   "placeId": "ldn-harrods",
+   "name": "Sanduíche de coronation chicken",
+   "desc": "Frango com maionese de curry suave e passas, criado para a coroação da rainha Elizabeth II em 1953.",
+   "price": "~£7–9",
+   "where": "Harrods Food Halls (balcão de sanduíches)",
+   "photos": [
+    {
+     "src": "wm/Coronation_chicken_sandwich_unwrapped_01.02.2012_15-34-38.JPG",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Coronation_chicken_sandwich_unwrapped_01.02.2012_15-34-38.JPG/330px-Coronation_chicken_sandwich_unwrapped_01.02.2012_15-34-38.JPG",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Coronation_chicken_sandwich_unwrapped_01.02.2012_15-34-38.JPG/960px-Coronation_chicken_sandwich_unwrapped_01.02.2012_15-34-38.JPG",
+     "w": 960,
+     "h": 642,
+     "credit": "Rosakoalaglitzereinhorn · CC BY-SA 3.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Coronation_chicken_sandwich_unwrapped_01.02.2012_15-34-38.JPG"
+    }
+   ]
+  },
+  {
+   "id": "food-greenwich-injera",
+   "placeId": "ldn-greenwich",
+   "name": "Prato etíope vegetariano",
+   "desc": "Curry de lentilha e legumes servido sobre injera (pão esponjoso) — barraca famosa do Greenwich Market.",
+   "price": "~£9–11",
+   "where": "Greenwich Market (área de comida)",
+   "photos": []
+  },
+  {
+   "id": "food-greenwich-pie",
+   "placeId": "ldn-greenwich",
+   "name": "Pie and mash",
+   "desc": "Torta de carne com purê de batata e \"liquor\" (molho verde de salsinha) — comida tradicional do leste de Londres.",
+   "price": "~£8–10",
+   "where": "Goddards at Greenwich (perto do Cutty Sark)",
+   "photos": []
+  },
+  {
+   "id": "food-nh-churros",
+   "placeId": "ldn-notting-hill",
+   "name": "Churros do Portobello",
+   "desc": "Barraca de churros famosa no Portobello Road Market, em frente ao cinema Electric — esgota até o começo da tarde.",
+   "price": "~£5–6",
+   "where": "Churros Garcia, Portobello Road (sábados)",
+   "photos": [
+    {
+     "src": "wm/Churros_el_hatillo.JPG",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Churros_el_hatillo.JPG/330px-Churros_el_hatillo.JPG",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Churros_el_hatillo.JPG/960px-Churros_el_hatillo.JPG",
+     "w": 960,
+     "h": 720,
+     "credit": "Enano275 at English Wikipedia · Public domain",
+     "url": "https://commons.wikimedia.org/wiki/File:Churros_el_hatillo.JPG"
+    },
+    {
+     "src": "wm/Churros_in_the_Philippines_01.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Churros_in_the_Philippines_01.jpg/330px-Churros_in_the_Philippines_01.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Churros_in_the_Philippines_01.jpg/960px-Churros_in_the_Philippines_01.jpg",
+     "w": 960,
+     "h": 540,
+     "credit": "Obsidian Soul · CC0",
+     "url": "https://commons.wikimedia.org/wiki/File:Churros_in_the_Philippines_01.jpg"
+    }
+   ]
+  },
+  {
+   "id": "food-nh-falafel",
+   "placeId": "ldn-notting-hill",
+   "name": "Falafel",
+   "desc": "Wrap de falafel crocante com homus e salada nas barracas de comida do mercado (sex e sáb).",
+   "price": "~£8–9",
+   "where": "Barracas de comida do Portobello Road Market",
+   "photos": []
+  },
+  {
+   "id": "food-leadenhall-pint",
+   "placeId": "ldn-leadenhall",
+   "name": "Pint no Lamb Tavern",
+   "desc": "Pub vitoriano dentro do próprio Leadenhall Market — no fim do expediente os executivos da City bebem na calçada.",
+   "price": "~£7",
+   "where": "The Lamb Tavern, Leadenhall Market",
+   "photos": []
+  },
+  {
+   "id": "food-7d-queijo",
+   "placeId": "ldn-seven-dials",
+   "name": "Queijo na esteira (Pick & Cheese)",
+   "desc": "Restaurante de queijos britânicos que passam numa esteira, como sushi — cada pratinho vem com um acompanhamento.",
+   "price": "~£4–7 por prato",
+   "where": "Pick & Cheese, Seven Dials Market",
+   "photos": []
+  },
+  {
+   "id": "food-1864-drink",
+   "placeId": "ldn-1864",
+   "name": "Drink de Natal na estufa",
+   "desc": "Coquetéis e pratinhos para dividir dentro das estufas de vidro aquecidas do rooftop.",
+   "price": "~£14–16",
+   "where": "1864 Rooftop (John Lewis, 6º andar)",
+   "photos": []
   }
  ],
  "subs": [
@@ -3253,6 +4285,15 @@
      "h": 1930,
      "credit": "Antiquary · CC BY 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:Westminster_Abbey,_Westminster.jpg"
+    },
+    {
+     "src": "wm/Britains_Oldest_Door_Westminster_Abbey_London_England.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Britains_Oldest_Door_Westminster_Abbey_London_England.jpg/330px-Britains_Oldest_Door_Westminster_Abbey_London_England.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Britains_Oldest_Door_Westminster_Abbey_London_England.jpg/960px-Britains_Oldest_Door_Westminster_Abbey_London_England.jpg",
+     "w": 960,
+     "h": 960,
+     "credit": "amanderson2 · CC BY 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Britains_Oldest_Door_Westminster_Abbey_London_England.jpg"
     }
    ]
   },
@@ -3293,6 +4334,15 @@
      "h": 1440,
      "credit": "\"EmPemm\" · CC BY 2.0",
      "url": "https://commons.wikimedia.org/wiki/File:Victoria_Memorial,_The_Mall,_London.jpg"
+    },
+    {
+     "src": "wm/Progress_(Victoria_Memorial).jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Progress_%28Victoria_Memorial%29.jpg/330px-Progress_%28Victoria_Memorial%29.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Progress_%28Victoria_Memorial%29.jpg/960px-Progress_%28Victoria_Memorial%29.jpg",
+     "w": 960,
+     "h": 640,
+     "credit": "\"xiquinhosilva\" · CC BY 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Progress_(Victoria_Memorial).jpg"
     }
    ]
   },
@@ -3313,6 +4363,15 @@
      "h": 623,
      "credit": "[Duncan] from Nottingham, UK · CC BY 2.0",
      "url": "https://commons.wikimedia.org/wiki/File:Tower_of_London_from_the_Shard_(8515883950).jpg"
+    },
+    {
+     "src": "wm/Elephant_sculpture_by_Kendra_Haste,_Tower_of_London.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Elephant_sculpture_by_Kendra_Haste%2C_Tower_of_London.jpg/330px-Elephant_sculpture_by_Kendra_Haste%2C_Tower_of_London.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Elephant_sculpture_by_Kendra_Haste%2C_Tower_of_London.jpg/960px-Elephant_sculpture_by_Kendra_Haste%2C_Tower_of_London.jpg",
+     "w": 960,
+     "h": 641,
+     "credit": "Rachelle Haun · CC BY 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Elephant_sculpture_by_Kendra_Haste,_Tower_of_London.jpg"
     }
    ]
   },
@@ -3333,6 +4392,15 @@
      "h": 509,
      "credit": "Diego Delso · CC BY-SA 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:Galer%C3%ADa_Nacional,_Londres,_Inglaterra,_2014-08-07,_DD_036.JPG"
+    },
+    {
+     "src": "wm/Bóveda_de_la_sala_36,_Galería_Nacional,_Londres,_Inglaterra,_2014-08-11,_DD_165-167_HDR.JPG",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/B%C3%B3veda_de_la_sala_36%2C_Galer%C3%ADa_Nacional%2C_Londres%2C_Inglaterra%2C_2014-08-11%2C_DD_165-167_HDR.JPG/330px-B%C3%B3veda_de_la_sala_36%2C_Galer%C3%ADa_Nacional%2C_Londres%2C_Inglaterra%2C_2014-08-11%2C_DD_165-167_HDR.JPG",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/B%C3%B3veda_de_la_sala_36%2C_Galer%C3%ADa_Nacional%2C_Londres%2C_Inglaterra%2C_2014-08-11%2C_DD_165-167_HDR.JPG/960px-B%C3%B3veda_de_la_sala_36%2C_Galer%C3%ADa_Nacional%2C_Londres%2C_Inglaterra%2C_2014-08-11%2C_DD_165-167_HDR.JPG",
+     "w": 960,
+     "h": 952,
+     "credit": "Diego Delso · CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:B%C3%B3veda_de_la_sala_36,_Galer%C3%ADa_Nacional,_Londres,_Inglaterra,_2014-08-11,_DD_165-167_HDR.JPG"
     }
    ]
   },
@@ -3353,6 +4421,15 @@
      "h": 993,
      "credit": "Tony Hisgett from Birmingham, UK · CC BY 2.0",
      "url": "https://commons.wikimedia.org/wiki/File:Fortnum_and_Mason.jpg"
+    },
+    {
+     "src": "wm/Double-helix_staircase_in_Fortnum_&_Mason,_London.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Double-helix_staircase_in_Fortnum_%26_Mason%2C_London.jpg/330px-Double-helix_staircase_in_Fortnum_%26_Mason%2C_London.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Double-helix_staircase_in_Fortnum_%26_Mason%2C_London.jpg/960px-Double-helix_staircase_in_Fortnum_%26_Mason%2C_London.jpg",
+     "w": 960,
+     "h": 1280,
+     "credit": "Hayden Soloviev · CC BY 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Double-helix_staircase_in_Fortnum_%26_Mason,_London.jpg"
     }
    ]
   },
@@ -3405,6 +4482,15 @@
      "w": 427,
      "h": 396,
      "credit": "Foto do seu PDF"
+    },
+    {
+     "src": "wm/Covent_Garden_Neal's_Yard_in_December_2011.JPG",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Covent_Garden_Neal%27s_Yard_in_December_2011.JPG/330px-Covent_Garden_Neal%27s_Yard_in_December_2011.JPG",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Covent_Garden_Neal%27s_Yard_in_December_2011.JPG/960px-Covent_Garden_Neal%27s_Yard_in_December_2011.JPG",
+     "w": 960,
+     "h": 720,
+     "credit": "Editor5807 · CC BY-SA 3.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Covent_Garden_Neal%27s_Yard_in_December_2011.JPG"
     }
    ]
   },
@@ -3458,6 +4544,15 @@
      "h": 640,
      "credit": "Steve Daniels · CC BY-SA 2.0",
      "url": "https://commons.wikimedia.org/wiki/File:Selfridges_on_Oxford_Street_-_geograph.org.uk_-_2190127.jpg"
+    },
+    {
+     "src": "wm/Selfridges._Abierto_al_mundo_desde_1909.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Selfridges._Abierto_al_mundo_desde_1909.jpg/330px-Selfridges._Abierto_al_mundo_desde_1909.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/5/54/Selfridges._Abierto_al_mundo_desde_1909.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "w": 800,
+     "h": 600,
+     "credit": "a_marga · CC BY-SA 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Selfridges._Abierto_al_mundo_desde_1909.jpg"
     }
    ]
   },
@@ -3486,6 +4581,15 @@
      "h": 1024,
      "credit": "Oast House Archive · CC BY-SA 2.0",
      "url": "https://commons.wikimedia.org/wiki/File:%22Bearer_of_Gifts%22,_Paddington_Bear,_Hamley%27s_-_geograph.org.uk_-_4268837.jpg"
+    },
+    {
+     "src": "wm/Hamleys,_Emporia,_Malmo.JPG",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Hamleys%2C_Emporia%2C_Malmo.JPG/330px-Hamleys%2C_Emporia%2C_Malmo.JPG",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Hamleys%2C_Emporia%2C_Malmo.JPG/960px-Hamleys%2C_Emporia%2C_Malmo.JPG",
+     "w": 960,
+     "h": 720,
+     "credit": "Jin Zan · CC BY-SA 3.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Hamleys,_Emporia,_Malmo.JPG"
     }
    ]
   },
@@ -3506,6 +4610,15 @@
      "h": 720,
      "credit": "Luis Villa del Campo · CC BY 2.0",
      "url": "https://commons.wikimedia.org/wiki/File:Liberty_department_store_London.jpg"
+    },
+    {
+     "src": "wm/Liberty_(store)_London_UK.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Liberty_%28store%29_London_UK.jpg/330px-Liberty_%28store%29_London_UK.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Liberty_%28store%29_London_UK.jpg/960px-Liberty_%28store%29_London_UK.jpg",
+     "w": 960,
+     "h": 1280,
+     "credit": "The original uploader was Sue Wallace at English Wikipedia. · CC BY 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Liberty_(store)_London_UK.jpg"
     }
    ]
   },
@@ -3536,6 +4649,15 @@
      "h": 598,
      "credit": "Schellack at English Wikipedia · CC BY 3.0",
      "url": "https://commons.wikimedia.org/wiki/File:Portobello_road_sign.jpg"
+    },
+    {
+     "src": "wm/Portobello.market.london.arp.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Portobello.market.london.arp.jpg/330px-Portobello.market.london.arp.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Portobello.market.london.arp.jpg/960px-Portobello.market.london.arp.jpg",
+     "w": 960,
+     "h": 642,
+     "credit": "Wikimedia Commons · Public domain",
+     "url": "https://commons.wikimedia.org/wiki/File:Portobello.market.london.arp.jpg"
     }
    ]
   },
@@ -3670,6 +4792,15 @@
      "h": 659,
      "credit": "Mark Fosh · CC BY 2.0",
      "url": "https://commons.wikimedia.org/wiki/File:St_Pauls_aerial_(cropped).jpg"
+    },
+    {
+     "src": "wm/20180629_43_St._Paul's_Cathedral.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/20180629_43_St._Paul%27s_Cathedral.jpg/330px-20180629_43_St._Paul%27s_Cathedral.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/20180629_43_St._Paul%27s_Cathedral.jpg/960px-20180629_43_St._Paul%27s_Cathedral.jpg",
+     "w": 960,
+     "h": 1280,
+     "credit": "davidwilson1949 · CC BY 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:20180629_43_St._Paul%27s_Cathedral.jpg"
     }
    ]
   },
@@ -3738,6 +4869,15 @@
      "h": 1280,
      "credit": "Benjamín Núñez González · CC BY-SA 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:28-inch_telescope,_Royal_Observatory_and_tree,_Greenwich,_London,_UK,_2015.jpg"
+    },
+    {
+     "src": "wm/Airys_Transit_Circle.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Airys_Transit_Circle.jpg/330px-Airys_Transit_Circle.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Airys_Transit_Circle.jpg/960px-Airys_Transit_Circle.jpg",
+     "w": 960,
+     "h": 1605,
+     "credit": "Andres Rueda · CC BY 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Airys_Transit_Circle.jpg"
     }
    ]
   },
@@ -3757,6 +4897,15 @@
      "h": 1123,
      "credit": "National Maritime Museum from Greenwich, United Kingdom · No restrictions",
      "url": "https://commons.wikimedia.org/wiki/File:The_Trafalgar_Tavern_(4703195270).jpg"
+    },
+    {
+     "src": "wm/Statue_of_Horatio_Nelson_in_Greenwich_near_Trafalgar_Tavern.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Statue_of_Horatio_Nelson_in_Greenwich_near_Trafalgar_Tavern.jpg/330px-Statue_of_Horatio_Nelson_in_Greenwich_near_Trafalgar_Tavern.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Statue_of_Horatio_Nelson_in_Greenwich_near_Trafalgar_Tavern.jpg/960px-Statue_of_Horatio_Nelson_in_Greenwich_near_Trafalgar_Tavern.jpg",
+     "w": 960,
+     "h": 1002,
+     "credit": "Ввласенко · CC BY-SA 3.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Statue_of_Horatio_Nelson_in_Greenwich_near_Trafalgar_Tavern.jpg"
     }
    ]
   },
@@ -3785,6 +4934,15 @@
      "h": 721,
      "credit": "Ethan Doyle White · CC BY-SA 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:Northwest_View_of_Southwark_Cathedral_(01).jpg"
+    },
+    {
+     "src": "wm/DM2026_Southwark_Cathedral.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/DM2026_Southwark_Cathedral.jpg/330px-DM2026_Southwark_Cathedral.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/DM2026_Southwark_Cathedral.jpg/960px-DM2026_Southwark_Cathedral.jpg",
+     "w": 960,
+     "h": 540,
+     "credit": "Dm4244 · CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:DM2026_Southwark_Cathedral.jpg"
     }
    ]
   },
@@ -3805,6 +4963,15 @@
      "h": 1440,
      "credit": "Elisa.rolle · CC BY-SA 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:St_Dunstan-in-the-East.jpg"
+    },
+    {
+     "src": "wm/St_Dunstan_in_the_East_13.08.2014_12-55-19.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/St_Dunstan_in_the_East_13.08.2014_12-55-19.jpg/330px-St_Dunstan_in_the_East_13.08.2014_12-55-19.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/St_Dunstan_in_the_East_13.08.2014_12-55-19.jpg/960px-St_Dunstan_in_the_East_13.08.2014_12-55-19.jpg",
+     "w": 960,
+     "h": 1445,
+     "credit": "Dirk Ingo Franke · CC0",
+     "url": "https://commons.wikimedia.org/wiki/File:St_Dunstan_in_the_East_13.08.2014_12-55-19.jpg"
     }
    ]
   },
@@ -3845,6 +5012,15 @@
      "h": 720,
      "credit": "ClemRutter · CC BY-SA 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:Coal_Drops_Yard_0606.jpg"
+    },
+    {
+     "src": "wm/Coal_Drops_Yard_0510.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Coal_Drops_Yard_0510.jpg/330px-Coal_Drops_Yard_0510.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Coal_Drops_Yard_0510.jpg/960px-Coal_Drops_Yard_0510.jpg",
+     "w": 960,
+     "h": 720,
+     "credit": "ClemRutter · CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Coal_Drops_Yard_0510.jpg"
     }
    ]
   },
@@ -3922,6 +5098,15 @@
      "h": 576,
      "credit": "Pmsphoto at en.wikipedia · CC BY 2.5",
      "url": "https://commons.wikimedia.org/wiki/File:Wembley_Arena.jpg"
+    },
+    {
+     "src": "wm/The_SSE_Arena,_Wembley_-_night.jpg",
+     "t": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/The_SSE_Arena%2C_Wembley_-_night.jpg/330px-The_SSE_Arena%2C_Wembley_-_night.jpg",
+     "f": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/The_SSE_Arena%2C_Wembley_-_night.jpg/960px-The_SSE_Arena%2C_Wembley_-_night.jpg",
+     "w": 960,
+     "h": 689,
+     "credit": "Ssearena · CC BY-SA 3.0",
+     "url": "https://commons.wikimedia.org/wiki/File:The_SSE_Arena,_Wembley_-_night.jpg"
     }
    ]
   },
