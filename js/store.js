@@ -97,6 +97,8 @@ export const place = (id) => IDX.place.get(id);
 export const food = (id) => IDX.food.get(id);
 export const sub = (id) => IDX.sub.get(id);
 export const cfg = (id) => IDX.cfg.get(id) || {};
+// gastos (aba Gastos): registros cfg com id exp-…
+export const expenses = () => [...IDX.cfg.values()].filter((x) => visible(x) && String(x.id || '').startsWith('exp-'));
 export const getAny = (kind, id) => IDX[kind]?.get(id);
 
 export function places({ city, cat } = {}) {

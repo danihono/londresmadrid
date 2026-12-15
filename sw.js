@@ -1,6 +1,6 @@
 // Service worker: guarda o app para funcionar sem internet.
 // Ao publicar uma versão nova, mude VERSION (é assim que os celulares percebem a atualização).
-const VERSION = '2026-12-14.13';
+const VERSION = '2026-12-15.1';
 const SHELL = `shell-${VERSION}`;
 const DATA = 'data-v1';
 const IMG = 'img-v1';
@@ -8,8 +8,8 @@ const TILES = 'tiles-v2'; // v1 tinha imagens do CARTO com a marca "API KEY REQU
 
 const FILES = [
   './', 'index.html', 'manifest.webmanifest', 'css/app.css',
-  'js/app.js', 'js/util.js', 'js/store.js', 'js/ui.js', 'js/lines.js', 'js/sync.js', 'js/firebase-config.js', 'js/map-config.js', 'js/stay.js',
-  'js/views/explore.js', 'js/views/place.js', 'js/views/map.js', 'js/views/roteiro.js', 'js/views/settings.js',
+  'js/app.js', 'js/util.js', 'js/store.js', 'js/ui.js', 'js/lines.js', 'js/sync.js', 'js/firebase-config.js', 'js/map-config.js', 'js/stay.js', 'js/gastos-calc.js',
+  'js/views/explore.js', 'js/views/place.js', 'js/views/map.js', 'js/views/roteiro.js', 'js/views/settings.js', 'js/views/gastos.js',
   'vendor/leaflet/leaflet.js', 'vendor/leaflet/leaflet.css',
   'vendor/leaflet/images/marker-icon.png', 'vendor/leaflet/images/marker-shadow.png', 'vendor/leaflet/images/layers.png',
   'vendor/fonts/dmserif-latin.woff2', 'vendor/fonts/dmserif-latin-ext.woff2',
@@ -84,6 +84,13 @@ self.addEventListener('fetch', (e) => {
   const url = new URL(req.url);
   if (url.origin === location.origin) {
     const path = url.pathname.slice(self.registration.scope.length - location.origin.length);
+    // calendário dos gastos: o app monta o .ics no próprio celular e guarda no cache "ics";
+    // abrir este endereço faz o Safari oferecer "Adicionar ao Calendário" (nada vai para servidor)
+    if (path === 'cal/gastos.ics') {
+      e.respondWith((async () => (await caches.match(req, { cacheName: 'ics', ignoreSearch: true }))
+        || new Response('Abra pelo app: aba Gastos → Pôr no Calendário.', { status: 404, headers: { 'Content-Type': 'text/plain; charset=utf-8' } }))());
+      return;
+    }
     if (req.mode === 'navigate') {
       e.respondWith((async () => (await caches.match('index.html', { cacheName: SHELL })) || fetch(req))());
       return;

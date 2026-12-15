@@ -7,7 +7,7 @@ import { tripSheet } from './roteiro.js';
 import { stayOf, editStay } from '../stay.js';
 import { CITIES } from '../util.js';
 
-export const APP_VERSION = '1.4.0';
+export const APP_VERSION = '1.5.0';
 
 function card(title, ...kids) {
   return h('section', { class: 'set-card' }, h('h2', null, title), ...kids);

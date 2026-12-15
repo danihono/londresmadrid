@@ -30,6 +30,7 @@ const P = {
   copy: 'M9 9h11v11H9zM5 15H4V4h11v1',
   download: 'M12 4v11M7 10l5 5 5-5M5 20h14',
   upload: 'M12 20V9M7 14l5-5 5 5M5 4h14',
+  wallet: 'M4 7h15a1 1 0 0 1 1 1v11a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7zM4 7V6a2 2 0 0 1 2-2h10v3M15.5 13.5h.01',
   walk: 'M13 4.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3zM10 22l2-7 3 3v6M9 9l3-2 3 3 3 1M12 7l-2 6',
 };
 export function icon(name, size = 22, fill = false) {

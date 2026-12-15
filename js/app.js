@@ -8,6 +8,7 @@ import { placeView, foodView, subView } from './views/place.js';
 import { mapView } from './views/map.js';
 import { roteiroView } from './views/roteiro.js';
 import { settingsView } from './views/settings.js';
+import { gastosView } from './views/gastos.js';
 import { importStays } from './stay.js';
 
 const app = {
@@ -47,6 +48,7 @@ const ROUTES = [
   [/^\/mapa\/casa$/, 'mapa', () => mapView(app, 'casa')],
   [/^\/hospedagem\/importar\/([\w-]+)$/, 'ajustes', (m) => importView(m[1])],
   [/^\/roteiro(?:\/(\d{4}-\d{2}-\d{2}))?$/, 'roteiro', (m) => roteiroView(app, m[1])],
+  [/^\/gastos$/, 'gastos', () => gastosView(app)],
   [/^\/ajustes$/, 'ajustes', () => settingsView(app)],
 ];
 
@@ -131,7 +133,7 @@ function drawCitySwitch() {
 }
 
 function drawTabbar() {
-  const tabs = [['explorar', 'Explorar', 'compass', '#/explorar'], ['mapa', 'Mapa', 'map', '#/mapa'], ['roteiro', 'Roteiro', 'cal', '#/roteiro'], ['ajustes', 'Ajustes', 'gear', '#/ajustes']];
+  const tabs = [['explorar', 'Explorar', 'compass', '#/explorar'], ['mapa', 'Mapa', 'map', '#/mapa'], ['roteiro', 'Roteiro', 'cal', '#/roteiro'], ['gastos', 'Gastos', 'wallet', '#/gastos'], ['ajustes', 'Ajustes', 'gear', '#/ajustes']];
   $('#tabbar').replaceChildren(...tabs.map(([k, l, ic, href]) => h('a', { href, 'data-tab': k, onclick: (e) => {
     // tocar de novo na aba ativa volta ao começo dela
     if (document.body.dataset.tab === k && location.hash === href) { e.preventDefault(); window.scrollTo({ top: 0, behavior: 'smooth' }); }
