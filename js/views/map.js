@@ -5,6 +5,7 @@ import { icon, photoImg, placeholder } from '../ui.js';
 import { tripDays, openActivitySheet } from './roteiro.js';
 import { CARTO_KEY } from '../map-config.js';
 import { stayOf, stayFacts, stayDirections, stayMaps, editStay } from '../stay.js';
+import { missingPos, fixPosButton, onPosStatus } from '../fixpos.js';
 
 let L = null, map = null, mapEl = null, layer = null, meMarker = null, meCircle = null, watchId = null, lastCity = null, lastMode = null;
 const S = { cats: new Set(CAT_IDS) };
@@ -57,10 +58,21 @@ export function mapView(app, mode, arg) {
       draw();
     } }, CATS[c].emoji + ' ' + CATS[c].short)));
 
+  // lugares sem posição: aviso com botão para achar todos de uma vez
+  const missBtn = fixPosButton(city, { cls: 'mm-btn' });
+  const missTxt = h('span', null);
+  const missBox = h('div', { class: 'map-missing', hidden: true }, missTxt, missBtn);
+  const drawMissing = () => {
+    const n = mode === 'dia' ? 0 : missingPos(city).length;
+    missBox.hidden = !n && !missBtn.disabled;
+    missTxt.textContent = n ? `📍 ${n} lugar${n === 1 ? '' : 'es'} sem posição no mapa` : '📍 Procurando…';
+  };
+  drawMissing();
+  const offMiss = onPosStatus(() => drawMissing());
   if (!mapEl) mapEl = h('div', { class: 'map', id: 'map' });
   const root = h('div', { class: 'map-page' },
     mapEl,
-    h('div', { class: 'map-top' }, h('div', { class: 'map-top-row' }, daySel), chips),
+    h('div', { class: 'map-top' }, h('div', { class: 'map-top-row' }, daySel), chips, missBox),
     h('div', { class: 'map-btns' },
       h('button', { class: 'map-btn zoom-btn', 'aria-label': 'Aproximar', title: 'Aproximar', onclick: () => map && map.zoomIn() }, icon('plus')),
       h('button', { class: 'map-btn zoom-btn', 'aria-label': 'Afastar', title: 'Afastar', onclick: () => map && map.zoomOut() }, h('span', { class: 'minus' }, '−')),
@@ -221,8 +233,9 @@ export function mapView(app, mode, arg) {
     mapEl.replaceChildren(h('p', { class: 'pad center' }, 'Não consegui carregar o mapa (sem internet na primeira vez?).'));
   });
 
-  root.update = () => { draw(); };
+  root.update = () => { draw(); drawMissing(); };
   root.cleanup = () => {
+    missBtn.cleanup(); offMiss();
     if (watchId != null) { navigator.geolocation.clearWatch(watchId); watchId = null; }
     if (meMarker) { meMarker.remove(); meCircle.remove(); meMarker = null; }
   };

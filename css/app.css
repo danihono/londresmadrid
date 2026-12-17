@@ -610,3 +610,8 @@ body.is-map { padding-bottom: 0; }
 .g-preview:empty { display: none; }
 .g-cal-info { margin: 0; padding: 10px 12px; border-radius: var(--r-sm); background: var(--soft); }
 .tabbar a span { white-space: nowrap; }
+.map-missing { margin: 0 12px; align-self: flex-start; max-width: calc(100% - 24px); display: flex; align-items: center; gap: 8px; flex-wrap: wrap;
+  padding: 6px 6px 6px 12px; border-radius: 14px; background: var(--card); box-shadow: 0 1px 4px rgba(0, 0, 0, .18); font-size: .85rem; font-weight: 600; }
+.map-missing[hidden] { display: none; }
+.mm-btn { border: 0; border-radius: 999px; padding: 6px 12px; min-height: 32px; background: var(--red); color: #fff; font-weight: 700; font-size: .82rem; }
+.mm-btn:disabled { opacity: .7; }

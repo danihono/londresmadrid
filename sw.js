@@ -1,6 +1,6 @@
 // Service worker: guarda o app para funcionar sem internet.
 // Ao publicar uma versão nova, mude VERSION (é assim que os celulares percebem a atualização).
-const VERSION = '2026-12-15.1';
+const VERSION = '2026-12-17.1';
 const SHELL = `shell-${VERSION}`;
 const DATA = 'data-v1';
 const IMG = 'img-v1';
@@ -8,7 +8,7 @@ const TILES = 'tiles-v2'; // v1 tinha imagens do CARTO com a marca "API KEY REQU
 
 const FILES = [
   './', 'index.html', 'manifest.webmanifest', 'css/app.css',
-  'js/app.js', 'js/util.js', 'js/store.js', 'js/ui.js', 'js/lines.js', 'js/sync.js', 'js/firebase-config.js', 'js/map-config.js', 'js/stay.js', 'js/gastos-calc.js',
+  'js/app.js', 'js/util.js', 'js/store.js', 'js/ui.js', 'js/lines.js', 'js/sync.js', 'js/firebase-config.js', 'js/map-config.js', 'js/stay.js', 'js/gastos-calc.js', 'js/fixpos.js',
   'js/views/explore.js', 'js/views/place.js', 'js/views/map.js', 'js/views/roteiro.js', 'js/views/settings.js', 'js/views/gastos.js',
   'vendor/leaflet/leaflet.js', 'vendor/leaflet/leaflet.css',
   'vendor/leaflet/images/marker-icon.png', 'vendor/leaflet/images/marker-shadow.png', 'vendor/leaflet/images/layers.png',

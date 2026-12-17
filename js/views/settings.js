@@ -5,16 +5,17 @@ import * as sync from '../sync.js';
 import { icon, field, input, confirmSheet } from '../ui.js';
 import { tripSheet } from './roteiro.js';
 import { stayOf, editStay } from '../stay.js';
+import { missingPos, fixPosButton } from '../fixpos.js';
 import { CITIES } from '../util.js';
 
-export const APP_VERSION = '1.5.0';
+export const APP_VERSION = '1.6.0';
 
 function card(title, ...kids) {
   return h('section', { class: 'set-card' }, h('h2', null, title), ...kids);
 }
 
 export function settingsView(app) {
-  const cards = [syncCard(app), tripCard(app), stayCard(app), ratesCard(), themeCard(app), offlineCard(), backupCard(), installCard(app), aboutCard(app)];
+  const cards = [syncCard(app), tripCard(app), stayCard(app), posCard(), ratesCard(), themeCard(app), offlineCard(), backupCard(), installCard(app), aboutCard(app)];
   const root = h('div', { class: 'settings' }, h('div', { class: 'page-head' }, h('h1', null, '⚙️ Ajustes')), cards);
   root.cleanup = () => cards.forEach((c) => c && c.cleanup && c.cleanup());
   return root;
@@ -130,6 +131,19 @@ function stayCard(app) {
       h('button', { class: 'btn small', onclick: () => editStay(app, k) }, st ? 'Editar' : 'Adicionar'));
   });
   return card('🏠 Hospedagem', h('p', { class: 'small muted' }, 'Fica só no app de vocês (e vai pelo código da viagem). Não aparece no site público.'), ...rows);
+}
+
+// lugares que vocês adicionaram sem latitude/longitude não aparecem no mapa
+function posCard() {
+  const miss = missingPos();
+  if (!miss.length) return null;
+  const btn = fixPosButton(null, { cls: 'btn primary small' });
+  const c = card('📍 Lugares sem posição no mapa',
+    h('p', { class: 'small muted' }, `${miss.length} lugar${miss.length === 1 ? '' : 'es'} não aparece${miss.length === 1 ? '' : 'm'} no mapa porque não ${miss.length === 1 ? 'tem' : 'têm'} posição. O app procura todos pelo endereço ou pelo nome (leva uns segundos por lugar).`),
+    h('p', { class: 'small' }, miss.map((p) => (CITIES[p.city]?.flag || '') + ' ' + (p.name || 'Sem nome')).join(' · ')),
+    h('div', { class: 'row-btns left' }, btn));
+  c.cleanup = btn.cleanup;
+  return c;
 }
 
 function ratesCard() {
