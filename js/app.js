@@ -10,6 +10,7 @@ import { roteiroView } from './views/roteiro.js';
 import { settingsView } from './views/settings.js';
 import { gastosView } from './views/gastos.js';
 import { importStays } from './stay.js';
+import { importRoteiroView } from './import-roteiro.js';
 
 const app = {
   city: localStorage.getItem('city') || 'london',
@@ -47,6 +48,7 @@ const ROUTES = [
   [/^\/mapa\/(dia|lugar)\/([\w-]+)$/, 'mapa', (m) => mapView(app, m[1], m[2])],
   [/^\/mapa\/casa$/, 'mapa', () => mapView(app, 'casa')],
   [/^\/hospedagem\/importar\/([\w-]+)$/, 'ajustes', (m) => importView(m[1])],
+  [/^\/roteiro\/importar\/([\w-]+)$/, 'roteiro', (m) => importRoteiroView(m[1], { stack })],
   [/^\/roteiro(?:\/(\d{4}-\d{2}-\d{2}))?$/, 'roteiro', (m) => roteiroView(app, m[1])],
   [/^\/gastos$/, 'gastos', () => gastosView(app)],
   [/^\/ajustes$/, 'ajustes', () => settingsView(app)],

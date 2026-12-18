@@ -4026,6 +4026,70 @@
      "url": "https://commons.wikimedia.org/wiki/File:Prospero_and_Ariel_(94216050).jpg"
     }
    ]
+  },
+  {
+   "id": "ldn-arsenal",
+   "city": "london",
+   "cat": "pontos",
+   "name": "Emirates Stadium – Tour do Arsenal",
+   "address": "Hornsey Rd, London N7 7AJ",
+   "hours": "Tour ~9h30–17h (varia; não abre em dia de jogo)",
+   "price": "~£30–35 (adulto, tour autoguiado)",
+   "info": "Estádio do Arsenal, com tour por dentro: vestiários, túnel, banco de reservas, beira do gramado e sala de imprensa.\n• O museu do clube (Arsenal Museum) e a loja oficial (Armoury) ficam ao lado.\n• Por fora, as estátuas de lendas como Thierry Henry e Dennis Bergkamp.\n🚇 Metrô: Arsenal (Piccadilly) ou Holloway Road (Piccadilly)\n⏱ Reserve: 2h\n💡 Dica: Compre o tour antes e confira o calendário de jogos: em dia de jogo o tour não funciona.",
+   "tags": [
+    "reserva"
+   ],
+   "lat": 51.5549,
+   "lng": -0.1084,
+   "photos": []
+  },
+  {
+   "id": "ldn-mms-world",
+   "city": "london",
+   "cat": "pontos",
+   "name": "M&M's World London",
+   "address": "1 Swiss Court, Leicester Square, London W1D 6AP",
+   "hours": "~10h–22h (dom ~12h–18h)",
+   "price": "Entrada grátis",
+   "info": "Loja gigante de M&M's em 4 andares, na Leicester Square.\n• Parede de M&M's de todas as cores para montar o seu pacote, personagens e muito souvenir.\n• No Natal fica toda decorada e combina com a feira da Leicester Square, logo em frente.\n🚇 Metrô: Leicester Square (Northern, Piccadilly) ou Piccadilly Circus\n⏱ Reserve: 30–60 min\n💡 Dica: À noite lota; dá para entrar rápido logo depois da feira e seguir para o jantar.",
+   "tags": [
+    "gratis"
+   ],
+   "lat": 51.5103,
+   "lng": -0.1316,
+   "photos": []
+  },
+  {
+   "id": "ldn-sloane-street",
+   "city": "london",
+   "cat": "pontos",
+   "name": "Sloane Street e Duke of York Square",
+   "address": "Duke of York Square, King's Road, London SW3 4LY",
+   "hours": "Lojas ~10h–19h (dom ~12h–18h)",
+   "price": "Grátis (passeio)",
+   "info": "Rua das grifes de Chelsea, ligando Knightsbridge (Harrods) à Sloane Square.\n• Vitrines de Natal das marcas de luxo e prédios de tijolo vermelho.\n• Termina na Duke of York Square, praça com lojas e cafés onde fica o Ever After Garden.\n🚇 Metrô: Sloane Square (District, Circle) ou Knightsbridge (Piccadilly)\n⏱ Reserve: 30–45 min\n💡 Dica: Vá a pé da Harrods até a Sloane Square (uns 20 min) no fim da tarde, quando as vitrines acendem.",
+   "tags": [
+    "gratis"
+   ],
+   "lat": 51.492,
+   "lng": -0.1588,
+   "photos": []
+  },
+  {
+   "id": "ldn-hard-rock-piccadilly",
+   "city": "london",
+   "cat": "restaurantes",
+   "name": "Hard Rock Cafe Piccadilly Circus",
+   "address": "225–229 Piccadilly, London W1J 9HR",
+   "hours": "~11h–24h",
+   "price": "Pratos ~£18–30",
+   "info": "Hard Rock Cafe ao lado do Piccadilly Circus, com loja e memorabilia do rock.\n• Hambúrgueres, costelas e milkshakes, com música alta e clima de show.\n• Mais perto do roteiro do West End do que o Hard Rock original (Hyde Park Corner).\n🚇 Metrô: Piccadilly Circus (Bakerloo, Piccadilly)\n⏱ Reserve: 1–1h30\n💡 Dica: Reserve mesa para o jantar; à noite, nos fins de semana de dezembro, a espera passa de 1h.",
+   "tags": [
+    "reserva"
+   ],
+   "lat": 51.5098,
+   "lng": -0.1352,
+   "photos": []
   }
  ],
  "foods": [
