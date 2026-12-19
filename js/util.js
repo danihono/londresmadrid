@@ -1,11 +1,13 @@
-// Utilidades gerais: criação de elementos, datas, preços, categorias.
+// Utilidades gerais: criação de elementos, ícones, datas, preços, categorias.
+import { ICONS } from './icons.js';
 
 export const $ = (s, r = document) => r.querySelector(s);
 export const $$ = (s, r = document) => [...r.querySelectorAll(s)];
 
 // h('div', {class: 'x', onclick: fn}, 'texto', outroNo, [lista])
+const SVG_TAGS = new Set(['svg', 'path', 'circle', 'rect', 'g', 'line', 'polyline', 'polygon', 'ellipse', 'defs', 'clipPath', 'stop', 'linearGradient', 'radialGradient']);
 export function h(tag, attrs, ...kids) {
-  const el = tag === 'svg' || tag === 'path' || tag === 'circle' || tag === 'rect' || tag === 'g' || tag === 'line' || tag === 'polyline'
+  const el = SVG_TAGS.has(tag)
     ? document.createElementNS('http://www.w3.org/2000/svg', tag)
     : document.createElement(tag);
   if (attrs) {
@@ -46,19 +48,35 @@ export function norm(s) {
   return (s || '').toString().normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
 }
 
+// ---------- ícones (desenhos da Lucide, em js/icons.js) ----------
+// nomes curtos antigos continuam valendo
+const ALIAS = {
+  back: 'chevron-left', close: 'x', edit: 'pencil', pin: 'map-pin', cal: 'calendar-days', gear: 'settings', trash: 'trash-2',
+  locate: 'locate-fixed', ext: 'external-link', note: 'notebook-pen', walk: 'footprints', fit: 'scan', home: 'house',
+  metro: 'train-front-tunnel', warn: 'triangle-alert', ok: 'circle-check',
+};
+const iconPaths = (name) => ICONS[ALIAS[name] || name] || ICONS['map-pin'];
+export function icon(name, size = 22, fill = false) {
+  const el = h('svg', { class: 'ic', viewBox: '0 0 24 24', width: size, height: size, 'aria-hidden': 'true', fill: fill ? 'currentColor' : 'none', stroke: 'currentColor', 'stroke-width': '1.8', 'stroke-linecap': 'round', 'stroke-linejoin': 'round' });
+  el.innerHTML = iconPaths(name);
+  return el;
+}
+// o mesmo ícone como texto (para os pinos do Leaflet)
+export const iconHTML = (name, size = 18) => `<svg class="ic" viewBox="0 0 24 24" width="${size}" height="${size}" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${iconPaths(name)}</svg>`;
+
 // ---------- categorias e cidades ----------
 export const CATS = {
-  pontos: { label: 'Pontos turísticos', short: 'Pontos', emoji: '🏛️', color: '#B3122E' },
-  passeios: { label: 'Passeios', short: 'Passeios', emoji: '🎡', color: '#1F6FB2' },
-  natal: { label: 'Mercados de Natal', short: 'Natal', emoji: '🎄', color: '#0E7A45' },
-  restaurantes: { label: 'Restaurantes', short: 'Comer', emoji: '🍽️', color: '#D4792A' },
-  onedirection: { label: 'One Direction', short: '1D', emoji: '🎤', color: '#7A3FA6' },
+  pontos: { label: 'Pontos turísticos', short: 'Pontos', icon: 'landmark', color: '#E0344B' },
+  passeios: { label: 'Passeios', short: 'Passeios', icon: 'ferris-wheel', color: '#2F7FD1' },
+  natal: { label: 'Mercados de Natal', short: 'Natal', icon: 'tree-pine', color: '#1E9E5E' },
+  restaurantes: { label: 'Restaurantes', short: 'Comer', icon: 'utensils-crossed', color: '#E07B24' },
+  onedirection: { label: 'One Direction', short: '1D', icon: 'mic-vocal', color: '#8E52C9' },
 };
 export const CAT_IDS = Object.keys(CATS);
 
 export const CITIES = {
-  madrid: { label: 'Madrid', cur: '€', code: 'EUR', flag: '🇪🇸', center: [40.4168, -3.7038], zoom: 14, hero: 'img/hero/madrid.jpg', heroPos: '58% 40%' },
-  london: { label: 'Londres', cur: '£', code: 'GBP', flag: '🇬🇧', center: [51.5072, -0.1276], zoom: 13, hero: 'img/hero/london.jpg' },
+  madrid: { label: 'Madrid', cur: '€', code: 'EUR', center: [40.4168, -3.7038], zoom: 14, hero: 'img/hero/madrid.jpg', heroPos: '58% 40%' },
+  london: { label: 'Londres', cur: '£', code: 'GBP', center: [51.5072, -0.1276], zoom: 13, hero: 'img/hero/london.jpg' },
 };
 
 // ---------- datas ----------
@@ -176,33 +194,57 @@ export function distKm(a, b) {
 }
 export const fmtKm = (km) => km < 1 ? `${Math.round(km * 1000 / 10) * 10} m` : `${km.toFixed(1).replace('.', ',')} km`;
 
-// ---------- toast ----------
+// ---------- toast (aviso no topo, com ícone) ----------
 let toastTimer;
-export function toast(msg, action) {
+// sem ícone indicado: deduz pelo texto (problema, esperando, apagado ou feito)
+function toastKind(msg) {
+  if (/^(Não|Sem |Erro|Valores inválidos|Código inválido|Falta |Primeiro |O link não)|indisponível/.test(msg)) return ['triangle-alert', 'warn'];
+  if (/…$/.test(msg)) return ['refresh-cw', 'info spin'];
+  if (/desfeit/i.test(msg)) return ['rotate-ccw', 'info'];
+  if (/apagad|removid|^Desconectado/i.test(msg)) return ['trash-2', 'info'];
+  return ['circle-check', ''];
+}
+export function toast(msg, action, ic) {
   const el = document.getElementById('toast');
-  el.replaceChildren(h('span', null, msg));
+  const [name, cls] = ic ? [ic, 'brand'] : toastKind(String(msg));
+  el.replaceChildren(h('span', { class: 't-ic ' + cls }, icon(name, 17)), h('span', { class: 't-msg' }, msg));
   if (action) el.append(h('button', { onclick: () => { el.classList.remove('show'); action.fn(); } }, action.label));
   el.classList.add('show');
   clearTimeout(toastTimer);
   toastTimer = setTimeout(() => el.classList.remove('show'), action ? 8000 : 2600);
 }
 
-// texto com quebras de linha e links clicáveis
+// texto com quebras de linha e links clicáveis.
+// As linhas "Metrô:", "Reserve:" e "Dica:" das descrições viram uma ficha com ícone.
+const FACTS = { 'Metrô': ['train-front-tunnel', '#2F7FD1'], 'Reserve': ['timer', '#8E52C9'], 'Dica': ['lightbulb', '#E8A92E'] };
+const FACT_RX = /^\s*(?:[^\p{L}\p{N}\s"'(]+\s*)?(Metrô|Reserve|Dica)\s*:\s*(.+)$/u;
+// emoji no começo da linha (descrições editadas antes da versão sem emoji)
+const LEAD_EMOJI = /^(\s*)(?:\p{Extended_Pictographic}|\p{Regional_Indicator})[\p{Extended_Pictographic}\p{Regional_Indicator}\uFE0F\u200D]*\s*/u;
+export const stripLegacyPrefixes = (text) => String(text || '').split('\n').map((ln) => ln.replace(LEAD_EMOJI, '$1')).join('\n');
+function linkify(el, ln) {
+  for (const b of ln.split(/(https?:\/\/[^\s)]+)/g)) {
+    if (/^https?:\/\//.test(b)) el.append(h('a', { href: b, target: '_blank', rel: 'noopener' }, b.replace(/^https?:\/\/(www\.)?/, '').slice(0, 40)));
+    else if (b) el.append(b);
+  }
+}
 export function richText(text) {
   const frag = document.createDocumentFragment();
   const parts = String(text || '').split(/\n{2,}/);
   for (const para of parts) {
-    const p = h('p');
-    const lines = para.split('\n');
-    lines.forEach((ln, i) => {
-      const bits = ln.split(/(https?:\/\/[^\s)]+)/g);
-      for (const b of bits) {
-        if (/^https?:\/\//.test(b)) p.append(h('a', { href: b, target: '_blank', rel: 'noopener' }, b.replace(/^https?:\/\/(www\.)?/, '').slice(0, 40)));
-        else if (b) p.append(b);
+    let p = null;
+    for (const raw of para.split('\n')) {
+      const f = raw.match(FACT_RX);
+      if (f) {
+        const [ic, c] = FACTS[f[1]];
+        const val = h('div');
+        linkify(val, f[2].trim());
+        frag.append(h('div', { class: 'fact' }, h('span', { class: 'ic-sq sm', style: `--c:${c}` }, icon(ic, 15)), h('div', null, h('b', null, f[1]), val)));
+        p = null;
+        continue;
       }
-      if (i < lines.length - 1) p.append(h('br'));
-    });
-    frag.append(p);
+      if (!p) { p = h('p'); frag.append(p); } else p.append(h('br'));
+      linkify(p, raw.replace(LEAD_EMOJI, '$1'));
+    }
   }
   return frag;
 }

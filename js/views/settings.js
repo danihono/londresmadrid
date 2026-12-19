@@ -2,21 +2,22 @@
 import { h, toast, fmtDay } from '../util.js';
 import * as store from '../store.js';
 import * as sync from '../sync.js';
-import { icon, field, input, confirmSheet } from '../ui.js';
+import { icon, field, input, confirmSheet, icSq, flag } from '../ui.js';
 import { tripSheet } from './roteiro.js';
 import { stayOf, editStay } from '../stay.js';
 import { missingPos, fixPosButton } from '../fixpos.js';
 import { CITIES } from '../util.js';
 
-export const APP_VERSION = '1.7.0';
+export const APP_VERSION = '2.0.0';
 
-function card(title, ...kids) {
-  return h('section', { class: 'set-card' }, h('h2', null, title), ...kids);
+// cartão com o ícone num quadrado colorido (como nos Ajustes do iPhone)
+function card([ic, color], title, ...kids) {
+  return h('section', { class: 'set-card' }, h('h2', null, icSq(ic, color, 'solid'), title), ...kids);
 }
 
 export function settingsView(app) {
   const cards = [syncCard(app), tripCard(app), stayCard(app), posCard(), ratesCard(), themeCard(app), offlineCard(), backupCard(), installCard(app), aboutCard(app)];
-  const root = h('div', { class: 'settings' }, h('div', { class: 'page-head' }, h('h1', null, '⚙️ Ajustes')), cards);
+  const root = h('div', { class: 'settings' }, h('div', { class: 'page-head' }, h('h1', null, 'Ajustes')), cards);
   root.cleanup = () => cards.forEach((c) => c && c.cleanup && c.cleanup());
   return root;
 }
@@ -98,7 +99,7 @@ function syncCard(app) {
 
   draw();
   const off = sync.onStatus(draw);
-  const el = card('🔄 Sincronização', box);
+  const el = card(['refresh-cw', '#2F7FD1'], 'Sincronização', box);
   el.cleanup = off;
   return el;
 }
@@ -109,7 +110,7 @@ async function copyText(code) {
   catch (e) { toast('Não deu para copiar. Segure o código para selecionar.'); }
 }
 async function shareCode(code) {
-  const text = `Código da nossa viagem no app Viagem Madrid → Londres: ${sync.formatCode(code)}\n\nAbra ${SITE()} → Ajustes → Sincronização → "Já tenho um código" e cole.`;
+  const text = `Código da nossa viagem no app Partiu: ${sync.formatCode(code)}\n\nAbra ${SITE()} → Ajustes → Sincronização → "Já tenho um código" e cole.`;
   try { await navigator.share({ title: 'Código da viagem', text }); }
   catch (e) { if (e && e.name !== 'AbortError') copyText(code); }
 }
@@ -117,8 +118,8 @@ async function shareCode(code) {
 // ---------- viagem ----------
 function tripCard(app) {
   const t = store.trip();
-  const line = (flag, label, r) => h('div', { class: 'kv' }, h('span', null, flag + ' ' + label), h('strong', null, r.from ? `${fmtDay(r.from)} → ${fmtDay(r.to)}` : 'sem data'));
-  return card('📅 Datas da viagem', line('🇪🇸', 'Madrid', t.madrid), line('🇬🇧', 'Londres', t.london),
+  const line = (city, label, r) => h('div', { class: 'kv' }, h('span', null, flag(city, 18), label), h('strong', null, r.from ? `${fmtDay(r.from)} → ${fmtDay(r.to)}` : 'sem data'));
+  return card(['calendar-days', '#E0344B'], 'Datas da viagem', line('madrid', 'Madrid', t.madrid), line('london', 'Londres', t.london),
     h('button', { class: 'btn small', onclick: () => tripSheet(app) }, 'Alterar datas'));
 }
 
@@ -126,11 +127,11 @@ function stayCard(app) {
   const rows = Object.entries(CITIES).map(([k, c]) => {
     const st = stayOf(k);
     return h('div', { class: 'set-row' },
-      h('span', null, c.flag + ' ', h('strong', null, c.label), h('br'),
-        h('span', { class: 'muted small' }, st ? [st.address, st.floor].filter(Boolean).join(' · ') + (st.lat == null ? ' · sem posição no mapa' : '') : 'Não cadastrada')),
+      h('span', null, flag(k, 22), h('span', null, h('strong', null, c.label), h('br'),
+        h('span', { class: 'muted small' }, st ? [st.address, st.floor].filter(Boolean).join(' · ') + (st.lat == null ? ' · sem posição no mapa' : '') : 'Não cadastrada'))),
       h('button', { class: 'btn small', onclick: () => editStay(app, k) }, st ? 'Editar' : 'Adicionar'));
   });
-  return card('🏠 Hospedagem', h('p', { class: 'small muted' }, 'Fica só no app de vocês (e vai pelo código da viagem). Não aparece no site público.'), ...rows);
+  return card(['house', '#E8A92E'], 'Hospedagem', h('p', { class: 'small muted' }, 'Fica só no app de vocês (e vai pelo código da viagem). Não aparece no site público.'), ...rows);
 }
 
 // lugares que vocês adicionaram sem latitude/longitude não aparecem no mapa
@@ -138,9 +139,9 @@ function posCard() {
   const miss = missingPos();
   if (!miss.length) return null;
   const btn = fixPosButton(null, { cls: 'btn primary small' });
-  const c = card('📍 Lugares sem posição no mapa',
+  const c = card(['map-pin-off', '#E07B24'], 'Lugares sem posição no mapa',
     h('p', { class: 'small muted' }, `${miss.length} lugar${miss.length === 1 ? '' : 'es'} não aparece${miss.length === 1 ? '' : 'm'} no mapa porque não ${miss.length === 1 ? 'tem' : 'têm'} posição. O app procura todos pelo endereço ou pelo nome (leva uns segundos por lugar).`),
-    h('p', { class: 'small' }, miss.map((p) => (CITIES[p.city]?.flag || '') + ' ' + (p.name || 'Sem nome')).join(' · ')),
+    h('div', { class: 'pos-list' }, miss.map((p) => h('span', { class: 'tag' }, CITIES[p.city] ? flag(p.city, 14) : null, p.name || 'Sem nome'))),
     h('div', { class: 'row-btns left' }, btn));
   c.cleanup = btn.cleanup;
   return c;
@@ -156,7 +157,7 @@ function ratesCard() {
     await store.put('cfg', 'rates', { gbp: g, eur: e });
     toast('Cotação salva');
   };
-  return card('💱 Cotação (para mostrar em R$)',
+  return card(['coins', '#1E9E5E'], 'Cotação (para mostrar em R$)',
     h('div', { class: 'grid2' }, field('£ 1 libra = R$', gbp), field('€ 1 euro = R$', eur)),
     h('p', { class: 'muted small' }, 'Atualize perto da viagem (inclua o IOF/spread do cartão se quiser ser realista).'),
     h('button', { class: 'btn small', onclick: save }, 'Salvar cotação'));
@@ -169,7 +170,7 @@ function themeCard(app) {
       localStorage.setItem('theme', k); app.applyTheme();
       seg.querySelectorAll('button').forEach((b) => b.classList.remove('on')); e.currentTarget.classList.add('on');
     } }, l)));
-  return card('🎨 Aparência', seg);
+  return card(['sun-moon', '#8E52C9'], 'Aparência', seg);
 }
 
 // ---------- offline ----------
@@ -181,7 +182,7 @@ function offlineCard() {
     if (navigator.storage?.estimate) {
       const e = await navigator.storage.estimate();
       const persisted = navigator.storage.persisted ? await navigator.storage.persisted() : false;
-      info.textContent = `Usando ${(e.usage / 1048576).toFixed(0)} MB neste aparelho${persisted ? ' · armazenamento protegido ✓' : ''}.`;
+      info.replaceChildren(`Usando ${(e.usage / 1048576).toFixed(0)} MB neste aparelho${persisted ? ' · armazenamento protegido' : ''}.`, persisted ? icon('shield-check', 14) : '');
     }
   };
   est();
@@ -209,7 +210,7 @@ function offlineCard() {
     btn.replaceChildren(icon('check', 18), fail ? ` Pronto (${fail} falharam — tente de novo)` : ' Fotos baixadas');
     est();
   });
-  return card('📶 Usar sem internet',
+  return card(['cloud-download', '#0E8FA8'], 'Usar sem internet',
     h('p', { class: 'small' }, 'O app já funciona offline depois de aberto uma vez. Antes de viajar, toque aqui com Wi-Fi para guardar todas as fotos. O mapa guarda as regiões que vocês já abriram, então dê uma passeada por Madrid e Londres no mapa antes.'),
     btn, bar, info);
 }
@@ -245,7 +246,7 @@ function backupCard() {
     };
     inp.click();
   } }, icon('upload', 16), ' Importar backup');
-  return card('💾 Backup', h('p', { class: 'small' }, 'Um arquivo com tudo que vocês adicionaram (anotações, fotos, roteiro, edições). Importar junta com o que já existe, sem apagar nada.'),
+  return card(['archive', '#6B655D'], 'Backup', h('p', { class: 'small' }, 'Um arquivo com tudo que vocês adicionaram (anotações, fotos, roteiro, edições). Importar junta com o que já existe, sem apagar nada.'),
     h('div', { class: 'row-btns left' }, exp, imp), msg);
 }
 
@@ -254,7 +255,7 @@ function installCard(app) {
   const standalone = matchMedia('(display-mode: standalone)').matches || navigator.standalone;
   if (standalone) return null;
   const ios = /iphone|ipad|ipod/i.test(navigator.userAgent);
-  return card('📲 Instalar no celular',
+  return card(['smartphone', '#2F7FD1'], 'Instalar no celular',
     app.installPrompt ? h('button', { class: 'btn primary', onclick: async () => { app.installPrompt.prompt(); app.installPrompt = null; } }, 'Instalar app') : null,
     ios ? h('ol', { class: 'small steps' },
       h('li', null, 'Abra este site no Safari.'),
@@ -264,7 +265,7 @@ function installCard(app) {
 }
 
 function aboutCard(app) {
-  return card('ℹ️ Sobre',
+  return card(['info', '#6B655D'], 'Sobre',
     h('p', { class: 'small' }, 'Fotos dos PDFs de vocês e do Wikimedia Commons (o autor e a licença aparecem ao abrir cada foto). Mapa © OpenStreetMap e CARTO. Preços e horários são da temporada 2026: confirmem perto da viagem.'),
     h('p', { class: 'muted small' }, 'Versão ' + APP_VERSION),
     h('button', { class: 'btn small ghost', onclick: () => app.checkUpdate(true) }, 'Procurar atualização'));

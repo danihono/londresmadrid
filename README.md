@@ -1,9 +1,9 @@
-# Viagem Madrid → Londres 🎄
+# Partiu · Madrid → Londres
 
 App da nossa viagem de novembro. Funciona no celular, pode ser instalado na tela inicial e funciona sem internet.
 
 - **Explorar:** Pontos turísticos, Passeios, Mercados de Natal, Restaurantes e One Direction.
-  - Cada lugar mostra 📍 endereço (abre no Google Maps), 🕢 horário, 💵 entrada (com o valor em R$), fotos, informações, comidas típicas, "mais lugares" dentro dele e o bloquinho de anotações.
+  - Cada lugar mostra o endereço (abre no Google Maps), o horário, a entrada (com o valor em R$), fotos, informações, comidas típicas, "mais lugares" dentro dele e o bloquinho de anotações.
 - **Mapa:** todos os pontos com cores por categoria e "onde estou".
   - O modo **Dia** mostra os lugares do roteiro numerados, na ordem.
 - **Roteiro:** uma linha do tempo por dia, com atividades e trajetos de metrô em que a linha aparece na cor oficial.
@@ -61,6 +61,7 @@ python3 -m http.server 8000
 
 - As fotos dos PDFs são de vocês. As demais vêm do [Wikimedia Commons](https://commons.wikimedia.org), e o autor e a licença aparecem ao tocar em cada foto.
 - Mapa: © [OpenStreetMap](https://www.openstreetmap.org/copyright), com [Leaflet](https://leafletjs.com) (BSD-2). Não precisa de chave. Para usar o estilo do CARTO, que desde 2026 exige chave, coloque uma chave grátis em `js/map-config.js`.
-- Fonte: DM Serif Display (SIL Open Font License).
+- Fontes da marca Partiu: Inter Tight, DM Serif Display e JetBrains Mono (SIL Open Font License; as licenças estão em `vendor/fonts`).
+- Ícones: [Lucide](https://lucide.dev) (licença ISC, em `vendor/lucide/LICENSE`).
 - Firebase JS SDK (Apache-2.0).
 - Preços, horários e datas dos mercados de Natal são da temporada 2026. Confirmem perto da viagem.

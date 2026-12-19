@@ -1,7 +1,7 @@
 // Mapa: todos os pontos por categoria, "onde estou", modo "dia do roteiro".
 import { h, CATS, CAT_IDS, CITIES, fmtDay, gmapsLink, directionsLink, toast } from '../util.js';
 import * as store from '../store.js';
-import { icon, photoImg, placeholder } from '../ui.js';
+import { icon, iconHTML, photoImg, placeholder } from '../ui.js';
 import { tripDays, openActivitySheet } from './roteiro.js';
 import { CARTO_KEY } from '../map-config.js';
 import { stayOf, stayFacts, stayDirections, stayMaps, editStay } from '../stay.js';
@@ -34,11 +34,12 @@ function loadLeaflet() {
   });
 }
 
-function pinIcon(cat, label, extra = '') {
+// pino em gota (girado 45°): a ponta fica 42 px abaixo do topo, no meio
+function pinIcon(cat, inner, extra = '') {
   return L.divIcon({
     className: 'pin-wrap',
-    html: `<span class="pin cat-${cat} ${extra}"><span>${label}</span></span>`,
-    iconSize: [34, 34], iconAnchor: [17, 34], popupAnchor: [0, -30],
+    html: `<span class="pin cat-${cat} ${extra}"><span>${inner}</span></span>`,
+    iconSize: [36, 36], iconAnchor: [18, 42], popupAnchor: [0, -38],
   });
 }
 
@@ -49,14 +50,14 @@ export function mapView(app, mode, arg) {
   const days = tripDays();
   const daySel = h('select', { class: 'map-day', 'aria-label': 'Mostrar dia do roteiro', onchange: () => {
     location.hash = daySel.value ? '#/mapa/dia/' + daySel.value : '#/mapa';
-  } }, h('option', { value: '' }, 'Todos os lugares'), days.map((d) => h('option', { value: d.date }, '📅 ' + fmtDay(d.date) + ' · ' + d.cities.map((c) => CITIES[c].flag).join(''))));
+  } }, h('option', { value: '' }, 'Todos os lugares'), days.map((d) => h('option', { value: d.date }, fmtDay(d.date) + ' · ' + d.cities.map((c) => CITIES[c].label).join(' → '))));
   daySel.value = mode === 'dia' ? arg : '';
   const chips = h('div', { class: 'chips scroll map-chips' + (mode === 'dia' ? ' hidden' : '') }, CAT_IDS.map((c) => h('button', {
     class: 'chip cat-' + c + (S.cats.has(c) ? ' on' : ''), onclick: (e) => {
       S.cats.has(c) ? S.cats.delete(c) : S.cats.add(c);
       e.currentTarget.classList.toggle('on');
       draw();
-    } }, CATS[c].emoji + ' ' + CATS[c].short)));
+    } }, icon(CATS[c].icon, 16), CATS[c].short)));
 
   // lugares sem posição: aviso com botão para achar todos de uma vez
   const missBtn = fixPosButton(city, { cls: 'mm-btn' });
@@ -65,7 +66,7 @@ export function mapView(app, mode, arg) {
   const drawMissing = () => {
     const n = mode === 'dia' ? 0 : missingPos(city).length;
     missBox.hidden = !n && !missBtn.disabled;
-    missTxt.textContent = n ? `📍 ${n} lugar${n === 1 ? '' : 'es'} sem posição no mapa` : '📍 Procurando…';
+    missTxt.replaceChildren(icon('map-pin-off', 16), n ? `${n} lugar${n === 1 ? '' : 'es'} sem posição no mapa` : 'Procurando…');
   };
   drawMissing();
   const offMiss = onPosStatus(() => drawMissing());
@@ -75,10 +76,10 @@ export function mapView(app, mode, arg) {
     h('div', { class: 'map-top' }, h('div', { class: 'map-top-row' }, daySel), chips, missBox),
     h('div', { class: 'map-btns' },
       h('button', { class: 'map-btn zoom-btn', 'aria-label': 'Aproximar', title: 'Aproximar', onclick: () => map && map.zoomIn() }, icon('plus')),
-      h('button', { class: 'map-btn zoom-btn', 'aria-label': 'Afastar', title: 'Afastar', onclick: () => map && map.zoomOut() }, h('span', { class: 'minus' }, '−')),
-      h('button', { class: 'map-btn home-btn', 'aria-label': 'Hospedagem', title: 'Hospedagem', onclick: () => goHome() }, '🏠'),
+      h('button', { class: 'map-btn zoom-btn', 'aria-label': 'Afastar', title: 'Afastar', onclick: () => map && map.zoomOut() }, icon('minus')),
+      h('button', { class: 'map-btn home-btn', 'aria-label': 'Hospedagem', title: 'Hospedagem', onclick: () => goHome() }, icon('house')),
       h('button', { class: 'map-btn', 'aria-label': 'Onde estou', title: 'Onde estou', onclick: () => locate(true) }, icon('locate')),
-      h('button', { class: 'map-btn fit-btn', 'aria-label': 'Ver tudo', title: 'Ver tudo', onclick: () => fit() }, icon('layers'))),
+      h('button', { class: 'map-btn fit-btn', 'aria-label': 'Ver tudo', title: 'Ver tudo', onclick: () => fit() }, icon('scan'))),
     dayList, card);
 
   // os botões ficam logo acima do cartão (a altura do cartão muda conforme o conteúdo)
@@ -91,16 +92,16 @@ export function mapView(app, mode, arg) {
     card.replaceChildren(
       h('button', { class: 'icon-btn mc-close', 'aria-label': 'Fechar', onclick: () => { card.hidden = true; } }, icon('close', 18)),
       h('a', { class: 'mc-main', href: '#/lugar/' + p.id },
-        h('div', { class: 'mc-img' }, c ? photoImg(c, 't', { alt: '' }) : placeholder(p.cat, CATS[p.cat]?.emoji)),
+        h('div', { class: 'mc-img' }, c ? photoImg(c, 't', { alt: '' }) : placeholder(p.cat)),
         h('div', { class: 'mc-body' },
-          h('span', { class: 'mc-cat' }, (CATS[p.cat]?.emoji || '') + ' ' + (CATS[p.cat]?.label || '')),
+          h('span', { class: 'mc-cat cat-' + p.cat }, CATS[p.cat] ? icon(CATS[p.cat].icon, 13) : null, CATS[p.cat]?.label || ''),
           h('strong', null, p.name),
           h('span', { class: 'muted small clamp2' }, [p.hours, p.price].filter(Boolean).join(' · ')))),
       h('div', { class: 'mc-actions' },
         h('a', { class: 'btn small primary', href: '#/lugar/' + p.id }, 'Ver detalhes'),
-        h('a', { class: 'btn small', href: directionsLink(p), target: '_blank', rel: 'noopener' }, '🚇 Como chegar'),
+        h('a', { class: 'btn small', href: directionsLink(p), target: '_blank', rel: 'noopener' }, icon('train-front-tunnel', 16), 'Como chegar'),
         h('a', { class: 'btn small ghost', href: gmapsLink(p), target: '_blank', rel: 'noopener' }, 'Maps'),
-        h('button', { class: 'btn small ghost', onclick: () => openActivitySheet(app, { placeId: p.id }) }, '+ Roteiro')));
+        h('button', { class: 'btn small ghost', onclick: () => openActivitySheet(app, { placeId: p.id }) }, icon('plus', 16), 'Roteiro')));
     if (pan && p.lat) map.panTo([p.lat, p.lng], { animate: true });
   }
 
@@ -110,14 +111,14 @@ export function mapView(app, mode, arg) {
     card.replaceChildren(
       h('button', { class: 'icon-btn mc-close', 'aria-label': 'Fechar', onclick: () => { card.hidden = true; } }, icon('close', 18)),
       h('div', { class: 'mc-main' },
-        h('div', { class: 'mc-img mc-home', 'aria-hidden': 'true' }, '🏠'),
+        h('div', { class: 'mc-img mc-home', 'aria-hidden': 'true' }, icon('house', 26)),
         h('div', { class: 'mc-body' },
-          h('span', { class: 'mc-cat' }, '🏠 Nossa hospedagem'),
+          h('span', { class: 'mc-cat cat-home' }, icon('house', 13), 'Nossa hospedagem'),
           h('strong', null, st.name || 'Hospedagem'),
           h('span', { class: 'muted small clamp2' }, st.address))),
       stayFacts(st),
       h('div', { class: 'mc-actions' },
-        h('a', { class: 'btn small primary', href: stayDirections(st), target: '_blank', rel: 'noopener' }, '🚇 Como chegar'),
+        h('a', { class: 'btn small primary', href: stayDirections(st), target: '_blank', rel: 'noopener' }, icon('train-front-tunnel', 16), 'Como chegar'),
         h('a', { class: 'btn small ghost', href: stayMaps(st), target: '_blank', rel: 'noopener' }, 'Maps'),
         h('button', { class: 'btn small ghost', onclick: () => editStay(app, city) }, 'Editar')));
   }
@@ -131,7 +132,7 @@ export function mapView(app, mode, arg) {
   function drawHome() {
     const st = stayOf(city);
     if (!st || st.lat == null) return;
-    const m = L.marker([st.lat, st.lng], { icon: pinIcon('home', '🏠', 'home'), zIndexOffset: 3000, title: st.name || 'Hospedagem' }).addTo(layer);
+    const m = L.marker([st.lat, st.lng], { icon: pinIcon('home', iconHTML('house', 17), 'home'), zIndexOffset: 3000, title: st.name || 'Hospedagem' }).addTo(layer);
     m.on('click', () => selectHome(st));
     markers.set('__home', m);
   }
@@ -157,7 +158,7 @@ export function mapView(app, mode, arg) {
         rows.push(h('button', { class: 'dl-row', onclick: () => { map.setView([p.lat, p.lng], 16); selectPlace(p, false); } },
           h('span', { class: 'dl-n cat-' + p.cat }, n), h('span', { class: 'dl-t' }, it.start), h('span', { class: 'dl-name' }, p.name)));
       }
-      if (pts.length > 1) L.polyline(pts, { color: '#B3122E', weight: 4, opacity: 0.75, dashArray: '8 8' }).addTo(layer);
+      if (pts.length > 1) L.polyline(pts, { color: '#FF4655', weight: 4, opacity: 0.8, dashArray: '8 8' }).addTo(layer);
       dayList.hidden = false;
       dayList.replaceChildren(h('strong', { class: 'dl-h' }, fmtDay(arg, true)),
         rows.length ? h('div', { class: 'dl-rows' }, rows) : h('p', { class: 'muted small' }, 'Nenhum lugar do app neste dia ainda.'),
@@ -171,7 +172,7 @@ export function mapView(app, mode, arg) {
       const cats = [p.cat, ...(p.also || [])];
       if (!cats.some((c) => S.cats.has(c))) continue;
       const cat = S.cats.has(p.cat) ? p.cat : cats.find((c) => S.cats.has(c));
-      const m = L.marker([p.lat, p.lng], { icon: pinIcon(cat, CATS[cat]?.emoji || '📍', (p.done ? 'done ' : '') + (p.fav ? 'fav' : '')), title: p.name, riseOnHover: true }).addTo(layer);
+      const m = L.marker([p.lat, p.lng], { icon: pinIcon(cat, iconHTML(CATS[cat]?.icon || 'map-pin', 17), (p.done ? 'done ' : '') + (p.fav ? 'fav' : '')), title: p.name, riseOnHover: true }).addTo(layer);
       m.on('click', () => selectPlace(p, false));
       markers.set(p.id, m);
       pts.push([p.lat, p.lng]);
@@ -182,7 +183,8 @@ export function mapView(app, mode, arg) {
   function fit() {
     const pts = [...markers.values()].map((m) => m.getLatLng());
     const day = mode === 'dia';
-    if (pts.length > 1) map.fitBounds(L.latLngBounds(pts), { paddingTopLeft: [30, 120], paddingBottomRight: [day ? 30 : 70, day ? 260 : 40], maxZoom: 16 });
+    // margens: topo flutuante (cidade, dia, categorias) e barra de abas embaixo
+    if (pts.length > 1) map.fitBounds(L.latLngBounds(pts), { paddingTopLeft: [30, 190], paddingBottomRight: [day ? 30 : 76, day ? 330 : 120], maxZoom: 16 });
     else if (pts.length === 1) map.setView(pts[0], 15);
     else map.setView(CITIES[city].center, CITIES[city].zoom);
   }
@@ -208,6 +210,8 @@ export function mapView(app, mode, arg) {
     L = Lx;
     if (!map) {
       map = L.map(mapEl, { zoomControl: false, attributionControl: true, tap: true }).setView(CITIES[city].center, CITIES[city].zoom);
+      // crédito do Leaflet só em texto (sem a bandeirinha, que parecia um emoji no meio do vidro)
+      map.attributionControl.setPrefix('<a href="https://leafletjs.com" target="_blank" rel="noopener">Leaflet</a>');
       tileLayer().addTo(map);
       layer = L.layerGroup().addTo(map);
       map.on('click', () => { card.hidden = true; });

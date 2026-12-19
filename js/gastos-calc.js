@@ -4,16 +4,17 @@
 //   share = % da pessoa "a"; aK / bK = hora em que a parte da parcela K foi paga (ou null).
 
 export const EXP_CATS = {
-  voo: { label: 'Voo', emoji: '✈️' },
-  hospedagem: { label: 'Hospedagem', emoji: '🏠' },
-  passeio: { label: 'Ingresso / passeio', emoji: '🎟️' },
-  transporte: { label: 'Transporte', emoji: '🚆' },
-  seguro: { label: 'Seguro', emoji: '🛡️' },
-  comida: { label: 'Comida', emoji: '🍽️' },
-  compras: { label: 'Compras', emoji: '🛍️' },
-  outros: { label: 'Outros', emoji: '📦' },
+  voo: { label: 'Voo', icon: 'plane', color: '#2F7FD1' },
+  hospedagem: { label: 'Hospedagem', icon: 'bed-double', color: '#E8A92E' },
+  passeio: { label: 'Ingresso / passeio', icon: 'ticket', color: '#8E52C9' },
+  transporte: { label: 'Transporte', icon: 'train-front', color: '#1E9E5E' },
+  seguro: { label: 'Seguro', icon: 'shield-check', color: '#0E8FA8' },
+  comida: { label: 'Comida', icon: 'utensils', color: '#E07B24' },
+  compras: { label: 'Compras', icon: 'shopping-bag', color: '#E0344B' },
+  outros: { label: 'Outros', icon: 'package', color: '#7A746B' },
 };
-export const catEmoji = (c) => (EXP_CATS[c] || EXP_CATS.outros).emoji;
+export const expCat = (c) => EXP_CATS[c] || EXP_CATS.outros;
+export const catIcon = (c) => expCat(c).icon;
 
 export const MAX_N = 48;
 export const cents = (v) => Math.round((Number(v) || 0) * 100);
@@ -191,11 +192,11 @@ export function buildICS(exps, rates, names, who = 'ab', today = localISO(), now
     const tot = ws.reduce((acc, w) => acc + d[w], 0);
     if (!tot) continue;
     count++;
-    const title = who === 'ab' ? `💳 Viagem: pagar ${fmtBRL(tot)}` : `💳 ${nm(who)}: pagar ${fmtBRL(tot)} (viagem)`;
+    const title = who === 'ab' ? `Viagem: pagar ${fmtBRL(tot)}` : `${nm(who)}: pagar ${fmtBRL(tot)} (viagem)`;
     const lines = [];
     for (const it of d.items) {
       const parts = ws.filter((w) => it[w]).map((w) => (who === 'ab' ? `${nm(w)} ${fmtBRL(it[w])}` : fmtBRL(it[w])));
-      if (parts.length) lines.push(`${catEmoji(it.cat)} ${it.title || 'Gasto'}${it.n > 1 ? ` ${it.k}/${it.n}` : ''}: ${parts.join(' + ')}`);
+      if (parts.length) lines.push(`${it.title || 'Gasto'}${it.n > 1 ? ` ${it.k}/${it.n}` : ''}: ${parts.join(' + ')}`);
     }
     lines.push('', 'Marque como pago no app, na aba Gastos.');
     const [y, m, dd] = d.due.split('-').map(Number);

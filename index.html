@@ -3,28 +3,33 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Viagem Madrid → Londres</title>
+<title>Partiu · Madrid → Londres</title>
 <meta name="description" content="Nosso app da viagem: lugares, mercados de Natal, mapa e roteiro de Madrid e Londres.">
-<meta name="theme-color" content="#0F3D2E">
+<meta name="theme-color" content="#0B0B0F">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="apple-mobile-web-app-title" content="Viagem">
+<meta name="apple-mobile-web-app-title" content="Partiu">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<script>/* tema antes do primeiro quadro (sem piscar claro no modo escuro) */try{var t=localStorage.getItem('theme')||'auto';document.documentElement.dataset.theme=t==='dark'||(t==='auto'&&matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light'}catch(e){}</script>
+<link rel="preload" href="vendor/fonts/intertight-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="css/app.css">
 <link rel="modulepreload" href="js/store.js">
 <link rel="modulepreload" href="js/util.js">
+<link rel="modulepreload" href="js/icons.js">
 </head>
 <body>
+<div class="edge-top" aria-hidden="true"></div>
+<div class="edge-bot" aria-hidden="true"></div>
 <header class="topbar">
-  <div class="brand" aria-hidden="true">🎄</div>
+  <div class="brand" aria-hidden="true"><svg viewBox="27 8 60 86"><path fill="currentColor" fill-rule="evenodd" d="M27 8H57A30 30 0 0 1 73.62 62.98L31.16 91.23Q27 94 27 89ZM69.5 38A12.5 12.5 0 1 0 44.5 38A12.5 12.5 0 1 0 69.5 38Z"/></svg></div>
   <div id="city-switch" class="city-switch" role="group" aria-label="Cidade"></div>
   <span id="sync-dot" class="sync-dot" hidden></span>
 </header>
 <main id="view">
-  <div id="boot" class="boot"><div class="boot-star">★</div><p>Abrindo…</p></div>
+  <div id="boot" class="boot"><svg class="boot-mark" viewBox="27 8 60 86" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M27 8H57A30 30 0 0 1 73.62 62.98L31.16 91.23Q27 94 27 89ZM69.5 38A12.5 12.5 0 1 0 44.5 38A12.5 12.5 0 1 0 69.5 38Z"/></svg><p>Abrindo…</p></div>
 </main>
 <nav id="tabbar" class="tabbar" aria-label="Navegação"></nav>
 <div id="sheets"></div>

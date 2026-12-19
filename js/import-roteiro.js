@@ -2,7 +2,7 @@
 // Formato: JSON comprimido (deflate-raw) em base64url:
 //   { v, src, name, city, trip:{london:{from,to}}, days:{data: título}, items:[{id, type, date, ...}] }
 // Os itens têm id fixo: abrir o mesmo link de novo atualiza, não duplica.
-import { h, CITIES, toast, fmtDay } from './util.js';
+import { h, CITIES, toast, fmtDay, icon } from './util.js';
 import * as store from './store.js';
 import { confirmSheet } from './ui.js';
 
@@ -44,7 +44,7 @@ export async function importRoteiro(b64) {
 
   for (const i of old) await store.put('it', i.id, { hidden: true }, { silent: true });
   for (const { id, ...it } of data.items) {
-    const fields = { placeId: null, title: null, emoji: null, end: null, dur: null, legs: null, note: '', ...it, hidden: false };
+    const fields = { placeId: null, title: null, emoji: null, icon: null, end: null, dur: null, legs: null, note: '', ...it, hidden: false };
     if (!store.allItems().some((x) => x.id === id)) fields.created = Date.now();
     await store.put('it', id, fields, { silent: true });
   }
@@ -61,7 +61,7 @@ export async function undoImport(res) {
 }
 
 export function importRoteiroView(b64, { stack }) {
-  const el = h('div', { class: 'empty-page' }, h('p', null, '📅 Lendo o roteiro…'));
+  const el = h('div', { class: 'empty-page' }, icon('calendar-days', 34), h('p', null, 'Lendo o roteiro…'));
   el.update = () => {};
   if (importRoteiroView.busy) return el;
   importRoteiroView.busy = true;
@@ -69,7 +69,7 @@ export function importRoteiroView(b64, { stack }) {
     stack.length = 0;
     if (!res) { location.replace('#/roteiro'); return; }
     location.replace('#/roteiro/' + res.dates[0]);
-    toast(`📅 Roteiro importado (${res.acts + res.moves} itens)`, { label: 'Desfazer', fn: async () => { await undoImport(res); toast('Importação desfeita'); } });
+    toast(`Roteiro importado (${res.acts + res.moves} itens)`, { label: 'Desfazer', fn: async () => { await undoImport(res); toast('Importação desfeita'); } }, 'calendar-check');
   }).catch((e) => {
     console.error(e);
     stack.length = 0;

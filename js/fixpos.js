@@ -1,6 +1,6 @@
 // Lugares sem posição no mapa: procura todos de uma vez pelo endereço/nome (Nominatim,
 // chamado pelo próprio celular, 1 busca por segundo) e salva lat/lng (sincroniza normal).
-import { h, CITIES, toast, geocode, addressQueries } from './util.js';
+import { h, CITIES, toast, geocode, addressQueries, icon } from './util.js';
 import * as store from './store.js';
 
 const noPos = (p) => p.lat === null || p.lat === undefined || p.lat === '' || !Number.isFinite(Number(p.lat));
@@ -38,8 +38,8 @@ export async function fixPositions(city) {
       st.done++;
       emit();
     }
-    toast(found === list.length ? `📍 ${found} lugar${found === 1 ? '' : 'es'} colocado${found === 1 ? '' : 's'} no mapa`
-      : `📍 ${found} de ${list.length} no mapa. Não achei: ${st.notFound.map((x) => x.name).join(', ')}`);
+    toast(found === list.length ? `${found} lugar${found === 1 ? '' : 'es'} colocado${found === 1 ? '' : 's'} no mapa`
+      : `${found} de ${list.length} no mapa. Não achei: ${st.notFound.map((x) => x.name).join(', ')}`, null, 'map-pin');
   } catch (e) {
     toast('Sem internet agora. Tente de novo depois.');
   } finally {
@@ -52,7 +52,7 @@ export async function fixPositions(city) {
 // botão/aviso reaproveitado no mapa e em Ajustes
 export function fixPosButton(city, { cls = 'btn small' } = {}) {
   const b = h('button', { class: cls, type: 'button', onclick: () => fixPositions(city) });
-  const draw = (s) => { b.disabled = s.running; b.textContent = s.running ? `Procurando… ${s.done}/${s.total}` : '📍 Achar no mapa'; };
+  const draw = (s) => { b.disabled = s.running; b.replaceChildren(icon(s.running ? 'refresh-cw' : 'map-pin', 15), s.running ? `Procurando… ${s.done}/${s.total}` : 'Achar no mapa'); };
   draw(st);
   const off = onPosStatus(draw);
   b.cleanup = off;

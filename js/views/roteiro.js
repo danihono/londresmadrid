@@ -1,8 +1,17 @@
 // Roteiro: dias da viagem, linha do tempo com atividades e trajetos (linhas de metrô).
 import { h, CATS, CITIES, dateRange, fmtDay, todayISO, toMin, fromMin, fmtDur, inSeason, norm, toast, seasonText, parseISO, toISO } from '../util.js';
 import * as store from '../store.js';
-import { icon, openSheet, confirmSheet, field, input, textarea, select, photoImg, notepad } from '../ui.js';
+import { icon, openSheet, confirmSheet, field, input, textarea, select, photoImg, notepad, flag, catIc } from '../ui.js';
 import { LINES, line as getLine, lineLabel } from '../lines.js';
+import { itemIcon } from '../legacy-emoji.js';
+
+// ícones para "Outra coisa" (atividade que não é um lugar do app)
+const FREE_ICONS = {
+  'map-pin': 'Pino', plane: 'Avião', 'plane-landing': 'Pouso', 'plane-takeoff': 'Decolagem', 'train-front': 'Trem', bus: 'Ônibus', 'car-taxi-front': 'Táxi',
+  luggage: 'Mala', 'bed-double': 'Hotel', house: 'Casa', utensils: 'Refeição', coffee: 'Café', sandwich: 'Lanche', croissant: 'Padaria', beer: 'Cerveja',
+  wine: 'Vinho', 'shopping-bag': 'Compras', gift: 'Presente', ticket: 'Ingresso', camera: 'Fotos', landmark: 'Monumento', castle: 'Castelo', drama: 'Teatro',
+  music: 'Música', film: 'Cinema', 'ferris-wheel': 'Roda-gigante', 'tree-pine': 'Natal', star: 'Estrela',
+};
 
 const PPM = 1.5; // pixels por minuto (90 px por hora)
 const cap = (s) => s.charAt(0).toUpperCase() + s.slice(1);
@@ -40,11 +49,11 @@ export function roteiroView(app, date) {
   const t = store.trip();
   if (!days.length) {
     return h('div', { class: 'roteiro' },
-      h('div', { class: 'page-head' }, h('h1', null, '📅 Roteiro')),
+      h('div', { class: 'page-head' }, h('h1', null, 'Roteiro')),
       h('section', { class: 'setup-card' },
         h('h2', null, 'Quando é a viagem?'),
         h('p', { class: 'muted' }, 'Coloque as datas de Madrid e de Londres. Eu crio um dia para cada data, e aí vocês montam a programação com horários e trajetos de metrô.'),
-        h('button', { class: 'btn primary', onclick: () => tripSheet(app) }, '📅 Definir datas')));
+        h('button', { class: 'btn primary', onclick: () => tripSheet(app) }, icon('calendar-days', 18), 'Definir datas')));
   }
   if (!date || !days.some((d) => d.date === date)) {
     const today = todayISO();
@@ -61,7 +70,7 @@ export function roteiroView(app, date) {
     const [wd, dm] = fmtDay(d.date).split(' ');
     return h('a', { class: 'day-pill' + (d.date === date ? ' on' : '') + ' c-' + d.cities.join('-'), href: '#/roteiro/' + d.date, role: 'tab', 'aria-selected': String(d.date === date) },
       h('span', { class: 'dp-wd' }, wd), h('strong', null, dm.split('/')[0]),
-      h('span', { class: 'dp-city' }, d.cities.map((c) => CITIES[c].flag).join('')),
+      h('span', { class: 'dp-city', 'aria-label': d.cities.map((c) => CITIES[c].label).join(' e ') }, d.cities.map((c) => flag(c, 13))),
       n ? h('span', { class: 'dp-n' }, n) : null);
   }));
   requestAnimationFrame(() => strip.querySelector('.on')?.scrollIntoView({ inline: 'center', block: 'nearest' }));
@@ -72,8 +81,8 @@ export function roteiroView(app, date) {
 
   return h('div', { class: 'roteiro' },
     h('div', { class: 'page-head' },
-      h('h1', null, '📅 Roteiro'),
-      h('button', { class: 'btn small ghost', onclick: () => tripSheet(app) }, '⚙️ Datas')),
+      h('h1', null, 'Roteiro'),
+      h('button', { class: 'btn small', onclick: () => tripSheet(app) }, icon('calendar-cog', 16), 'Datas')),
     strip,
     h('section', { class: 'day-head' },
       h('div', { class: 'day-nav' },
@@ -85,10 +94,10 @@ export function roteiroView(app, date) {
         h('button', { class: 'icon-btn flip', 'aria-label': 'Próximo dia', disabled: idx === days.length - 1, onclick: () => { location.hash = '#/roteiro/' + days[idx + 1].date; } }, icon('back'))),
       h('div', { class: 'day-actions' },
         h('button', { class: 'btn primary small', onclick: () => openActivitySheet(app, { date }) }, icon('plus', 16), ' Atividade'),
-        h('button', { class: 'btn small', onclick: () => openTransitSheet(app, { date }) }, '🚇 Trajeto'),
+        h('button', { class: 'btn small', onclick: () => openTransitSheet(app, { date }) }, icon('train-front-tunnel', 16), 'Trajeto'),
         h('a', { class: 'btn small ghost', href: '#/mapa/dia/' + date }, icon('map', 16), ' Mapa do dia'),
         h('button', { class: 'btn small ghost', onclick: () => dayTitleSheet(date) }, icon('edit', 16), ' Nome do dia'))),
-    items.length ? null : h('p', { class: 'hint-box' }, 'Toque num horário vazio da linha do tempo, ou em "+ Atividade", para começar o dia. Depois ligue as atividades com "🚇 Trajeto".'),
+    items.length ? null : h('p', { class: 'hint-box' }, icon('lightbulb', 18), h('span', null, 'Toque num horário vazio da linha do tempo, ou em "+ Atividade", para começar o dia. Depois ligue as atividades com "Trajeto".')),
     timeline(app, date, items),
     h('section', { class: 'sec' }, notepad('day', date, { title: 'Anotações do dia' })));
 }
@@ -158,16 +167,17 @@ function actBlock(app, it, style, hh, overlap, dayCity) {
     onclick: (e) => { e.stopPropagation(); if (p && !p.hidden) location.hash = '#/lugar/' + p.id; else openActivitySheet(app, { item: it }); },
     onkeydown: (e) => { if (e.key === 'Enter') e.currentTarget.click(); } },
     cover ? h('div', { class: 'tl-thumb' }, photoImg(cover, 't', { alt: '' })) : null,
+    h('span', { class: 'ic-sq', 'aria-hidden': 'true' }, icon(p ? (CATS[p.cat]?.icon || 'map-pin') : itemIcon(it), 16)),
     h('div', { class: 'tl-body' },
       h('span', { class: 'tl-time' }, `${it.start}${it.end ? '–' + it.end : ''}`),
-      h('strong', { class: 'tl-title' }, (p ? (CATS[p.cat]?.emoji || '') : (it.emoji || '📌')) + ' ' + title),
+      h('strong', { class: 'tl-title' }, title),
       it.note && hh >= 80 ? h('span', { class: 'tl-note' }, it.note) : null,
-      warns.length ? h('span', { class: 'tl-warn' }, '⚠️ ' + warns.join(' · ')) : null),
+      warns.length ? h('span', { class: 'tl-warn' }, icon('triangle-alert', 13), h('span', null, warns.join(' · '))) : null),
     h('button', { class: 'tl-edit', 'aria-label': 'Editar atividade', onclick: (e) => { e.stopPropagation(); openActivitySheet(app, { item: it }); } }, icon('edit', 16)));
 }
 
 function lineBadge(l) {
-  return h('span', { class: 'line-badge', style: `--lc:${l.c};--lt:${l.t};${l.border ? `box-shadow:inset 0 0 0 2px ${l.border}` : ''}` }, lineLabel(l));
+  return h('span', { class: 'line-badge', style: `--lc:${l.c};--lt:${l.t};${l.border ? `box-shadow:inset 0 0 0 2px ${l.border}` : ''}` }, l.icon ? icon(l.icon, 13) : null, lineLabel(l));
 }
 
 function moveBlock(app, it, style, hh) {
@@ -222,7 +232,6 @@ export function openActivitySheet(app, { date, placeId, item, start } = {}) {
     start: input(s0, { type: 'time', step: 300 }),
     end: input(it.end || fromMin(Math.min((toMin(s0) || 540) + 120, 23 * 60 + 59)), { type: 'time', step: 300 }),
     title: input(it.title, { placeholder: 'Ex.: Check-in no hotel, almoço, voo…' }),
-    emoji: input(it.emoji || '📌', { maxlength: 4, class: 'emoji-in', 'aria-label': 'Emoji' }),
     note: textarea(it.note, { rows: 3, placeholder: 'Ingresso, reserva, lembrete…' }),
     q: input('', { type: 'search', placeholder: 'Buscar lugar do app…' }),
   };
@@ -231,7 +240,7 @@ export function openActivitySheet(app, { date, placeId, item, start } = {}) {
   function drawChosen() {
     const p = chosen ? store.place(chosen) : null;
     chosenBox.replaceChildren(p ? h('div', { class: 'chosen-card' },
-      h('span', null, (CATS[p.cat]?.emoji || '') + ' ', h('strong', null, p.name)),
+      h('span', null, catIc(p.cat, 'sm'), h('strong', null, p.name)),
       h('button', { type: 'button', class: 'btn small ghost', onclick: () => { chosen = null; drawChosen(); drawResults(); f.q.focus(); } }, 'Trocar')) : null);
     f.q.parentElement && (f.q.parentElement.hidden = !!p);
     results.hidden = !!p;
@@ -243,12 +252,19 @@ export function openActivitySheet(app, { date, placeId, item, start } = {}) {
     list.sort((a, b) => (b.city === dc) - (a.city === dc) || (b.fav ? 1 : 0) - (a.fav ? 1 : 0) || a.name.localeCompare(b.name));
     list = list.slice(0, term ? 40 : 25);
     results.replaceChildren(...list.map((p) => h('button', { type: 'button', class: 'pick', onclick: () => { chosen = p.id; drawChosen(); } },
-      h('span', null, CATS[p.cat]?.emoji || '📍'), h('span', { class: 'pick-name' }, p.name), p.city !== dc ? h('span', { class: 'muted small' }, CITIES[p.city].flag) : null)));
+      catIc(p.cat, 'sm'), h('span', { class: 'pick-name' }, p.name), p.city !== dc ? flag(p.city, 16) : null)));
   }
   f.q.addEventListener('input', drawResults);
   f.date.addEventListener('change', drawResults);
   const placePane = h('div', { class: 'pane' }, chosenBox, h('div', { class: 'search-wrap' }, icon('search', 18), f.q), results);
-  const freePane = h('div', { class: 'pane' }, h('div', { class: 'grid-emoji' }, f.emoji, f.title));
+  // ícone do item livre: o escolhido (ou o equivalente ao emoji antigo)
+  let chosenIcon = itemIcon(it);
+  const icons = FREE_ICONS[chosenIcon] ? Object.keys(FREE_ICONS) : [chosenIcon, ...Object.keys(FREE_ICONS)];
+  const ipick = h('div', { class: 'ipick', role: 'radiogroup', 'aria-label': 'Ícone' });
+  const drawIcons = () => ipick.replaceChildren(...icons.map((n) => h('button', { type: 'button', class: n === chosenIcon ? 'on' : '', role: 'radio', 'aria-checked': String(n === chosenIcon), 'aria-label': FREE_ICONS[n] || 'Ícone atual', title: FREE_ICONS[n] || '',
+    onclick: () => { chosenIcon = n; drawIcons(); } }, icon(n, 21))));
+  drawIcons();
+  const freePane = h('div', { class: 'pane free-title' }, f.title, ipick);
   const tabs = h('div', { class: 'seg' },
     h('button', { type: 'button', class: mode === 'place' ? 'on' : '', onclick: (e) => setMode('place', e) }, 'Lugar do app'),
     h('button', { type: 'button', class: mode === 'free' ? 'on' : '', onclick: (e) => setMode('free', e) }, 'Outra coisa'));
@@ -266,7 +282,7 @@ export function openActivitySheet(app, { date, placeId, item, start } = {}) {
     const data = {
       type: 'act', date: f.date.value, start: f.start.value, end: f.end.value || null,
       placeId: mode === 'place' ? chosen : null,
-      title: mode === 'free' ? f.title.value.trim() : null, emoji: mode === 'free' ? (f.emoji.value.trim() || '📌') : null,
+      title: mode === 'free' ? f.title.value.trim() : null, icon: mode === 'free' ? chosenIcon : null,
       note: f.note.value.trim(),
     };
     if (isNew) await store.create('it', data); else await store.put('it', it.id, data);
@@ -311,7 +327,7 @@ export function openTransitSheet(app, { date, item } = {}) {
     legsBox.replaceChildren(...legs.map((g, i) => {
       const grid = h('div', { class: 'line-grid' }, lines.map((l) => h('button', { type: 'button', class: 'line-pick' + (g.line === l.id ? ' on' : ''), title: l.name,
         style: `--lc:${l.c};--lt:${l.t};${l.border ? `box-shadow:inset 0 0 0 2px ${l.border}` : ''}`,
-        onclick: () => { g.line = l.id; drawLegs(); } }, lineLabel(l))));
+        onclick: () => { g.line = l.id; drawLegs(); } }, l.icon ? icon(l.icon, 15) : null, lineLabel(l))));
       const from = input(g.from, { placeholder: i === 0 ? 'Estação onde entra' : 'Baldeação em…', oninput: (e) => { g.from = e.target.value; } });
       const to = input(g.to, { placeholder: 'Estação onde desce', oninput: (e) => { g.to = e.target.value; } });
       const dir = input(g.dir, { placeholder: 'Sentido (ex.: Cockfosters)', oninput: (e) => { g.dir = e.target.value; } });
@@ -373,8 +389,8 @@ export function tripSheet(app) {
     if (location.hash.startsWith('#/roteiro')) location.hash = '#/roteiro';
   } },
     h('p', { class: 'muted small' }, 'O dia da viagem de uma cidade para a outra pode ser o mesmo nas duas.'),
-    h('fieldset', { class: 'fs' }, h('legend', null, '🇪🇸 Madrid'), h('div', { class: 'grid2' }, field('Chegada', f.mf), field('Saída', f.mt))),
-    h('fieldset', { class: 'fs' }, h('legend', null, '🇬🇧 Londres'), h('div', { class: 'grid2' }, field('Chegada', f.lf), field('Saída', f.lt))),
+    h('fieldset', { class: 'fs' }, h('legend', null, flag('madrid', 18), 'Madrid'), h('div', { class: 'grid2' }, field('Chegada', f.mf), field('Saída', f.mt))),
+    h('fieldset', { class: 'fs' }, h('legend', null, flag('london', 18), 'Londres'), h('div', { class: 'grid2' }, field('Chegada', f.lf), field('Saída', f.lt))),
     err,
     h('div', { class: 'form-actions' }, h('button', { class: 'btn primary', type: 'submit' }, 'Salvar datas')));
   const sheet = openSheet({ title: 'Datas da viagem', body: form });

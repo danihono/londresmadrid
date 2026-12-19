@@ -2,7 +2,7 @@
 // do código da viagem). Nunca vai para os arquivos públicos do site.
 import { h, CITIES, toast, geocode, addressQueries } from './util.js';
 import * as store from './store.js';
-import { icon, openSheet, confirmSheet, field, input, textarea } from './ui.js';
+import { icon, openSheet, confirmSheet, field, input, textarea, icSq } from './ui.js';
 
 const ID = (city) => 'stay-' + city;
 
@@ -29,9 +29,9 @@ async function copy(text) {
 // linhas com andar, código da reserva (copia ao tocar) e telefone (liga ao tocar)
 export function stayFacts(s) {
   return h('div', { class: 'stay-facts' },
-    s.floor ? h('span', { class: 'sf' }, '🏢 ', s.floor) : null,
-    s.code ? h('button', { type: 'button', class: 'sf sf-btn', onclick: () => copy(s.code) }, '🔑 ', h('b', null, s.code), ' ', icon('copy', 14)) : null,
-    s.phone ? h('a', { class: 'sf sf-btn', href: telHref(s.phone) }, '📞 ', s.phone) : null);
+    s.floor ? h('span', { class: 'sf' }, icon('building-2', 15), s.floor) : null,
+    s.code ? h('button', { type: 'button', class: 'sf sf-btn', onclick: () => copy(s.code) }, icon('key-round', 15), h('b', null, s.code), icon('copy', 14)) : null,
+    s.phone ? h('a', { class: 'sf sf-btn', href: telHref(s.phone) }, icon('phone', 15), s.phone) : null);
 }
 
 // cartão do Explorar
@@ -40,13 +40,13 @@ export function stayStrip(app, city) {
   if (!s) return null;
   return h('section', { class: 'stay-card' },
     h('div', { class: 'stay-head' },
-      h('span', { class: 'stay-ic', 'aria-hidden': 'true' }, '🏠'),
+      icSq('house', '#E8A92E', 'lg2 stay-ic'),
       h('div', { class: 'stay-body' },
         h('strong', null, s.name || 'Nossa hospedagem'),
         h('span', { class: 'muted small' }, s.address))),
     stayFacts(s),
     h('div', { class: 'stay-btns' },
-      h('a', { class: 'btn small primary', href: stayDirections(s), target: '_blank', rel: 'noopener' }, '🚇 Como chegar'),
+      h('a', { class: 'btn small primary', href: stayDirections(s), target: '_blank', rel: 'noopener' }, icon('train-front-tunnel', 16), 'Como chegar'),
       s.lat != null ? h('a', { class: 'btn small', href: '#/mapa/casa' }, icon('map', 16), ' No mapa') : null,
       h('button', { class: 'btn small ghost', onclick: () => editStay(app, city) }, 'Editar')));
 }
@@ -72,15 +72,15 @@ export function editStay(app, city) {
     try {
       const r = await geocode(addressQueries(f.address.value, C.label), city);
       if (!r) { msg.textContent = 'Não achei. Confira o endereço ou use "Estou aqui" quando chegar.'; return; }
-      f.lat.value = r.lat; f.lng.value = r.lng; msg.textContent = '✓ ' + r.label;
+      f.lat.value = r.lat; f.lng.value = r.lng; msg.replaceChildren(icon('circle-check', 14), ' ' + r.label);
     } catch (e) { msg.textContent = 'Sem internet agora'; }
-  } }, '📍 Pegar do endereço');
+  } }, icon('map-pin', 16), 'Pegar do endereço');
   const hereBtn = h('button', { type: 'button', class: 'btn small', onclick: () => {
     msg.textContent = 'Pegando localização…';
     navigator.geolocation.getCurrentPosition((pos) => {
-      f.lat.value = pos.coords.latitude.toFixed(6); f.lng.value = pos.coords.longitude.toFixed(6); msg.textContent = '✓ Sua localização atual';
+      f.lat.value = pos.coords.latitude.toFixed(6); f.lng.value = pos.coords.longitude.toFixed(6); msg.replaceChildren(icon('circle-check', 14), ' Sua localização atual');
     }, () => { msg.textContent = 'Não consegui a localização'; }, { enableHighAccuracy: true, timeout: 10000 });
-  } }, '🎯 Estou aqui');
+  } }, icon('crosshair', 16), 'Estou aqui');
   const err = h('p', { class: 'form-err' });
   const exists = !!stayOf(city);
   const form = h('form', { class: 'form', onsubmit: async (e) => {
@@ -96,11 +96,11 @@ export function editStay(app, city) {
     toast('Hospedagem salva');
   } },
     field('Nome', f.name),
-    field('📍 Endereço', f.address),
-    h('div', { class: 'grid2' }, field('Andar / apto', f.floor), field('📞 Telefone', f.phone)),
-    field('🔑 Código da reserva', f.code),
+    field('Endereço', f.address),
+    h('div', { class: 'grid2' }, field('Andar / apto', f.floor), field('Telefone', f.phone)),
+    field('Código da reserva', f.code),
     field('Anotações', f.notes),
-    h('fieldset', { class: 'fs' }, h('legend', null, '🗺️ Posição no mapa'),
+    h('fieldset', { class: 'fs' }, h('legend', null, icon('map', 18), 'Posição no mapa'),
       h('div', { class: 'grid2' }, f.lat, f.lng),
       h('div', { class: 'row-btns left' }, geoBtn, hereBtn), msg),
     err,
@@ -112,7 +112,7 @@ export function editStay(app, city) {
         sheet.close();
         toast('Hospedagem removida');
       } }, 'Remover') : null));
-  const sheet = openSheet({ title: '🏠 Hospedagem em ' + C.label, body: form, tall: true });
+  const sheet = openSheet({ title: 'Hospedagem em ' + C.label, body: form, tall: true });
   return sheet;
 }
 

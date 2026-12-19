@@ -1,41 +1,51 @@
 // Componentes de interface reaproveitados: folha (sheet), confirmação, fotos,
-// galeria, visualizador, bloquinho, ícones.
-import { h, debounce, toast } from './util.js';
+// galeria, visualizador, bloquinho, ícones, bandeiras, anel e avatar.
+import { h, debounce, toast, icon, CATS, CITIES } from './util.js';
 import * as store from './store.js';
+export { icon, iconHTML } from './util.js';
 
-// ---------- ícones (SVG simples) ----------
-const P = {
-  back: 'M15 18l-6-6 6-6',
-  close: 'M18 6L6 18M6 6l12 12',
-  plus: 'M12 5v14M5 12h14',
-  edit: 'M4 20h4L19 9l-4-4L4 16v4zM13.5 6.5l4 4',
-  pin: 'M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21zM12 12.2a2.6 2.6 0 1 0 0-5.2 2.6 2.6 0 0 0 0 5.2z',
-  clock: 'M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM12 7v5l3 2',
-  map: 'M9 4L3 6.5v13.5L9 17.5l6 2.5 6-2.5V4l-6 2.5L9 4zM9 4v13.5M15 6.5V20',
-  cal: 'M5 5h14v15H5zM5 10h14M9 3v4M15 3v4',
-  compass: 'M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM15.5 8.5l-2 5-5 2 2-5 5-2z',
-  gear: 'M12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z',
-  search: 'M11 18a7 7 0 1 0 0-14 7 7 0 0 0 0 14zM20 20l-4-4',
-  heart: 'M12 20s-7.5-4.6-7.5-10A4.3 4.3 0 0 1 12 7.4 4.3 4.3 0 0 1 19.5 10c0 5.4-7.5 10-7.5 10z',
-  check: 'M5 12.5l4.5 4.5L19 7.5',
-  camera: 'M4 8h3l2-3h6l2 3h3v11H4zM12 17a4 4 0 1 0 0-8 4 4 0 0 0 0 8z',
-  trash: 'M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13',
-  locate: 'M12 19a7 7 0 1 0 0-14 7 7 0 0 0 0 14zM12 2v3M12 19v3M2 12h3M19 12h3M12 14a2 2 0 1 0 0-4 2 2 0 0 0 0 4z',
-  ext: 'M14 4h6v6M20 4l-9 9M18 14v6H4V6h6',
-  note: 'M5 3h10l4 4v14H5zM15 3v4h4M8 12h8M8 16h6',
-  route: 'M6 19a2 2 0 1 0 0-4 2 2 0 0 0 0 4zM18 9a2 2 0 1 0 0-4 2 2 0 0 0 0 4zM6 15V9a3 3 0 0 1 3-3h1M18 9v6a3 3 0 0 1-3 3h-1',
-  star: 'M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8-4.3-4.1 5.9-.9z',
-  layers: 'M12 3l9 5-9 5-9-5 9-5zM3 13l9 5 9-5',
-  share: 'M12 3v12M7 8l5-5 5 5M5 14v6h14v-6',
-  copy: 'M9 9h11v11H9zM5 15H4V4h11v1',
-  download: 'M12 4v11M7 10l5 5 5-5M5 20h14',
-  upload: 'M12 20V9M7 14l5-5 5 5M5 4h14',
-  wallet: 'M4 7h15a1 1 0 0 1 1 1v11a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7zM4 7V6a2 2 0 0 1 2-2h10v3M15.5 13.5h.01',
-  walk: 'M13 4.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3zM10 22l2-7 3 3v6M9 9l3-2 3 3 3 1M12 7l-2 6',
-};
-export function icon(name, size = 22, fill = false) {
-  return h('svg', { class: 'ic', viewBox: '0 0 24 24', width: size, height: size, 'aria-hidden': 'true', fill: fill ? 'currentColor' : 'none', stroke: 'currentColor', 'stroke-width': fill ? '0' : '2', 'stroke-linecap': 'round', 'stroke-linejoin': 'round' },
-    h('path', { d: P[name] || '' }));
+// ---------- bandeiras redondas (SVG) ----------
+let flagN = 0;
+export function flag(city, size = 18) {
+  const uk = city === 'london';
+  const svg = h('svg', { viewBox: uk ? '15 0 30 30' : '0 0 24 24', 'aria-hidden': 'true' });
+  if (uk) {
+    const id = 'ukx' + (++flagN); // id único por bandeira (o recorte das diagonais vermelhas)
+    svg.innerHTML = `<clipPath id="${id}"><path d="M30,15h30v15zv15h-30zh-30v-15zv-15h30z"/></clipPath><rect width="60" height="30" fill="#012169"/><path d="M0,0L60,30M60,0L0,30" stroke="#fff" stroke-width="6"/><path d="M0,0L60,30M60,0L0,30" clip-path="url(#${id})" stroke="#C8102E" stroke-width="4"/><path d="M30,0v30M0,15h60" stroke="#fff" stroke-width="10"/><path d="M30,0v30M0,15h60" stroke="#C8102E" stroke-width="6"/>`;
+  } else {
+    svg.innerHTML = '<rect width="24" height="24" fill="#AA151B"/><rect y="6" width="24" height="12" fill="#F1BF00"/>';
+  }
+  return h('span', { class: 'flag', style: `width:${size}px;height:${size}px` }, svg);
+}
+export const cityName = (c) => CITIES[c]?.label || '';
+
+// símbolo do Partiu
+export function brandMark(size = 20, cls = '') {
+  return h('svg', { class: cls, viewBox: '27 8 60 86', width: Math.round(size * 60 / 86), height: size, 'aria-hidden': 'true',
+    html: '<path fill="currentColor" fill-rule="evenodd" d="M27 8H57A30 30 0 0 1 73.62 62.98L31.16 91.23Q27 94 27 89ZM69.5 38A12.5 12.5 0 1 0 44.5 38A12.5 12.5 0 1 0 69.5 38Z"/>' });
+}
+
+// ícone num quadradinho com o fundo suave da cor
+export function icSq(name, color, cls = '') {
+  const size = /\bsm\b/.test(cls) ? 15 : /\blg2\b/.test(cls) ? 22 : 18;
+  return h('span', { class: 'ic-sq ' + cls, style: color ? `--c:${color}` : null, 'aria-hidden': 'true' }, icon(name, size));
+}
+export const catIc = (cat, cls = '') => icSq(CATS[cat]?.icon || 'map-pin', CATS[cat]?.color, cls);
+
+// anel de progresso (0–100)
+export function ring(pct, size = 44, sw = 5) {
+  const r = (size - sw) / 2, c = 2 * Math.PI * r, p = Math.max(0, Math.min(100, pct || 0));
+  return h('svg', { class: 'ring', width: size, height: size, viewBox: `0 0 ${size} ${size}`, 'aria-hidden': 'true' },
+    h('circle', { class: 'trk', cx: size / 2, cy: size / 2, r, fill: 'none', 'stroke-width': sw }),
+    p > 0 ? h('circle', { class: 'val', cx: size / 2, cy: size / 2, r, fill: 'none', 'stroke-width': sw, 'stroke-dasharray': c.toFixed(2), 'stroke-dashoffset': (c * (1 - p / 100)).toFixed(2) }) : null);
+}
+
+// avatar com a inicial (pessoa "a" em vermelho, "b" em violeta)
+export function avatar(name, who = 'a', cls = '') {
+  const t = String(name || '?').trim();
+  const w = t.split(/\s+/);
+  const ini = (w.length > 1 ? w[0][0] + w[w.length - 1][0] : t[0] || '?').toUpperCase();
+  return h('span', { class: `avatar ${who} ${cls}`, 'aria-hidden': 'true' }, ini);
 }
 
 // ---------- folha inferior (modal) ----------
@@ -104,8 +114,8 @@ export function photoImg(p, size = 't', attrs = {}) {
   return img;
 }
 
-export function placeholder(cat, emoji) {
-  return h('div', { class: 'ph-empty cat-' + (cat || 'x') }, h('span', null, emoji || '📷'));
+export function placeholder(cat, ic) {
+  return h('div', { class: 'ph-empty cat-' + (cat || 'x') }, icon(ic || CATS[cat]?.icon || 'camera', 26));
 }
 
 // seletor de arquivos: câmera ou galeria, várias de uma vez
@@ -124,7 +134,7 @@ export function pickPhotos(ownerKind, ownerId) {
 }
 
 // carrossel de fotos com contador e botão "+ Foto"
-export function gallery(kind, id, { cat, emoji } = {}) {
+export function gallery(kind, id, { cat, ic } = {}) {
   const photos = store.photosOf(kind, id);
   const strip = h('div', { class: 'gal-strip' });
   const counter = h('span', { class: 'gal-count' });
@@ -132,7 +142,7 @@ export function gallery(kind, id, { cat, emoji } = {}) {
     strip.append(h('button', { class: 'gal-item', 'aria-label': `Foto ${i + 1}`, onclick: () => lightbox(kind, id, i) },
       photoImg(p, 'f', { eager: i === 0 })));
   });
-  if (!photos.length) strip.append(h('button', { class: 'gal-item empty', onclick: () => pickPhotos(kind, id) }, placeholder(cat, emoji), h('span', { class: 'gal-empty-txt' }, 'Toque para adicionar fotos')));
+  if (!photos.length) strip.append(h('button', { class: 'gal-item empty', onclick: () => pickPhotos(kind, id) }, placeholder(cat, ic), h('span', { class: 'gal-empty-txt' }, 'Toque para adicionar fotos')));
   const upd = () => {
     const i = Math.round(strip.scrollLeft / (strip.clientWidth || 1));
     counter.textContent = photos.length ? `${Math.min(i + 1, photos.length)}/${photos.length}` : '';
@@ -141,7 +151,7 @@ export function gallery(kind, id, { cat, emoji } = {}) {
   setTimeout(upd);
   return h('div', { class: 'gallery' }, strip,
     photos.length > 1 ? counter : null,
-    h('button', { class: 'gal-add', onclick: () => pickPhotos(kind, id) }, icon('camera', 18), ' Foto'));
+    h('button', { class: 'gal-add', onclick: () => pickPhotos(kind, id) }, icon('camera', 18), h('span', null, 'Foto')));
 }
 
 // visualizador em tela cheia, com remover / capa / crédito
@@ -166,7 +176,7 @@ export function lightbox(kind, id, start = 0) {
     const i = cur(), p = photos[i];
     if (!p) return;
     wrap.querySelector('.lb-n').textContent = `${i + 1} / ${photos.length}`;
-    cap.replaceChildren(p.credit ? (p.url ? h('a', { href: p.url, target: '_blank', rel: 'noopener' }, '📷 ' + p.credit) : h('span', null, '📷 ' + p.credit)) : h('span', null, p.user ? '📷 Foto de vocês' : ''));
+    cap.replaceChildren(p.credit ? (p.url ? h('a', { href: p.url, target: '_blank', rel: 'noopener' }, icon('camera', 14), p.credit) : h('span', null, icon('camera', 14), p.credit)) : (p.user ? h('span', null, icon('camera', 14), 'Foto de vocês') : h('span')));
   };
   strip.addEventListener('scroll', upd, { passive: true });
   requestAnimationFrame(() => { strip.scrollLeft = start * strip.clientWidth; upd(); });
@@ -207,7 +217,7 @@ export function notepad(kind, id, { title = 'Bloquinho' } = {}) {
     return h('button', { class: 'btn add-note', onclick: async () => { justOpened = kind + ':' + id; await store.put(kind, id, { notepad: true }); } }, icon('note', 18), ' Bloquinho de anotações');
   }
   const status = h('span', { class: 'np-status' });
-  const save = debounce(async (v) => { await store.put(kind, id, { notes: v, notepad: true }, { silent: true }); status.textContent = 'salvo ✓'; }, 600);
+  const save = debounce(async (v) => { await store.put(kind, id, { notes: v, notepad: true }, { silent: true }); status.replaceChildren(icon('check', 13), 'salvo'); }, 600);
   const ta = h('textarea', { class: 'np-text', rows: 4, placeholder: 'Escreva aqui…', 'aria-label': title,
     oninput: () => { status.textContent = '…'; autosize(); save(ta.value); },
     onblur: () => save.flush(ta.value) });
@@ -227,7 +237,7 @@ export function notepad(kind, id, { title = 'Bloquinho' } = {}) {
     } }, 'Sim, apagar'));
   return h('section', { class: 'notepad' },
     h('div', { class: 'np-head' },
-      h('strong', null, '📝 ', title), status,
+      h('strong', null, icon('notebook-pen', 18), title), status,
       h('button', { class: 'np-remove', onclick: () => { confirmBox.hidden = false; } }, 'Remover')),
     confirmBox, ta);
 }

@@ -2,7 +2,7 @@
 import { h, $, CITIES, toast } from './util.js';
 import * as store from './store.js';
 import * as sync from './sync.js';
-import { icon, closeAllSheets } from './ui.js';
+import { icon, closeAllSheets, flag } from './ui.js';
 import { homeView, listView } from './views/explore.js';
 import { placeView, foodView, subView } from './views/place.js';
 import { mapView } from './views/map.js';
@@ -20,6 +20,7 @@ const app = {
     if (!CITIES[c] || c === this.city) return;
     this.city = c;
     localStorage.setItem('city', c);
+    document.documentElement.dataset.city = c; // tom do fundo (orbs) de cada cidade
     drawCitySwitch();
     if (!silent) render();
   },
@@ -31,7 +32,7 @@ const app = {
     const t = localStorage.getItem('theme') || 'auto';
     const dark = t === 'dark' || (t === 'auto' && matchMedia('(prefers-color-scheme: dark)').matches);
     document.documentElement.dataset.theme = dark ? 'dark' : 'light';
-    document.querySelector('meta[name=theme-color]')?.setAttribute('content', dark ? '#0d1512' : '#0F3D2E');
+    document.querySelector('meta[name=theme-color]')?.setAttribute('content', dark ? '#0B0B0F' : '#F4EFE6');
   },
   checkUpdate: (manual) => checkUpdate(manual),
 };
@@ -57,7 +58,7 @@ const ROUTES = [
 // link com a hospedagem depois do # (não vai para o servidor): salva e tira da barra/histórico
 let importing = false;
 function importView(b64) {
-  const el = h('div', { class: 'empty-page' }, h('p', null, '🏠 Adicionando a hospedagem…'));
+  const el = h('div', { class: 'empty-page' }, icon('house', 34), h('p', null, 'Adicionando a hospedagem…'));
   el.update = () => {}; // salvar dispara re-desenho: não importar de novo
   if (importing) return el;
   importing = true;
@@ -65,8 +66,8 @@ function importView(b64) {
     stack.length = 0;
     location.replace('#/mapa/casa');
     if (!saved.length) toast('O link não tinha hospedagem.');
-    else if (missing.length) toast('🏠 Hospedagem adicionada. Não achei no mapa: ' + missing.map((c) => CITIES[c].label).join(', ') + ' (veja em Ajustes).');
-    else toast('🏠 Hospedagem adicionada: ' + saved.map((c) => CITIES[c].label).join(' e '));
+    else if (missing.length) toast('Hospedagem adicionada. Não achei no mapa: ' + missing.map((c) => CITIES[c].label).join(', ') + ' (veja em Ajustes).', null, 'house');
+    else toast('Hospedagem adicionada: ' + saved.map((c) => CITIES[c].label).join(' e '), null, 'house');
   }).catch((e) => {
     console.error(e);
     stack.length = 0;
@@ -92,15 +93,36 @@ function render() {
   current = el;
   currentPath = path;
   const view = $('#view');
+  if (!same) { el.classList.add('enter'); setTimeout(() => el.classList.remove('enter'), 900); } // animação só ao abrir a tela
   view.replaceChildren(el);
   document.body.dataset.tab = tab;
   document.body.classList.toggle('is-map', tab === 'mapa');
+  document.body.classList.remove('tabs-mini');
   for (const a of document.querySelectorAll('.tabbar a')) a.classList.toggle('on', a.dataset.tab === (tab === 'detail' ? lastTab : tab));
   if (tab !== 'detail') lastTab = tab;
   const y = same ? scrollPos.get(path) : (backNav ? scrollPos.get(path) : 0);
   window.scrollTo(0, y || 0);
   backNav = false;
+  onScroll();
 }
+
+// rolagem: desfoque no topo, barra de abas encolhe ao descer, foto do início com paralaxe
+let lastY = 0, scrollTick = false;
+function onScroll() {
+  const y = window.scrollY;
+  const b = document.body;
+  b.classList.toggle('scrolled', y > 8);
+  if (y > lastY + 6 && y > 140) b.classList.add('tabs-mini');
+  else if (y < lastY - 6 || y < 60) b.classList.remove('tabs-mini');
+  lastY = y;
+  const hero = document.querySelector('.hero.has-photo');
+  if (hero) { hero.style.setProperty('--sy', Math.max(0, Math.min(y, 600))); hero.style.setProperty('--pull', Math.max(0, -y)); }
+}
+window.addEventListener('scroll', () => {
+  if (scrollTick) return;
+  scrollTick = true;
+  requestAnimationFrame(() => { scrollTick = false; onScroll(); });
+}, { passive: true });
 let lastTab = 'explorar', backNav = false;
 
 // pilha própria de navegação: sabe se foi "voltar" (para restaurar a rolagem)
@@ -131,15 +153,16 @@ function drawCitySwitch() {
     onclick: () => {
       app.setCity(k);
       if (location.hash.startsWith('#/mapa/')) location.hash = '#/mapa';
-    } }, c.flag + ' ' + c.label)));
+    } }, flag(k, 22), h('span', null, c.label))));
 }
 
 function drawTabbar() {
-  const tabs = [['explorar', 'Explorar', 'compass', '#/explorar'], ['mapa', 'Mapa', 'map', '#/mapa'], ['roteiro', 'Roteiro', 'cal', '#/roteiro'], ['gastos', 'Gastos', 'wallet', '#/gastos'], ['ajustes', 'Ajustes', 'gear', '#/ajustes']];
-  $('#tabbar').replaceChildren(...tabs.map(([k, l, ic, href]) => h('a', { href, 'data-tab': k, onclick: (e) => {
+  const tabs = [['explorar', 'Explorar', 'compass', '#/explorar'], ['mapa', 'Mapa', 'map', '#/mapa'], ['roteiro', 'Roteiro', 'calendar-days', '#/roteiro'], ['gastos', 'Gastos', 'wallet', '#/gastos'], ['ajustes', 'Ajustes', 'settings', '#/ajustes']];
+  // a "lente" de vidro desliza até a aba ativa (posição pelo CSS)
+  $('#tabbar').replaceChildren(h('span', { class: 'tab-lens', 'aria-hidden': 'true' }), ...tabs.map(([k, l, ic, href]) => h('a', { href, 'data-tab': k, onclick: (e) => {
     // tocar de novo na aba ativa volta ao começo dela
     if (document.body.dataset.tab === k && location.hash === href) { e.preventDefault(); window.scrollTo({ top: 0, behavior: 'smooth' }); }
-  } }, icon(ic, 24), h('span', null, l))));
+  } }, icon(ic, 25), h('span', null, l))));
 }
 
 function syncBadge() {
@@ -197,6 +220,7 @@ matchMedia('(prefers-color-scheme: dark)').addEventListener('change', () => app.
 
 // ---------- partida ----------
 async function main() {
+  document.documentElement.dataset.city = app.city;
   app.applyTheme();
   drawCitySwitch();
   drawTabbar();

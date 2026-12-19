@@ -1,5 +1,5 @@
 // Linhas de transporte com as cores oficiais (TfL e Metro de Madrid).
-// t = cor do texto no selo.
+// t = cor do texto no selo; icon = ícone dos meios que não são metrô.
 export const LINES = {
   london: [
     { id: 'bakerloo', name: 'Bakerloo', c: '#B36305', t: '#fff' },
@@ -22,12 +22,12 @@ export const LINES = {
     { id: 'weaver', name: 'Weaver (Overground)', short: 'Weaver', c: '#823A62', t: '#fff' },
     { id: 'windrush', name: 'Windrush (Overground)', short: 'Windrush', c: '#ED1B00', t: '#fff' },
     { id: 'tram', name: 'Tram', c: '#84B817', t: '#00205B' },
-    { id: 'cablecar', name: 'IFS Cloud Cable Car', short: 'Cable Car', c: '#DC241F', t: '#fff', emoji: '🚡' },
-    { id: 'boat', name: 'Uber Boat (rio)', short: 'Barco', c: '#00A0E2', t: '#fff', emoji: '⛴️' },
-    { id: 'rail', name: 'Trem (National Rail)', short: 'Trem', c: '#1D3C6E', t: '#fff', emoji: '🚆' },
-    { id: 'bus', name: 'Ônibus', c: '#C8102E', t: '#fff', emoji: '🚌' },
-    { id: 'walk', name: 'A pé', c: '#6B7280', t: '#fff', emoji: '🚶' },
-    { id: 'taxi', name: 'Uber/Táxi', c: '#111111', t: '#fff', emoji: '🚕' },
+    { id: 'cablecar', name: 'IFS Cloud Cable Car', short: 'Cable Car', c: '#DC241F', t: '#fff', icon: 'cable-car' },
+    { id: 'boat', name: 'Uber Boat (rio)', short: 'Barco', c: '#00A0E2', t: '#fff', icon: 'ship' },
+    { id: 'rail', name: 'Trem (National Rail)', short: 'Trem', c: '#1D3C6E', t: '#fff', icon: 'train-front' },
+    { id: 'bus', name: 'Ônibus', c: '#C8102E', t: '#fff', icon: 'bus' },
+    { id: 'walk', name: 'A pé', c: '#6B7280', t: '#fff', icon: 'footprints' },
+    { id: 'taxi', name: 'Uber/Táxi', c: '#111111', t: '#fff', icon: 'car-taxi-front' },
   ],
   madrid: [
     { id: 'm1', name: 'Linha 1', short: 'L1', c: '#30A3DC', t: '#fff' },
@@ -44,14 +44,14 @@ export const LINES = {
     { id: 'm12', name: 'Linha 12 (MetroSur)', short: 'L12', c: '#A49A00', t: '#fff' },
     { id: 'ramal', name: 'Ramal Ópera–Príncipe Pío', short: 'R', c: '#FFFFFF', t: '#1E3A8A', border: '#1E3A8A' },
     { id: 'ml', name: 'Metro Ligero', short: 'ML', c: '#3A7CC0', t: '#fff' },
-    { id: 'cercanias', name: 'Cercanías Renfe', short: 'Cercanías', c: '#D8001F', t: '#fff', emoji: '🚆' },
-    { id: 'bus', name: 'Ônibus (EMT)', short: 'Ônibus', c: '#1B60AB', t: '#fff', emoji: '🚌' },
-    { id: 'walk', name: 'A pé', c: '#6B7280', t: '#fff', emoji: '🚶' },
-    { id: 'taxi', name: 'Uber/Táxi', c: '#111111', t: '#fff', emoji: '🚕' },
+    { id: 'cercanias', name: 'Cercanías Renfe', short: 'Cercanías', c: '#D8001F', t: '#fff', icon: 'train-front' },
+    { id: 'bus', name: 'Ônibus (EMT)', short: 'Ônibus', c: '#1B60AB', t: '#fff', icon: 'bus' },
+    { id: 'walk', name: 'A pé', c: '#6B7280', t: '#fff', icon: 'footprints' },
+    { id: 'taxi', name: 'Uber/Táxi', c: '#111111', t: '#fff', icon: 'car-taxi-front' },
   ],
 };
 
 export function line(city, id) {
   return (LINES[city] || []).find((l) => l.id === id) || LINES.london.find((l) => l.id === id) || LINES.madrid.find((l) => l.id === id);
 }
-export const lineLabel = (l) => (l.emoji ? l.emoji + ' ' : '') + (l.short || l.name);
+export const lineLabel = (l) => l.short || l.name;
